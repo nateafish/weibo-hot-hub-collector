@@ -275,6 +275,25 @@ if ($Command -eq 'MirrorArchive') {
     exit $LASTEXITCODE
 }
 if ($Command -eq 'Watchdog') {
+    $taskTiming = @{}
+    try {
+        $folder = Get-SchedulerFolder
+        foreach ($worker in @(
+            @{ Role = 'posts'; Name = $collectorTask },
+            @{ Role = 'enrichment'; Name = $enrichmentTask }
+        )) {
+            $registered = $folder.GetTask($worker.Name)
+            $lastRun = [datetimeoffset][datetime]$registered.LastRunTime
+            $taskTiming[$worker.Role] = @{
+                last_run_at = $lastRun.ToString('yyyy-MM-ddTHH:mm:sszzz')
+                last_result = $registered.LastTaskResult
+                missed_runs = $registered.NumberOfMissedRuns
+            }
+        }
+    } catch {
+        Write-Warning 'Task Scheduler timing could not be read.'
+    }
+    $env:WEIBO_WATCHDOG_TASK_TIMING = ($taskTiming | ConvertTo-Json -Depth 3 -Compress)
     & $python -m weibo_hot_hub.windows_watchdog --state $state --repo $repo
     exit $LASTEXITCODE
 }

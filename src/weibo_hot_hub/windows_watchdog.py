@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import re
 from contextlib import closing
 from datetime import datetime, timedelta
@@ -121,6 +122,9 @@ def inspect(state: Path, repo: Path) -> int:
             return 0
         check_time = now()
         hour = check_time.strftime("%Y/%m/%d/%H")
+        task_timing = json.loads(os.environ.get("WEIBO_WATCHDOG_TASK_TIMING", "{}"))
+        if task_timing:
+            log(state, "watchdog_task_timing", hour=hour, tasks=task_timing)
         directory = hour_directory(hour)
         git = ArchiveGit.from_state(state, configured_path(state, "publish-repo.txt", repo))
         actions = {}
