@@ -1,6 +1,9 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
+import re
 from contextlib import closing
 from datetime import datetime, timedelta
 from http.client import HTTPConnection, HTTPException
@@ -8,12 +11,13 @@ from pathlib import Path
 
 from .storage import atomic_json
 from .weibo import LoginRequired
-from .windows_audit import audit
+from .windows_audit import AUDIT_VERSION, audit
 from .windows_collector import (
     archive_roots, configured_path, hour_directory, local_enrichment_primary, log, now, process_lock, read_json, request_task,
     safe_error,
 )
 from .windows_publish import COLLECTOR_REPOSITORY, ArchiveGit, RemoteError
+from .windows_mirror import SOURCE_MARKER
 from .windows_site import PORT, active_site
 
 
@@ -29,32 +33,86 @@ def site_available() -> bool:
         return False
 
 
+def site_hour_available(hour: str, evidence: dict) -> bool:
+    y, m, d, slot = hour.split("/")
+    date = f"{y}-{m}-{d}"
+    with closing(HTTPConnection("127.0.0.1", PORT, timeout=3)) as connection:
+        try:
+            connection.request("GET", f"/site-data/hotlists/{date}.json")
+            response = connection.getresponse()
+            if response.status != 200:
+                return False
+            day = json.load(response)
+            if not any(item["hour"] == slot and len(item["topics"]) == evidence["hotlist"] for item in day["hours"]):
+                return False
+            sample = evidence["site_post_sample"]
+            if sample is None:
+                return False
+            connection.request("GET", f"/site-data/topics/{sample['topic']}/posts/{date}.json")
+            response = connection.getresponse()
+            if response.status != 200:
+                return False
+            entry = json.load(response)["hours"].get(slot, {})
+            return entry.get("pages") == sample["pages"] and entry.get("unique_posts") == sample["unique_posts"]
+        except (OSError, HTTPException, ValueError, KeyError):
+            return False
+
+
+def due_audit_hours(state: Path, current: datetime) -> list[str]:
+    hours = {current, current - timedelta(hours=1)}
+    config = state / "first-day-report.json"
+    start = read_json(config).get("acceptance_start") if config.is_file() else None
+    if start:
+        first = datetime.strptime(start, "%Y/%m/%d/%H").replace(tzinfo=current.tzinfo)
+        hours.update(first + timedelta(hours=offset) for offset in range(24) if first + timedelta(hours=offset) <= current)
+    return sorted({hour.strftime("%Y/%m/%d/%H") for hour in hours})
+
+
 def verify_saved_hours(
     state: Path, mirror: ArchiveGit, head: str, check_time: datetime,
     origin: ArchiveGit, site_head: str | None, site_serving: bool,
 ) -> None:
     if len(head) != 40:
         return
-    for offset in (1, 0):
-        hour = (check_time - timedelta(hours=offset)).strftime("%Y/%m/%d/%H")
-        suffix = f"{hour}.json"
-        receipt = state / "hourly-audits" / f"{hour_directory(hour)}.json"
-        names = ("hotlists", "runs", "post-runs")
-        site_ready = bool(site_serving and site_head and origin.has_blob(site_head, f"data/post-runs/{suffix}"))
-        if receipt.is_file():
-            saved = read_json(receipt)
-            if site_ready and not saved.get("local_site"):
-                atomic_json(receipt, {**saved, "local_site": True})
-            continue
-        if not all(mirror.has_blob(head, f"data/{name}/{suffix}") for name in names):
-            continue
+    with mirror.blobs(head) as read:
+        merged = (read(SOURCE_MARKER) or b"").decode().strip()
         try:
-            result = audit(state, mirror, head, hour)
-            atomic_json(receipt, {**result, "local_site": site_ready})
-            log(state, "watchdog_audit", hour=hour, status="passed", commit=head,
-                ordinary_posts=result["ordinary_posts"], reference_posts=result["reference_posts"])
+            if (not re.fullmatch(r"[0-9a-f]{40}", merged)
+                    or mirror.git("rev-parse", "--verify", f"{head}:data")
+                    != origin.git("rev-parse", "--verify", f"{merged}:data")):
+                raise RemoteError("mirror_source_mismatch")
         except Exception as exc:
-            log(state, "watchdog_audit", hour=hour, status="needs_attention", reason=safe_error(exc))
+            log(state, "watchdog_audit", status="needs_attention",
+                reason=str(exc) if isinstance(exc, RemoteError) else safe_error(exc))
+            return
+        for hour in due_audit_hours(state, check_time):
+            suffix = f"{hour}.json"
+            receipt = state / "hourly-audits" / f"{hour_directory(hour)}.json"
+            try:
+                supplement = hashlib.sha256(read(f"data/reference-runs/{suffix}") or b"").hexdigest()
+                saved = read_json(receipt) if receipt.is_file() else {}
+                if (saved.get("audit_version") == AUDIT_VERSION and saved.get("merged_commit")
+                        and saved.get("supplement_sha256") == supplement):
+                    if not saved.get("local_site") and site_serving and site_hour_available(hour, saved):
+                        atomic_json(receipt, {**saved, "local_site": True})
+                    continue
+                if not all(read(f"data/{name}/{suffix}") is not None for name in ("hotlists", "runs", "post-runs")):
+                    continue
+                result = audit(state, mirror, head, hour)
+                if any(commit and not origin.is_ancestor(commit, merged)
+                       for commit in (result["window_commit"], result["enrichment_commit"])):
+                    raise RemoteError("batch_commit_missing_from_source")
+                site_ready = bool(site_serving and site_head and origin.has_blob(site_head, f"data/post-runs/{suffix}")
+                                  and site_hour_available(hour, result))
+                atomic_json(receipt, {
+                    **result, "local_site": site_ready, "merged_commit": merged,
+                    "merged_repository": origin.repository, "supplement_sha256": supplement,
+                })
+                log(state, "watchdog_audit", hour=hour, status="passed", commit=head, merged_commit=merged,
+                    ordinary_posts=result["ordinary_posts"], reference_posts=result["reference_posts"], local_site=site_ready)
+            except Exception as exc:
+                log(state, "watchdog_audit", hour=hour, status="needs_attention",
+                    reason=str(exc) if isinstance(exc, RemoteError) else safe_error(exc))
 
 
 def inspect(state: Path, repo: Path) -> int:

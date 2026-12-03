@@ -7,13 +7,14 @@ from pathlib import Path
 from statistics import median
 from tempfile import NamedTemporaryFile
 
+from .weibo import ENGAGEMENT_FIELDS
 from .windows_collector import BEIJING, archive_roots, hour_directory, now, read_json
 
 
-def batch_at(roots: tuple[Path, ...], hour: datetime) -> dict | None:
+def batch_at(roots: tuple[Path, ...], hour: datetime, directory_name: str = "batches") -> dict | None:
     directory = hour_directory(hour.strftime("%Y/%m/%d/%H"))
     for root in reversed(roots):
-        path = root / "batches" / directory / "batch.json"
+        path = root / directory_name / directory / "batch.json"
         if path.is_file():
             return read_json(path)
     return None
@@ -110,49 +111,95 @@ def render_month(state: Path, start: datetime, end: datetime, *, current: dateti
 
 def render_acceptance(state: Path, start: datetime, *, current: datetime) -> str:
     def clock_time(value: str | None) -> str:
-        return datetime.fromisoformat(value).astimezone(BEIJING).strftime("%H:%M:%S") if value else "—"
+        if not value:
+            return "—"
+        local = datetime.fromisoformat(value).astimezone(BEIJING)
+        return local.strftime("%m-%d %H:%M:%S" if local.date() != start.date() else "%H:%M:%S")
+
+    def capture_interval(record: dict, prefix: str = "") -> str:
+        started = record.get(f"{prefix}started_at")
+        if not started:
+            return "—"
+        return f"{clock_time(started)} 至 {clock_time(record.get(f'{prefix}finished_at'))}"
+
+    def field_counts(source: dict) -> str:
+        return "／".join(str(source[name]["value"]) for name in ENGAGEMENT_FIELDS)
 
     lines = [
         "# 12 月 4 日逐时验收", "",
         f"北京时间 {start:%Y-%m-%d %H:%M} 起的 24 轮。更新于 {current:%Y-%m-%d %H:%M:%S}。", "",
-        "| 归档小时 | 普通微博实采 | 智搜实采及来源 | 补采时间 | 普通／引用条数 | 公开归档核对 | 本机网站 |",
-        "| --- | --- | --- | --- | ---: | --- | --- |",
+        "| 归档小时 | 触发（普通／智搜） | 普通微博实采 | 智搜实采及来源 | 补采时间 | 普通／引用条数 | 合并与公开归档 | 本机网站 |",
+        "| --- | --- | --- | --- | --- | ---: | --- | --- |",
     ]
     roots = archive_roots(state)
     passed = 0
+    archived = 0
+    coverage = []
     for offset in range(24):
         hour = start + timedelta(hours=offset)
         label = f"{hour:%H}:00"
         receipt = state / "hourly-audits" / f"{hour:%Y-%m-%d-%H}.json"
         if not receipt.is_file():
-            batch = batch_at(roots, hour)
             if current < hour:
-                note = "待触发"
-            elif batch:
-                note = "本机已落盘，待公开归档核对"
+                lines.append(f"| {label} | — | — | — | — | — | 待触发 | — |")
+                continue
+            window = batch_at(roots, hour) or {}
+            ai = batch_at(roots, hour, "enrichment-batches") or {}
+            if window.get("status") == "pending" or ai.get("status") == "pending":
+                note = "已落盘，有批次待传"
+            elif window or ai:
+                note = "有本机批次，待核对"
             elif current < hour + timedelta(hours=1):
-                note = "本小时进行中"
+                note = "本小时待落盘"
             else:
-                note = "未完成验收"
-            lines.append(f"| {label} | — | — | — | — | {note} | — |")
+                note = "未找到本机已完成批次"
+            invoked = f"{clock_time(window.get('invoked_at'))}／{clock_time(ai.get('invoked_at'))}"
+            posts = window.get("summary", {}).get("posts", "—")
+            lines.append(
+                f"| {label} | {invoked} | {capture_interval(window)} | {capture_interval(ai)} | "
+                f"— | {posts}／— | {note} | — |"
+            )
             continue
         data = read_json(receipt)
-        passed += 1
-        ordinary = f"{clock_time(data['window_started_at'])} 至 {clock_time(data['window_finished_at'])}"
+        archived += 1
+        passed += bool(data.get("local_site"))
+        invoked = f"{clock_time(data.get('window_invoked_at'))}／{clock_time(data.get('enrichment_invoked_at'))}"
+        ordinary = capture_interval(data, "window_")
         source = "Windows" if data["enrichment_source"] == "local_enrichment" else "GitHub Actions"
-        enrichment = f"{clock_time(data['enrichment_started_at'])} 至 {clock_time(data['enrichment_finished_at'])}（{source}）"
+        enrichment = f"{capture_interval(data, 'enrichment_')}（{source}）"
         supplement = "、".join(
             f"{clock_time(lookup['started_at'])} 至 {clock_time(lookup['finished_at'])}"
             for lookup in data["supplement_lookups"]
         ) or "—"
         sha = data["commit"]
         url = f"https://github.com/nateafish/weibo-hot-hub-collector/commit/{sha}"
+        archive_links = f"[公开归档]({url})"
+        if data.get("merged_commit") and data.get("merged_repository"):
+            canonical = f"https://github.com/{data['merged_repository']}/commit/{data['merged_commit']}"
+            archive_links = f"[合并]({canonical}) · {archive_links}"
         lines.append(
-            f"| {label} | {ordinary} | {enrichment} | {supplement} | "
-            f"{data['ordinary_posts']}／{data['reference_posts']} | [通过]({url}) | "
+            f"| {label} | {invoked} | {ordinary} | {enrichment} | {supplement} | "
+            f"{data['ordinary_posts']}／{data['reference_posts']} | {archive_links} | "
             f"{'通过' if data.get('local_site') else '待核对'} |"
         )
-    lines.extend(["", f"已核对 {passed}/24 轮。缺失互动量按 `null` 留存。", ""])
+        summary = data.get("enrichment_summary", {})
+        ai_results = "／".join(str(summary.get(f"ai_{key}", "—")) for key in ("saved", "unchanged", "refused"))
+        coverage.append(
+            f"| {label} | {summary.get('metrics_saved', '—')}/{data.get('enrichment_selected', '—')} | "
+            f"{ai_results} | {data['references_with_account']}/{data['reference_posts']} | "
+            f"{field_counts(data['post_engagement'])} | {field_counts(data['reference_engagement'])} |"
+        )
+    lines.extend(["", f"公开归档已核对 {archived}/24 轮，公开归档和本机网站均已核对 {passed}/24 轮。"
+                  "缺失互动量按 `null` 留存。", ""])
+    if coverage:
+        lines.extend([
+            "## 智搜覆盖与互动量", "",
+            "互动量列按转发、评论、点赞、阅读排序，各数字为平台返回该字段的记录数。明确的 0 计入有值。",
+            "认证资料包含平台明确提供的未认证状态。", "",
+            "| 归档小时 | 已获取话题指标 | 智搜新答／原答不变／拒答 | 引用含认证资料 | 普通互动量有值 | 引用互动量有值 |",
+            "| --- | ---: | ---: | ---: | ---: | ---: |",
+            *coverage, "",
+        ])
     return "\n".join(lines)
 
 
