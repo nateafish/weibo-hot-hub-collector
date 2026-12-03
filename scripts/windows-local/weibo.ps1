@@ -1,10 +1,10 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory, Position = 0)]
-    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask',
+    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask',
         'OpenChrome', 'StartChromeAtLogon', 'Smoke', 'SmokePosts', 'Collect', 'ScheduledCollect', 'ScheduledUpload',
         'RetryUpload', 'RetryPages', 'Status', 'WindowsPrimary', 'CloudFirst', 'CloudAndWindows',
-        'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive')]
+        'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive', 'Watchdog')]
     [string]$Command,
     [int]$MaxTopics = 4,
     [int]$PagesPerTopic = 8,
@@ -23,6 +23,7 @@ $healthTask = 'Weibo Hot Hub - Daily Login Check'
 $siteTask = 'Weibo Hot Hub - Local Website'
 $siteRefreshTask = 'Weibo Hot Hub - Local Website Refresh'
 $mirrorTask = 'Weibo Hot Hub - Archive Mirror'
+$watchdogTask = 'Weibo Hot Hub - Hourly Watchdog'
 $legacyTask = 'Weibo Hot Hub - Hourly Archive Maintenance'
 $primaryMarker = Join-Path $state 'windows-primary'
 $splitMarker = Join-Path $state 'cloud-and-windows'
@@ -34,7 +35,7 @@ function Get-SchedulerFolder {
     return $service.GetFolder('\')
 }
 
-if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask') {
+if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask') {
     if (!(Test-Path -LiteralPath $python -PathType Leaf) -or !(Test-Path -LiteralPath $chrome -PathType Leaf)) {
         throw 'The installed Python environment or Google Chrome was not found.'
     }
@@ -73,6 +74,11 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         } else {
             $items = @(@{ Name = $mirrorTask; Mode = 'MirrorArchive'; Trigger = 1; Limit = 'PT20M'; Start = $start; Interval = 'PT20M' })
         }
+    }
+    if ($Command -eq 'InstallWatchdogTask') {
+        $start = $first.AddMinutes(-10)
+        if ($start -le $beijing) { $start = $start.AddHours(1) }
+        $items = @(@{ Name = $watchdogTask; Mode = 'Watchdog'; Trigger = 1; Limit = 'PT8M'; Start = $start; Interval = 'PT1H' })
     }
     if ($Command -eq 'InstallTasks') {
         $items += @(
@@ -130,7 +136,7 @@ if ($Command -eq 'Status') {
     if (Test-Path -LiteralPath $benchmarkFile) { Write-Host "Benchmark hour: $(Get-Content -LiteralPath $benchmarkFile)" }
     try {
         $folder = Get-SchedulerFolder
-        foreach ($name in @($collectorTask, $uploadTask, $chromeTask, $healthTask, $siteTask, $siteRefreshTask, $mirrorTask, $legacyTask)) {
+        foreach ($name in @($collectorTask, $uploadTask, $chromeTask, $healthTask, $siteTask, $siteRefreshTask, $mirrorTask, $watchdogTask, $legacyTask)) {
             try {
                 $task = $folder.GetTask($name)
                 [pscustomobject]@{
@@ -228,6 +234,10 @@ if ($Command -in 'ServeSite', 'RefreshSite') {
 }
 if ($Command -eq 'MirrorArchive') {
     & $python -m weibo_hot_hub.windows_mirror --state $state
+    exit $LASTEXITCODE
+}
+if ($Command -eq 'Watchdog') {
+    & $python -m weibo_hot_hub.windows_watchdog --state $state --repo $repo
     exit $LASTEXITCODE
 }
 $arguments += '--state', $state, '--repo', $repo, '--chrome', $chrome
