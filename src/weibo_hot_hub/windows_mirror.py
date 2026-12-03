@@ -21,7 +21,9 @@ def mirror(state: Path) -> int:
             target = ArchiveGit(configured_path(state, "mirror-repo.txt", Path.cwd()), COLLECTOR_REPOSITORY)
             try:
                 recent = legacy.fetch(timeout=35)
-            except RemoteError:
+            except RemoteError as exc:
+                if str(exc) not in {"git_fetch_failed", "git_fetch_unavailable"}:
+                    raise
                 recent = legacy.git("rev-parse", TRACKING_REF).decode().strip()
             base = target.fetch(timeout=90)
             old_tree = target.git("ls-tree", "-z", base, "--", "data")

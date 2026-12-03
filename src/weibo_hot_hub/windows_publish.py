@@ -4,6 +4,7 @@ import json
 import os
 import re
 import subprocess
+import time
 from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path, PurePosixPath
@@ -146,10 +147,14 @@ class ArchiveGit:
     @classmethod
     def from_state(cls, state: Path, default: Path) -> ArchiveGit:
         target = state / "publish-target.json"
-        if not target.is_file():
-            return cls(default)
-        settings = read_json(target)
-        return cls(Path(settings["git_directory"]), settings["repository"])
+        if target.is_file():
+            settings = read_json(target)
+            git = cls(Path(settings["git_directory"]), settings["repository"])
+        else:
+            git = cls(default)
+        if (state / "local-site-only").is_file():
+            git.pages_enabled = False
+        return git
 
     def execute(
         self, argv: list[str], label: str, *, data: bytes | None = None,
@@ -205,16 +210,30 @@ class ArchiveGit:
         return any(run["status"] != "completed" for run in self.actions_runs("hourly.yml"))
 
     def dispatch_cloud_if_missing(self, hour: str) -> str:
-        if self.hour_exists(self.fetch(timeout=12), hour):
-            return "already_archived"
-        if self.cloud_busy():
-            return "already_running"
-        self.execute(
-            ["gh", "workflow", "run", "hourly.yml", "--repo", self.repository, "--ref", "main",
-             "-f", "pages=1", "-f", "max_topics=0"],
-            "cloud_dispatch", timeout=12,
-        )
-        return "requested"
+        try:
+            base = self.fetch(timeout=12)
+        except RemoteError as exc:
+            if str(exc) not in {"git_fetch_failed", "git_fetch_unavailable"}:
+                raise
+        else:
+            if self.hour_exists(base, hour):
+                return "already_archived"
+        # Git transport and the Actions API can fail independently. The cloud
+        # workflow also verifies that the hour is absent before it collects.
+        for attempt in range(3):
+            try:
+                if self.cloud_busy():
+                    return "already_running"
+                self.execute(
+                    ["gh", "api", "--method", "POST", f"repos/{self.repository}/actions/workflows/hourly.yml/dispatches",
+                     "-f", "ref=main", "-f", "inputs[pages]=1", "-f", "inputs[max_topics]=0"],
+                    "cloud_dispatch", timeout=12,
+                )
+                return "requested"
+            except RemoteError:
+                if attempt == 2:
+                    raise
+                time.sleep(2)
 
     def capture_status(self, hour: str, state: str) -> None:
         self.execute([

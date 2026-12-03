@@ -248,7 +248,8 @@ def repair_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict,
             raise
         save_batch(
             state, manifest, batch, "reference_merge_finished",
-            reference_commit=candidate, pages="pending", reference_uploaded_at=stamp(), **details,
+            reference_commit=candidate, pages="pending" if git.pages_enabled else "disabled",
+            reference_uploaded_at=stamp(), **details,
         )
         return
     raise RemoteError("branch_advanced")

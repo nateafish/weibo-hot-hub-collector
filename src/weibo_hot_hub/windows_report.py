@@ -4,9 +4,24 @@ import argparse
 import os
 from datetime import datetime, timedelta
 from pathlib import Path
+from statistics import median
 from tempfile import NamedTemporaryFile
 
 from .windows_collector import BEIJING, archive_roots, hour_directory, now, read_json
+
+
+def batch_at(roots: tuple[Path, ...], hour: datetime) -> dict | None:
+    directory = hour_directory(hour.strftime("%Y/%m/%d/%H"))
+    for root in reversed(roots):
+        path = root / "batches" / directory / "batch.json"
+        if path.is_file():
+            return read_json(path)
+    return None
+
+
+def elapsed_minutes(batch: dict) -> tuple[int, int]:
+    elapsed = datetime.fromisoformat(batch["finished_at"]) - datetime.fromisoformat(batch["started_at"])
+    return divmod(round(elapsed.total_seconds()), 60)
 
 
 def render(state: Path, start: datetime, *, current: datetime) -> str:
@@ -26,22 +41,18 @@ def render(state: Path, start: datetime, *, current: datetime) -> str:
     for offset in range(24):
         hour = start + timedelta(hours=offset)
         label = hour.strftime("%m-%d %H:00")
-        key = hour.strftime("%Y/%m/%d/%H")
-        candidates = (root / "batches" / hour_directory(key) / "batch.json" for root in reversed(roots))
-        path = next((candidate for candidate in candidates if candidate.is_file()), None)
-        if path is None:
+        batch = batch_at(roots, hour)
+        if batch is None:
             status = "待触发" if current < hour else "本小时尚未落盘" if current < hour + timedelta(hours=1) else "未采到"
             rows.append(f"| {label} | — | — | — | — | {status} |")
             continue
-        batch = read_json(path)
         if batch.get("page_limit") != 8 or batch.get("benchmark"):
             rows.append(f"| {label} | — | — | — | — | 使用了其他翻页参数 |")
             continue
         summary = batch["summary"]
         covered = summary["topics_with_posts"]
         selected = batch["selected_count"]
-        elapsed = datetime.fromisoformat(batch["finished_at"]) - datetime.fromisoformat(batch["started_at"])
-        minutes, seconds = divmod(round(elapsed.total_seconds()), 60)
+        minutes, seconds = elapsed_minutes(batch)
         status = {
             "uploaded": "已上传",
             "duplicate": "远端已有，保留本地",
@@ -61,14 +72,43 @@ def render(state: Path, start: datetime, *, current: datetime) -> str:
     return "\n".join([*rows, ""])
 
 
-def refresh(state: Path) -> None:
-    setting = state / "first-day-report.json"
-    if not setting.is_file():
-        return
-    config = read_json(setting)
-    start = datetime.strptime(config["start"], "%Y/%m/%d/%H").replace(tzinfo=BEIJING)
-    output = Path(config["output"])
-    contents = render(state, start, current=now())
+def render_month(state: Path, start: datetime, end: datetime, *, current: datetime) -> str:
+    rows = [
+        "# 微博采集首月运行统计",
+        "",
+        f"北京时间 {start:%Y-%m-%d %H:%M} 至 {end:%Y-%m-%d %H:%M}。更新于 {current:%Y-%m-%d %H:%M:%S}。",
+        "汇总 Windows 原始批次。覆盖为写到微博的话题数与选中话题数。应到小时在该小时结束后计入。",
+        "",
+        "| 日期 | 落盘 / 已到小时 | 话题覆盖 | 微博条数 | 有效页 | 用时中位数 | 合并上传 | 本机待传 |",
+        "| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |",
+    ]
+    roots = archive_roots(state)
+    cursor = start
+    while cursor < end:
+        day = cursor.date()
+        hours = []
+        while cursor < end and cursor.date() == day:
+            hours.append(cursor)
+            cursor += timedelta(hours=1)
+        if hours[0] > current:
+            break
+        due = [hour for hour in hours if hour + timedelta(hours=1) <= current]
+        parts = [batch_at(roots, hour) for hour in due]
+        batches = [batch for batch in parts if batch and batch.get("collection") == "posts"]
+        covered = sum(batch["summary"]["topics_with_posts"] for batch in batches)
+        topics = sum(batch["selected_count"] for batch in batches)
+        posts = sum(batch["summary"]["posts"] for batch in batches)
+        pages = sum(batch["summary"]["pages"] for batch in batches)
+        durations = [minutes * 60 + seconds for minutes, seconds in map(elapsed_minutes, batches)]
+        mins, secs = divmod(round(median(durations)), 60) if durations else (0, 0)
+        duration = f"{mins} 分 {secs:02d} 秒" if durations else "—"
+        uploaded = sum(batch["status"] in {"uploaded", "duplicate"} for batch in batches)
+        pending = sum(batch["status"] == "pending" for batch in batches)
+        rows.append(f"| {day:%m-%d} | {len(batches)}/{len(due)} | {covered}/{topics} | {posts} | {pages} | {duration} | {uploaded} | {pending} |")
+    return "\n".join([*rows, ""])
+
+
+def write_report(output: Path, contents: str) -> None:
     with NamedTemporaryFile(dir=output.parent, delete=False) as handle:
         temporary = Path(handle.name)
         handle.write(contents.encode("utf-8"))
@@ -76,6 +116,19 @@ def refresh(state: Path) -> None:
         os.replace(temporary, output)
     finally:
         temporary.unlink(missing_ok=True)
+
+
+def refresh(state: Path) -> None:
+    setting = state / "first-day-report.json"
+    if not setting.is_file():
+        return
+    config = read_json(setting)
+    current = now()
+    start = datetime.strptime(config["start"], "%Y/%m/%d/%H").replace(tzinfo=BEIJING)
+    write_report(Path(config["output"]), render(state, start, current=current))
+    if "month_output" in config:
+        end = datetime.strptime(config["month_end"], "%Y/%m/%d/%H").replace(tzinfo=BEIJING)
+        write_report(Path(config["month_output"]), render_month(state, start, end, current=current))
 
 
 if __name__ == "__main__":

@@ -4,6 +4,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 from weibo_hot_hub.site_export import export_site_data
+from weibo_hot_hub.windows_site import update_files
 
 
 NOW = datetime(2026, 8, 12, 23, 0, tzinfo=ZoneInfo("Asia/Shanghai"))
@@ -87,6 +88,27 @@ def test_export_builds_daily_peak_and_links_topic(tmp_path: Path) -> None:
     assert day["hours"][0]["topics"][1]["topic_id"] == "t1"
     assert topics[0]["host"] == "主持人"
     assert topics[0]["peak_heat"] == 250
+
+
+def test_incremental_export_preserves_unaffected_topic_files(tmp_path: Path) -> None:
+    data, published, stage = (tmp_path / name for name in ("data", "published", "stage"))
+    for topic_id in ("t1", "t2"):
+        write_json(data / f"topics/{topic_id}/meta.json", {"topic_id": topic_id, "title": topic_id})
+    write_json(data / "topics/t2/post-index/2026/08/12/20.json",
+               {"captured_at": "2026-08-12T20:00:00+08:00", "pages": [["2"]]})
+    export_site_data(data, published, generated_at=NOW)
+    old_posts = published / "topics/t2/posts/2026-08-12.json"
+    original = old_posts.read_bytes()
+    write_json(data / "hotlists/2026/08/12/23.json", {
+        "captured_at": NOW.isoformat(),
+        "topics": [hot_topic("t1", "#t1#", 50, 1)],
+    })
+
+    export_site_data(data, stage, generated_at=NOW, previous_root=published, changed_topics={"t1"})
+    assert not (stage / "topics/t2").exists()
+    update_files(stage, published)
+    assert old_posts.read_bytes() == original
+    assert json.loads((published / "manifest.json").read_bytes())["latest_hour"] == "23"
 
 
 def test_export_deduplicates_daily_posts_and_converts_ai(tmp_path: Path) -> None:

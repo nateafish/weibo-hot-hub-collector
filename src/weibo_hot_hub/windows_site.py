@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import os
 import re
+import time
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -54,6 +55,37 @@ class SiteHandler(SimpleHTTPRequestHandler):
         pass
 
 
+def changed_data(git: ArchiveGit, previous: str, revision: str) -> list[tuple[bytes, bytes]] | None:
+    if not re.fullmatch(r"[0-9a-f]{40}", previous):
+        return None
+    try:
+        fields = git.git("diff", "--name-status", "--no-renames", "-z", previous, revision, "--", "data")
+    except RemoteError:
+        return None
+    if not fields:
+        return []
+    marks = fields.removesuffix(b"\0").split(b"\0")
+    return list(zip(marks[::2], marks[1::2], strict=True))
+
+
+def update_files(stage: Path, published: Path) -> None:
+    files = [path for path in stage.rglob("*.json") if path.name != "manifest.json"]
+    files.append(stage / "manifest.json")
+    for path in files:
+        dest = published / path.relative_to(stage)
+        if path.is_symlink() or not dest.resolve().is_relative_to(published):
+            raise RemoteError("unexpected_site_output")
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        for attempt in range(4):
+            try:
+                path.replace(dest)
+                break
+            except PermissionError:
+                if attempt == 3:
+                    raise
+                time.sleep(0.1)
+
+
 def refresh(root: Path, state: Path) -> int:
     with process_lock(state, "site-refresh.lock") as locked:
         if not locked:
@@ -68,9 +100,12 @@ def refresh(root: Path, state: Path) -> int:
             if current.get("revision") == revision:
                 return 0
             worktree = root / "archive-view"
-            if not worktree.is_dir():
+            if worktree.resolve() != worktree or not (worktree / ".git").is_file():
                 raise RemoteError("site_archive_view_missing")
             git = ArchiveGit(worktree)
+            common = git.git("rev-parse", "--path-format=absolute", "--git-common-dir").decode().strip()
+            if Path(common).resolve() != legacy_path.resolve():
+                raise RemoteError("unexpected_site_archive_view")
             if origin.repo != legacy_path:
                 git.git("fetch", "--quiet", "--no-tags", os.fspath(origin.repo), TRACKING_REF,
                         label="site_archive_fetch", timeout=180)
@@ -81,10 +116,27 @@ def refresh(root: Path, state: Path) -> int:
             output = (root / slot).resolve()
             if output != root / slot:
                 raise RemoteError("unexpected_site_output")
-            log(state, "local_site_refresh_started", revision=revision)
-            result = export_site_data(worktree / "data", output)
+            changes = changed_data(git, current.get("revision", ""), revision)
+            previous = None
+            topics = None
+            if current and changes is not None and all(status != b"D" for status, _ in changes):
+                previous = (root / current["slot"]).resolve()
+                if previous != root / current["slot"]:
+                    raise RemoteError("unexpected_site_output")
+                if not changes:
+                    atomic_json(root / "active-data.json", {**current, "revision": revision})
+                    return 0
+                topics = {
+                    path.split(b"/", 3)[2].decode()
+                    for _, path in changes if path.startswith(b"data/topics/") and path.count(b"/") >= 3
+                }
+            log(state, "local_site_refresh_started", revision=revision, incremental=previous is not None)
+            result = export_site_data(worktree / "data", output, previous_root=previous, changed_topics=topics)
             if not result["latest_date"]:
                 raise RemoteError("local_site_empty")
+            if previous is not None:
+                update_files(output, previous)
+                slot = current["slot"]
             atomic_json(root / "active-data.json", {"revision": revision, "slot": slot})
             log(state, "local_site_refreshed", revision=revision, latest_date=result["latest_date"],
                 latest_hour=result["latest_hour"], dates=len(result["available_dates"]), topics=result["topic_count"])

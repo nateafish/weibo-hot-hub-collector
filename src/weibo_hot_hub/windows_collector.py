@@ -10,6 +10,7 @@ import uuid
 from contextlib import contextmanager
 from datetime import datetime
 from pathlib import Path
+from threading import Thread
 from zoneinfo import ZoneInfo
 
 import httpx
@@ -192,6 +193,24 @@ def recover_batches(state: Path) -> None:
                 finish_batch(state, manifest.parent, batch)
 
 
+def check_cloud_start(state: Path, repo: Path, hour: str) -> None:
+    from .windows_publish import ArchiveGit, RemoteError
+
+    with process_lock(state, "cloud-dispatch.lock") as locked:
+        if not locked:
+            return
+        receipt = state / "cloud-request.json"
+        if receipt.is_file() and read_json(receipt).get("hour") == hour:
+            return
+        try:
+            result = ArchiveGit.from_state(state, repo).dispatch_cloud_if_missing(hour)
+            if result in {"already_archived", "requested"}:
+                atomic_json(receipt, {"hour": hour, "result": result})
+            log(state, "cloud_start_check", hour=hour, result=result)
+        except RemoteError as exc:
+            log(state, "cloud_start_unavailable", hour=hour, reason=str(exc))
+
+
 def capture(args: argparse.Namespace, invoked_at: str, *, smoke: bool = False) -> None:
     state = args.state
     profile = state / "chrome-profile"
@@ -215,21 +234,7 @@ def capture(args: argparse.Namespace, invoked_at: str, *, smoke: bool = False) -
             log(state, "local_hour_exists", hour=hour)
             return
         if posts_only and args.trigger == "scheduled":
-            from .windows_publish import ArchiveGit, RemoteError
-
-            try:
-                result = ArchiveGit.from_state(state, args.repo).dispatch_cloud_if_missing(hour)
-                log(state, "cloud_start_check", hour=hour, result=result)
-            except RemoteError as exc:
-                log(state, "cloud_start_unavailable", hour=hour, reason=str(exc))
-            started_at = now()
-            actual_hour = started_at.strftime("%Y/%m/%d/%H")
-            if actual_hour != hour and any(
-                (root / "batches" / hour_directory(actual_hour)).exists() for root in archive_roots(state)
-            ):
-                log(state, "local_hour_exists", hour=actual_hour)
-                return
-            hour = actual_hour
+            Thread(target=check_cloud_start, args=(state, args.repo, hour), daemon=True).start()
         if remote and base and remote.hour_exists(base, hour):
             log(state, "remote_hour_exists", hour=hour)
             return
@@ -352,6 +357,8 @@ def main() -> int:
                 if path in recent or batch["status"] == "pending":
                     print(json.dumps(batch, ensure_ascii=True))
         return 0
+    if args.command == "retry-upload" and args.trigger == "scheduled" and (state / "cloud-and-windows").is_file():
+        check_cloud_start(state, args.repo, now().strftime("%Y/%m/%d/%H"))
     with process_lock(state) as locked:
         if not locked:
             log(state, "busy", trigger=args.trigger, invoked_at=invoked_at)

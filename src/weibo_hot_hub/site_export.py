@@ -384,9 +384,27 @@ def _export_topics(
     output_root: Path,
     metas: dict[str, dict[str, Any]],
     hotlist_stats: dict[str, dict[str, Any]],
+    previous: dict[str, dict[str, Any]] | None = None,
+    changed_topics: set[str] | None = None,
 ) -> list[dict[str, Any]]:
     topic_index: list[dict[str, Any]] = []
     for topic_id, meta in sorted(metas.items(), key=lambda item: str(item[1].get("title") or "")):
+        stats = hotlist_stats.get(topic_id, {})
+        entry = {
+            "topic_id": topic_id,
+            "title": meta.get("title") or topic_id,
+            "category": meta.get("category"),
+            "host": (meta.get("host") or {}).get("screen_name"),
+            "first_seen_at": meta.get("first_seen_at"),
+            "last_seen_at": stats.get("last_seen_at") or meta.get("last_seen_at"),
+            "peak_heat": stats.get("peak_heat"),
+            "best_rank": stats.get("best_rank"),
+            "hours_seen": stats.get("hours_seen", 0),
+        }
+        prior = (previous or {}).get(topic_id)
+        if prior and changed_topics is not None and topic_id not in changed_topics and {**prior, **entry} == prior:
+            topic_index.append(prior)
+            continue
         topic_root = data_root / "topics" / topic_id
         output_topic_root = output_root / "topics" / topic_id
         snapshots = _snapshot_files(topic_root)
@@ -410,7 +428,6 @@ def _export_topics(
         latest_snapshot = None
         if snapshots:
             latest_snapshot = snapshots[sorted(snapshots)[-1]][-1]
-        stats = hotlist_stats.get(topic_id, {})
         summary = {
             "topic_id": topic_id,
             "meta": meta,
@@ -423,21 +440,7 @@ def _export_topics(
             "stats": stats,
         }
         _write_json(output_topic_root / "summary.json", summary)
-        topic_index.append(
-            {
-                "topic_id": topic_id,
-                "title": meta.get("title") or topic_id,
-                "category": meta.get("category"),
-                "host": (meta.get("host") or {}).get("screen_name"),
-                "first_seen_at": meta.get("first_seen_at"),
-                "last_seen_at": stats.get("last_seen_at") or meta.get("last_seen_at"),
-                "peak_heat": stats.get("peak_heat"),
-                "best_rank": stats.get("best_rank"),
-                "hours_seen": stats.get("hours_seen", 0),
-                "has_posts": bool(posts),
-                "has_ai": bool(versions or reference_trace),
-            }
-        )
+        topic_index.append({**entry, "has_posts": bool(posts), "has_ai": bool(versions or reference_trace)})
     _write_json(output_root / "topics" / "index.json", topic_index)
     recent = sorted(topic_index, key=lambda row: (row.get("last_seen_at") or "", row["topic_id"]), reverse=True)[:300]
     _write_json(output_root / "topics" / "recent.json", {"total": len(topic_index), "topics": recent})
@@ -449,7 +452,12 @@ def export_site_data(
     output_root: Path,
     *,
     generated_at: datetime | None = None,
+    previous_root: Path | None = None,
+    changed_topics: set[str] | None = None,
 ) -> dict[str, Any]:
+    previous = {}
+    if previous_root is not None:
+        previous = {row["topic_id"]: row for row in _read_json(previous_root / "topics" / "index.json", [])}
     if output_root.exists():
         shutil.rmtree(output_root)
     output_root.mkdir(parents=True, exist_ok=True)
@@ -458,7 +466,7 @@ def export_site_data(
     dates, latest_date, latest_hour, stats = _export_hotlists(
         data_root, output_root, title_to_id, run_topics
     )
-    topics = _export_topics(data_root, output_root, metas, stats)
+    topics = _export_topics(data_root, output_root, metas, stats, previous, changed_topics)
     now = generated_at or datetime.now(ZoneInfo("Asia/Shanghai")).replace(microsecond=0)
     manifest = {
         "generated_at": now.isoformat(),
