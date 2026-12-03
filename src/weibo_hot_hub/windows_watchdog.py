@@ -54,7 +54,21 @@ def site_hour_available(hour: str, evidence: dict) -> bool:
             if response.status != 200:
                 return False
             entry = json.load(response)["hours"].get(slot, {})
-            return entry.get("pages") == sample["pages"] and entry.get("unique_posts") == sample["unique_posts"]
+            if entry.get("pages") != sample["pages"] or entry.get("unique_posts") != sample["unique_posts"]:
+                return False
+            source = evidence.get("site_reference_sample")
+            if source is None:
+                return True
+            connection.request("GET", f"/site-data/topics/{source['topic']}/ai/{source['version']}.json")
+            response = connection.getresponse()
+            if response.status != 200:
+                return False
+            posts = json.load(response).get("reference_trace", {}).get("posts", [])
+            return any(
+                post["mid"] == source["mid"] and post.get("url") == source["url"]
+                and (not source["excerpt"] or post.get("excerpt") == source["excerpt"])
+                for post in posts
+            )
         except (OSError, HTTPException, ValueError, KeyError):
             return False
 

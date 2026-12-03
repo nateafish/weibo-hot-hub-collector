@@ -11,7 +11,7 @@ from .windows_collector import BEIJING, archive_roots, hour_directory, read_json
 from .windows_publish import ArchiveGit, answer_path, archive_hour
 
 
-AUDIT_VERSION = 2
+AUDIT_VERSION = 3
 
 
 def record_time(value: str, hour: str) -> None:
@@ -81,8 +81,10 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
     post_totals = counts()
     reference_totals = counts()
     reference_posts = accounts = ordinary_posts = pages = 0
+    reference_links = reference_excerpts = 0
     lookups = []
     sample = None
+    reference_sample = None
     with git.blobs(revision) as read:
         cloud = json.loads(read(f"data/runs/{suffix}"))
         hotlist = json.loads(read(f"data/hotlists/{suffix}"))
@@ -149,8 +151,10 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
         for path in refs:
             snapshot = json.loads(read(path))
             record_time(snapshot["capture_hour"], hour)
-            topic_root = "/".join(path.split("/")[:3])
-            published_answer = read(f"{topic_root}/{answer_path(snapshot['answer_path'])}")
+            topic = path.split("/")[2]
+            topic_root = f"data/topics/{topic}"
+            answer = answer_path(snapshot["answer_path"])
+            published_answer = read(f"{topic_root}/{answer}")
             if not published_answer:
                 raise ValueError(f"reference answer missing in {path}")
             if ai_batch is not None:
@@ -163,7 +167,20 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
             posts = snapshot["posts"]
             if len(posts) != snapshot["reported_count"] or len(posts) != len({row["mid"] for row in posts}):
                 raise ValueError(f"reference index count mismatch in {path}")
+            trace = json.loads(read(f"{topic_root}/{answer.with_suffix('.references.json')}") or b"{}")
+            trace_posts = {row["mid"]: row for row in trace.get("posts", [])}
             for post in posts:
+                row = trace_posts.get(post["mid"], {})
+                reference_links += bool(row.get("url"))
+                reference_excerpts += bool(row.get("excerpt"))
+                if row.get("url") and (
+                    reference_sample is None or (not reference_sample["excerpt"] and row.get("excerpt"))
+                ):
+                    reference_sample = {
+                        "topic": topic,
+                        "version": "-".join(answer.parts[1:]).removesuffix(".md"),
+                        "mid": post["mid"], "url": row["url"], "excerpt": row.get("excerpt"),
+                    }
                 accounts += bool(post.get("account"))
                 check_counts(post["engagement"], reference_totals)
             reference_posts += len(posts)
@@ -174,13 +191,14 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
         "hotlist": len(hotlist["topics"]), "ordinary_posts": ordinary_posts,
         "ordinary_pages": pages, "post_engagement": post_totals, "reference_posts": reference_posts,
         "reference_indices": len(refs), "references_with_account": accounts, "reference_engagement": reference_totals,
+        "references_with_link": reference_links, "references_with_excerpt": reference_excerpts,
         "window_started_at": local["started_at"], "window_finished_at": local["finished_at"],
         "window_invoked_at": window["invoked_at"], "window_trigger": window["trigger"], "window_commit": window.get("commit"),
         "enrichment_started_at": cloud.get("started_at"), "enrichment_finished_at": cloud.get("finished_at"),
         "enrichment_source": source, "enrichment_invoked_at": enrichment.get("invoked_at"),
         "enrichment_trigger": enrichment.get("trigger"), "enrichment_commit": enrichment.get("commit"),
         "enrichment_selected": cloud["selected_count"], "enrichment_summary": cloud["summary"],
-        "supplement_lookups": lookups, "site_post_sample": sample,
+        "supplement_lookups": lookups, "site_post_sample": sample, "site_reference_sample": reference_sample,
     }
 
 

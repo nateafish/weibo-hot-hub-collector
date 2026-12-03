@@ -187,6 +187,7 @@ def render_acceptance(state: Path, start: datetime, *, current: datetime) -> str
         coverage.append(
             f"| {label} | {summary.get('metrics_saved', '—')}/{data.get('enrichment_selected', '—')} | "
             f"{ai_results} | {data['references_with_account']}/{data['reference_posts']} | "
+            f"{data.get('references_with_link', '—')}／{data.get('references_with_excerpt', '—')} | "
             f"{field_counts(data['post_engagement'])} | {field_counts(data['reference_engagement'])} |"
         )
     lines.extend(["", f"公开归档已核对 {archived}/24 轮，公开归档和本机网站均已核对 {passed}/24 轮。"
@@ -195,9 +196,9 @@ def render_acceptance(state: Path, start: datetime, *, current: datetime) -> str
         lines.extend([
             "## 智搜覆盖与互动量", "",
             "互动量列按转发、评论、点赞、阅读排序，各数字为平台返回该字段的记录数。明确的 0 计入有值。",
-            "认证资料包含平台明确提供的未认证状态。", "",
-            "| 归档小时 | 已获取话题指标 | 智搜新答／原答不变／拒答 | 引用含认证资料 | 普通互动量有值 | 引用互动量有值 |",
-            "| --- | ---: | ---: | ---: | ---: | ---: |",
+            "认证资料包含平台明确提供的未认证状态。信源追溯的正文摘录每条最多 240 字。", "",
+            "| 归档小时 | 已获取话题指标 | 智搜新答／原答不变／拒答 | 引用含认证资料 | 引用有原帖链接／正文摘录 | 普通互动量有值 | 引用互动量有值 |",
+            "| --- | ---: | ---: | ---: | ---: | ---: | ---: |",
             *coverage, "",
         ])
     return "\n".join(lines)
