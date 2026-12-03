@@ -1,0 +1,228 @@
+import json
+from contextlib import nullcontext
+from datetime import datetime
+from pathlib import Path
+
+import pytest
+
+from weibo_hot_hub.ai_search import normalize_ai_answer
+from weibo_hot_hub.hotlist import HotTopic
+from weibo_hot_hub.post_hourly import run_posts_hourly
+from weibo_hot_hub.storage import atomic_json, save_ai_answer
+from weibo_hot_hub.weibo import Post
+from weibo_hot_hub.windows_collector import recover_batches
+from weibo_hot_hub.windows_publish import ArchiveCollision, ArchiveGit, json_bytes, merge_archive, merge_post_index
+from weibo_hot_hub.windows_reference import supplement_snapshot
+
+
+HOUR = "2026/12/03/10"
+PREFIX = "data/topics/sample"
+
+
+def archive(tmp_path: Path) -> Path:
+    root = tmp_path / "data"
+    for kind in ("hotlists", "runs"):
+        atomic_json(root / kind / (HOUR + ".json"), {"captured_at": "2026-12-03T10:00:00+08:00"})
+    return root
+
+
+def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):
+    data = archive(tmp_path)
+    topic = data / "topics/sample"
+    old_at = "2026-12-03T10:00:00+08:00"
+    new_at = "2026-12-03T11:00:00+08:00"
+    trend = topic / "trends/2026/12-03.jsonl"
+    trend.parent.mkdir(parents=True)
+    trend.write_text('{"capture_hour":"2026-12-03T10+0800","reads":3}\n', encoding="utf-8")
+    atomic_json(topic / "meta.json", {"title": "early", "first_seen_at": old_at, "last_seen_at": old_at})
+    atomic_json(topic / "ai/state.json", {"capture_hour": old_at, "path": "ai/2026/12/03/100000-old.md"})
+    atomic_json(topic / "posts/objects/123.json", {"mid": "123", "body": "local"})
+    remote = {
+        f"{PREFIX}/meta.json": json_bytes({"title": "later", "first_seen_at": new_at, "last_seen_at": new_at}),
+        f"{PREFIX}/ai/state.json": json_bytes({"capture_hour": new_at, "path": "ai/2026/12/03/110000-new.md"}),
+        f"{PREFIX}/posts/objects/123.json": json_bytes({"mid": "123", "body": "remote"}),
+        f"{PREFIX}/trends/2026/12-03.jsonl": b'{"capture_hour":"2026-12-03T11+0800","reads":22}\n',
+    }
+    files = merge_archive(data, HOUR, remote.get)
+    assert json.loads(files[f"{PREFIX}/meta.json"]) == {"title": "later", "first_seen_at": old_at, "last_seen_at": new_at}
+    assert f"{PREFIX}/ai/state.json" not in files
+    assert f"{PREFIX}/posts/objects/123.json" not in files
+    trends = [json.loads(row) for row in files[f"{PREFIX}/trends/2026/12-03.jsonl"].splitlines()]
+    assert [row["reads"] for row in trends] == [3, 22]
+
+
+def test_existing_hour_or_conflicting_snapshot_is_protected(tmp_path):
+    data = archive(tmp_path)
+    with pytest.raises(ArchiveCollision, match="existing_hour_record"):
+        merge_archive(data, HOUR, {f"data/runs/{HOUR}.json": b"{}"}.get)
+    relative = f"topics/sample/post-index/{HOUR}.json"
+    atomic_json(data / relative, {"pages": [["local"]]})
+    with pytest.raises(ArchiveCollision, match="existing_archive_file"):
+        merge_archive(data, HOUR, {f"data/{relative}": b'{"pages":[["remote"]]}\n'}.get)
+
+
+def test_identical_ai_answer_reuses_existing_markdown_and_keeps_hourly_reference(tmp_path):
+    data = archive(tmp_path)
+    topic = data / "topics/sample"
+    old_path = "ai/2026/12/03/090000-aaaa.md"
+    local_path = "ai/2026/12/03/100000-bbbb.md"
+    reference = f"reference-index/{HOUR}/100000-abcd.json"
+    body = topic / local_path
+    body.parent.mkdir(parents=True)
+    body.write_text("same answer", encoding="utf-8")
+    atomic_json(topic / "ai/state.json", {
+        "capture_hour": "2026-12-03T10:00:00+08:00", "path": local_path, "revision_sha256": "same",
+    })
+    atomic_json(topic / reference, {"answer_path": local_path, "posts": []})
+    remote = {
+        f"{PREFIX}/ai/state.json": json_bytes({
+            "capture_hour": "2026-12-03T09:00:00+08:00", "path": old_path, "revision_sha256": "same",
+        }),
+        f"{PREFIX}/{old_path}": b"same answer",
+    }
+    files = merge_archive(data, HOUR, remote.get)
+    assert f"{PREFIX}/{local_path}" not in files
+    assert json.loads(files[f"{PREFIX}/{reference}"])["answer_path"] == old_path
+
+
+def test_ai_paths_use_capture_date_when_collection_crosses_midnight(tmp_path):
+    started = datetime.fromisoformat("2026-12-03T23:00:00+08:00")
+    observed = datetime.fromisoformat("2026-12-04T00:02:30+08:00")
+    answer = normalize_ai_answer({
+        "query": "#sample#", "msg": "sample answer", "version": "1",
+        "reliable_tips": {"normal_mids": ["123"]},
+    })
+    output = save_ai_answer(tmp_path, "sample", observed, answer, "https://s.weibo.com/", capture_hour=started)
+    assert output is not None
+    topic = tmp_path / "topics/sample"
+    assert output.relative_to(topic).as_posix().startswith("ai/2026/12/03/")
+    [reference] = (topic / "reference-index/2026/12/03/23").glob("*.json")
+    assert json.loads(reference.read_bytes())["answer_path"] == output.relative_to(topic).as_posix()
+
+
+def test_recovery_finalizes_complete_capture_and_leaves_incomplete_capture(tmp_path):
+    completed = tmp_path / "in-progress" / "completed"
+    data = archive(completed)
+    record = data / "runs" / (HOUR + ".json")
+    atomic_json(record, {
+        "captured_at": "2026-12-03T10:00:00+08:00",
+        "finished_at": "2026-12-03T11:04:00+08:00",
+        "status": "ok",
+        "summary": {},
+        "hotlist_count": 51,
+        "selected_count": 51,
+    })
+    atomic_json(completed / "batch.json", {
+        "id": "completed", "hour": HOUR, "status": "collecting", "trigger": "scheduled",
+    })
+    incomplete = tmp_path / "in-progress/incomplete"
+    atomic_json(incomplete / "batch.json", {
+        "id": "incomplete", "hour": "2026/12/03/09", "status": "collecting", "trigger": "scheduled",
+    })
+
+    recover_batches(tmp_path)
+
+    ready = tmp_path / "batches/2026-12-03-10"
+    stored = json.loads((ready / "batch.json").read_bytes())
+    assert stored["status"] == "pending"
+    assert stored["finished_at"] == "2026-12-03T11:04:00+08:00"
+    assert json.loads((ready / "data/runs" / (HOUR + ".json")).read_bytes())["collector"]["batch_id"] == "completed"
+    assert (incomplete / "batch.json").exists()
+
+
+def test_split_merge_keeps_original_posts_and_observations(tmp_path):
+    data = tmp_path / "data"
+    topic = data / "topics/sample"
+    index = f"post-index/{HOUR}.json"
+    captured = {"topic_id": "sample", "captured_at": "2026-12-03T10:00:00+08:00"}
+    old = {
+        **captured, "pages": [["1", "2"]],
+        "engagement": {"1": {"reposts_count": 0, "views_count": None}},
+    }
+    new = {
+        **captured, "pages": [["1", "3"], ["4", "2"]],
+        "engagement": {"1": {"reposts_count": 13, "views_count": 50, "source": "mobile_mblog"}},
+    }
+    assert merge_post_index(old, new)["pages"] == [["1", "2"], ["3"], ["4"]]
+    atomic_json(topic / index, new)
+    atomic_json(topic / "posts/objects/3.json", {"mid": "3"})
+    atomic_json(data / "post-runs" / (HOUR + ".json"), captured)
+    files = merge_archive(data, HOUR, {f"{PREFIX}/{index}": json_bytes(old)}.get, posts_only=True)
+    stored = json.loads(files[f"{PREFIX}/{index}"])
+    assert stored["engagement"]["1"]["reposts_count"] == 0
+    assert stored["engagement"]["1"]["views_count"] == 50
+    assert stored["engagement"]["1"]["field_observations"]["views_count"]["source"] == "mobile_mblog"
+    assert f"{PREFIX}/posts/objects/3.json" in files
+    assert f"data/post-runs/{HOUR}.json" in files
+    assert not any(path.startswith(("data/hotlists/", "data/runs/")) for path in files)
+
+
+def test_benchmark_still_finishes_first_page_for_every_topic(tmp_path, monkeypatch):
+    from weibo_hot_hub import post_hourly
+
+    clock = [0]
+    seen = []
+    topics = [
+        HotTopic(1, "one", "#one#", "https://s.weibo.com/", 1, None),
+        HotTopic(2, "two", "#two#", "https://s.weibo.com/", 1, None),
+    ]
+    for name in ("hotlist_client", "topic_client", "mobile_client"):
+        monkeypatch.setattr(post_hourly, name, lambda *_: nullcontext(None))
+    monkeypatch.setattr(post_hourly.time, "monotonic", lambda: clock[0])
+    monkeypatch.setattr(post_hourly, "fetch_hotlist", lambda _http: topics)
+    monkeypatch.setattr(post_hourly, "check_mobile_login", lambda _http: True)
+    monkeypatch.setattr(post_hourly, "fetch_topic_identity", lambda _http, q: (q.strip("#"), q))
+    monkeypatch.setattr(post_hourly, "_sleep_with_jitter", lambda *_: None)
+
+    def page(_http, query, **kwargs):
+        seen.append((query, kwargs["start_page"]))
+        clock[0] += 901
+        return [[Post(str(len(seen)), None, None, None, "sample", None)]]
+
+    monkeypatch.setattr(post_hourly, "collect_mobile_search_pages", page)
+    report = run_posts_hourly(
+        tmp_path / "data", started_at=datetime.fromisoformat("2026-12-03T10:00:00+08:00"),
+        pc_cookie="", mobile_cookie="", error_message=str, max_pages=None,
+    )
+    assert seen == [("#one#", 1), ("#two#", 1)]
+    assert report["summary"]["topics_with_posts"] == 2
+    assert report["at_30_minutes"]["topics_with_posts"] == 1
+    assert report["at_30_minutes"]["complete_rounds"] == 0
+
+
+@pytest.mark.parametrize(
+    ("archived", "running", "outcome"),
+    [(True, False, "already_archived"), (False, True, "already_running"), (False, False, "requested")],
+)
+def test_cloud_dispatch_runs_only_when_needed(tmp_path, monkeypatch, archived, running, outcome):
+    git = ArchiveGit(tmp_path)
+    dispatched = []
+    monkeypatch.setattr(git, "fetch", lambda **_kwargs: "base")
+    monkeypatch.setattr(git, "hour_exists", lambda _sha, _hour: archived)
+    monkeypatch.setattr(git, "cloud_busy", lambda: running)
+    monkeypatch.setattr(git, "execute", lambda argv, *_args, **_kwargs: dispatched.append(argv))
+    assert git.dispatch_cloud_if_missing(HOUR) == outcome
+    assert bool(dispatched) == (outcome == "requested")
+
+
+def test_reference_fallback_preserves_zero_and_records_real_observation_source():
+    doc = {
+        "posts": [{"mid": "1", "account": None, "engagement": {
+            "reposts_count": 0, "comments_count": None, "attitudes_count": None, "views_count": None,
+        }}],
+        "resolved_count": 0,
+    }
+    sources = {"1": [
+        {"account": {"badge": "蓝V"}, "engagement": {
+            "reposts_count": 4, "comments_count": 1, "source": "pc_search_card",
+            "observed_at": "2026-12-03T04:20:00+00:00",
+        }},
+        {"engagement": {"attitudes_count": 0, "source": "mobile_mblog"}},
+    ]}
+    [post] = supplement_snapshot(doc, sources)["posts"]
+    assert post["account"]["badge"] == "蓝V"
+    assert post["engagement"]["reposts_count"] == 0
+    assert post["engagement"]["comments_count"] == 1
+    assert post["engagement"]["attitudes_count"] == 0
+    assert post["engagement"]["views_count"] is None
+    assert post["engagement"]["field_observations"]["comments_count"]["source"] == "pc_search_card"
