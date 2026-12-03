@@ -19,6 +19,7 @@ from .weibo import (
     check_mobile_login,
     collect_mobile_search_pages,
     mobile_client,
+    retry_transient,
 )
 
 
@@ -32,6 +33,10 @@ class TopicPosts:
     first_observed_at: str | None = None
     last_observed_at: str | None = None
     elapsed_after_pages: list[float] = field(default_factory=list)
+    page_retries: int = 0
+
+    def record_retry(self) -> None:
+        self.page_retries += 1
 
     def save(self, data: Path, captured_at: datetime) -> dict:
         if self.pages:
@@ -42,6 +47,7 @@ class TopicPosts:
             "query": self.topic.query,
             "topic_id": self.topic_id,
             "pages": len(self.pages),
+            "page_retries": self.page_retries,
             "unique_posts": len(self.seen),
             "stop": self.stop,
             "first_observed_at": self.first_observed_at,
@@ -63,7 +69,7 @@ def run_posts_hourly(
     captured_at = started_at.replace(minute=0, second=0, microsecond=0)
     start = time.monotonic()
     with hotlist_client(pc_cookie) as http:
-        hotlist = fetch_hotlist(http)
+        hotlist = retry_transient(lambda: fetch_hotlist(http))
     save_hotlist(data, captured_at, hotlist)
     selected = hotlist[:max_topics] if max_topics else hotlist
     work: list[TopicPosts] = []
@@ -71,12 +77,12 @@ def run_posts_hourly(
     reason = "page_limit"
     rounds_at_30 = 0
     with topic_client() as topics, mobile_client(mobile_cookie) as mobile:
-        if not check_mobile_login(mobile):
+        if not retry_transient(lambda: check_mobile_login(mobile)):
             raise LoginRequired("mobile_api_config_reports_logged_out")
         identities = set()
         for topic in selected:
             try:
-                topic_id, _ = fetch_topic_identity(topics, topic.query)
+                topic_id, _ = retry_transient(lambda: fetch_topic_identity(topics, topic.query))
             except Exception as exc:
                 skipped.append({"query": topic.query, "error": error_message(exc)})
                 if is_rate_limit_error(str(exc)):
@@ -99,9 +105,12 @@ def run_posts_hourly(
                 for topic in active:
                     _sleep_with_jitter(2.5, 0.35)
                     try:
-                        [posts] = collect_mobile_search_pages(
-                            mobile, topic.topic.query, pages=1, start_page=page, attempts=1,
-                            verify_login=False, fetch_full_text=page == 1,
+                        [posts] = retry_transient(
+                            lambda: collect_mobile_search_pages(
+                                mobile, topic.topic.query, pages=1, start_page=page, attempts=1,
+                                verify_login=False, fetch_full_text=page == 1,
+                            ),
+                            on_retry=topic.record_retry,
                         )
                     except Exception as exc:
                         if is_rate_limit_error(str(exc)):
@@ -114,12 +123,15 @@ def run_posts_hourly(
                             else error_message(exc)
                         )
                         continue
-                    new = [post for post in posts if post.mid.isascii() and post.mid.isdecimal() and post.mid not in topic.seen]
+                    new = []
+                    for post in posts:
+                        if post.mid.isascii() and post.mid.isdecimal() and post.mid not in topic.seen:
+                            topic.seen.add(post.mid)
+                            new.append(post)
                     if not new:
                         topic.stop = "no_new_results"
                         continue
                     topic.pages.append(new)
-                    topic.seen.update(post.mid for post in new)
                     topic.elapsed_after_pages.append(time.monotonic() - start)
                     observed = datetime.now(started_at.tzinfo).isoformat(timespec="seconds")
                     topic.first_observed_at = topic.first_observed_at or observed
@@ -145,6 +157,9 @@ def run_posts_hourly(
         for topic in work
     ]
     page_counts = [len(pages) for pages in by_topic_at_30] + [0] * (len(selected) - len(work))
+    expected_stops = {"page_limit", "topics_exhausted_or_at_target", "benchmark_round_finished",
+                      "no_more_results", "no_new_results"}
+    complete = successful == len(selected) and all(record["stop"] in expected_stops for record in records)
     report = {
         "captured_at": captured_at.isoformat(),
         "started_at": started_at.isoformat(timespec="seconds"),
@@ -159,6 +174,7 @@ def run_posts_hourly(
             "topics_with_posts": successful,
             "pages": sum(record["pages"] for record in records),
             "posts": sum(record["unique_posts"] for record in records),
+            "page_retries": sum(record["page_retries"] for record in records),
         },
         "at_30_minutes": {
             "topics_with_posts": sum(bool(pages) for pages in by_topic_at_30),
@@ -169,7 +185,7 @@ def run_posts_hourly(
             "pages_per_topic_median": median(page_counts),
             "pages_per_topic_max": max(page_counts),
         },
-        "status": "ok" if successful == len(selected) else "degraded",
+        "status": "ok" if complete else "degraded",
         "topics": records,
         "unresolved_topics": skipped,
     }

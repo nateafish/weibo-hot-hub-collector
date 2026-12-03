@@ -158,20 +158,26 @@ class ArchiveGit:
 
     def execute(
         self, argv: list[str], label: str, *, data: bytes | None = None,
-        extra_env: dict | None = None, timeout: int = 45, check: bool = True,
+        extra_env: dict | None = None, timeout: int = 45, check: bool = True, attempts: int = 1,
     ) -> subprocess.CompletedProcess[bytes]:
-        try:
-            result = subprocess.run(
-                argv, input=data, capture_output=True, cwd=self.repo,
-                env={**self.env, **(extra_env or {})}, timeout=timeout,
-            )
-        except (OSError, subprocess.TimeoutExpired):
-            raise RemoteError(label + "_unavailable") from None
-        if check and result.returncode:
-            if label == "git_push" and any(token in result.stdout + result.stderr for token in (b"non-fast-forward", b"fetch first")):
-                raise RemoteError("branch_advanced")
-            raise RemoteError(label + "_failed")
-        return result
+        error = label + "_unavailable"
+        for attempt in range(attempts):
+            try:
+                result = subprocess.run(
+                    argv, input=data, capture_output=True, cwd=self.repo,
+                    env={**self.env, **(extra_env or {})}, timeout=timeout,
+                )
+            except (OSError, subprocess.TimeoutExpired):
+                error = label + "_unavailable"
+            else:
+                if not check or not result.returncode:
+                    return result
+                if label == "git_push" and any(token in result.stdout + result.stderr for token in (b"non-fast-forward", b"fetch first")):
+                    raise RemoteError("branch_advanced")
+                error = label + "_failed"
+            if attempt + 1 < attempts:
+                time.sleep(attempt + 1)
+        raise RemoteError(error)
 
     def git(self, *args: str, label: str = "git", **kwargs) -> bytes:
         return self.execute(self.command + list(args), label, **kwargs).stdout
@@ -183,7 +189,7 @@ class ArchiveGit:
             raise RemoteError("unexpected_push_origin")
         self.git(
             "fetch", "--quiet", "--no-tags", "origin", "refs/heads/main:refs/remotes/origin/main",
-            label="git_fetch", timeout=timeout,
+            label="git_fetch", timeout=timeout, attempts=3,
         )
         return self.git("rev-parse", "refs/remotes/origin/main").decode().strip()
 
@@ -202,7 +208,7 @@ class ArchiveGit:
     def actions_runs(self, workflow: str) -> list[dict]:
         payload = self.execute(
             ["gh", "api", f"repos/{self.repository}/actions/workflows/{workflow}/runs?branch=main&per_page=25"],
-            "github_actions_status", timeout=18,
+            "github_actions_status", timeout=18, attempts=2,
         ).stdout
         return json.loads(payload)["workflow_runs"]
 
@@ -445,6 +451,7 @@ def publish_batch(git: ArchiveGit, state: Path, manifest: Path, batch: dict) -> 
     hotlist, run = (f"data/{part}/{batch['hour']}.json" for part in ("hotlists", "runs"))
     posts_only = batch.get("collection") == "posts"
     published_report = f"data/post-runs/{batch['hour']}.json" if posts_only else run
+    reason = "branch_advanced"
     for _ in range(3):
         base = git.fetch()
         archive_present = git.has_blob(base, hotlist)
@@ -487,15 +494,16 @@ def publish_batch(git: ArchiveGit, state: Path, manifest: Path, batch: dict) -> 
         try:
             git.push(sha)
         except RemoteError as exc:
-            if str(exc) != "branch_advanced":
+            reason = str(exc)
+            if reason not in {"branch_advanced", "git_push_failed", "git_push_unavailable"}:
                 raise
-            log(state, "branch_advanced", hour=batch["hour"], previous_head=base)
+            log(state, "upload_push_retry", hour=batch["hour"], previous_head=base, reason=reason)
             continue
         save_batch(state, manifest, batch, "upload_finished", status="uploaded", commit=sha,
                    repository=git.repository, uploaded_at=stamp(),
                    pages="pending" if git.pages_enabled else "disabled", last_error=None, **details)
         return
-    raise RemoteError("branch_advanced")
+    raise RemoteError(reason)
 
 
 def pages_status(git: ArchiveGit, state: Path, manifest: Path, batch: dict, *, retry: bool) -> bool:
