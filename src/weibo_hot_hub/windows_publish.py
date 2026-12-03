@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 
 from .storage import atomic_json, canonical_json
 from .weibo import ENGAGEMENT_FIELDS
-from .windows_collector import BEIJING, archive_roots, log, now, read_json, safe_error, stamp
+from .windows_collector import BEIJING, archive_roots, log, now, process_lock, read_json, safe_error, stamp
 
 
 REPOSITORY = "nateafish/weibo-hot-hub"
@@ -241,10 +241,11 @@ class ArchiveGit:
                     raise
                 time.sleep(2)
 
-    def capture_status(self, hour: str, state: str) -> None:
+    def capture_status(self, hour: str, state: str, *, enrichment: bool = False) -> None:
+        scope = "windows-enrichment" if enrichment else "windows"
         self.execute([
             "gh", "api", "--method", "POST", f"repos/{self.repository}/statuses/{COORDINATION_COMMIT}",
-            "-f", f"context=weibo/windows/{hour}", "-f", f"state={state}",
+            "-f", f"context=weibo/{scope}/{hour}", "-f", f"state={state}",
             "-f", "description=Windows hourly collector",
         ], "github_capture_status", timeout=9)
 
@@ -538,21 +539,31 @@ def pages_status(git: ArchiveGit, state: Path, manifest: Path, batch: dict, *, r
 
 
 def process_queue(state: Path, repo: Path, *, pages_only: bool = False) -> int:
+    with process_lock(state, "upload.lock") as locked:
+        if not locked:
+            return 0
+        return upload_batches(state, repo, pages_only=pages_only)
+
+
+def upload_batches(state: Path, repo: Path, *, pages_only: bool) -> int:
     git = ArchiveGit.from_state(state, repo)
     failures = False
     retry_pages = pages_only
     refreshed_pages = False
     uploads_available = not pages_only
     pages_available = git.pages_enabled
-    manifests = (path for root in archive_roots(state) for path in (root / "batches").glob("*/batch.json"))
-    for manifest in sorted(manifests, key=lambda path: path.parent.name):
+    manifests = (
+        path for root in archive_roots(state) for group in ("enrichment-batches", "batches")
+        for path in (root / group).glob("*/batch.json")
+    )
+    for manifest in sorted(manifests, key=lambda path: (path.parent.name, path.parent.parent.name != "enrichment-batches")):
         batch = read_json(manifest)
         if uploads_available and batch["status"] == "pending":
             try:
                 publish_batch(git, state, manifest, batch)
                 if batch.get("windows_claimed") and batch["status"] in {"uploaded", "duplicate"}:
                     try:
-                        git.capture_status(batch["hour"], "success")
+                        git.capture_status(batch["hour"], "success", enrichment=batch.get("collection") == "enrichment")
                     except RemoteError as exc:
                         log(state, "capture_status_unavailable", hour=batch["hour"], reason=str(exc))
             except (RemoteError, ArchiveCollision) as exc:

@@ -49,12 +49,23 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
     post_totals = counts()
     reference_totals = counts()
     reference_posts = accounts = ordinary_posts = pages = 0
+    lookups = []
     with git.blobs(revision) as read:
         cloud = json.loads(read(f"data/runs/{suffix}"))
         hotlist = json.loads(read(f"data/hotlists/{suffix}"))
         remote = json.loads(read(f"data/post-runs/{suffix}"))
         for record in (cloud, hotlist, local, remote):
             record_time(record["captured_at"], hour)
+        supplement = read(f"data/reference-runs/{suffix}")
+        if supplement:
+            report = json.loads(supplement)
+            record_time(report["captured_at"], hour)
+            lookups = report.get("lookups", [])
+            for lookup in lookups:
+                begin = datetime.fromisoformat(lookup["started_at"])
+                end = datetime.fromisoformat(lookup["finished_at"])
+                if begin.utcoffset() is None or end.utcoffset() is None or begin > end:
+                    raise ValueError("invalid supplement observation time")
         if (len(hotlist["topics"]) != cloud["hotlist_count"]
                 or remote["collector"]["batch_id"] != local["collector"]["batch_id"]
                 or remote["summary"] != local["summary"]):
@@ -98,6 +109,10 @@ def audit(state: Path, git: ArchiveGit, revision: str, hour: str) -> dict:
         "hour": hour, "commit": revision, "hotlist": len(hotlist["topics"]), "ordinary_posts": ordinary_posts,
         "ordinary_pages": pages, "post_engagement": post_totals, "reference_posts": reference_posts,
         "reference_indices": len(refs), "references_with_account": accounts, "reference_engagement": reference_totals,
+        "window_started_at": local["started_at"], "window_finished_at": local["finished_at"],
+        "enrichment_started_at": cloud.get("started_at"), "enrichment_finished_at": cloud.get("finished_at"),
+        "enrichment_source": cloud.get("collector", {}).get("role") or "github_actions",
+        "supplement_lookups": lookups,
     }
 
 

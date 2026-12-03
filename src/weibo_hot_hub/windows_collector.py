@@ -43,6 +43,14 @@ def hour_directory(hour: str) -> str:
     return hour.replace("/", "-")
 
 
+def local_enrichment_primary(state: Path, hour: str) -> bool:
+    setting = state / "local-enrichment-from.txt"
+    if not setting.is_file():
+        return False
+    start = setting.read_text(encoding="ascii").strip()
+    return len(start) == 10 and start.isdigit() and hour.replace("/", "") >= start
+
+
 def configured_path(state: Path, filename: str, default: Path) -> Path:
     setting = state / filename
     return Path(setting.read_text(encoding="utf-8-sig").strip()).resolve() if setting.is_file() else default
@@ -90,14 +98,16 @@ def safe_error(exc: Exception) -> str:
     return type(exc).__name__
 
 
-def notify_login() -> None:
+def notify_login(*, enrichment: bool = False) -> None:
     session = ctypes.c_ulong()
     if ctypes.windll.kernel32.ProcessIdToSessionId(os.getpid(), ctypes.byref(session)) and session.value:
         try:
+            message = ("Weibo Hot Hub: sign in at s.weibo.com in the dedicated AI Search Chrome window (OpenAiChrome)."
+                       if enrichment else "Weibo Hot Hub: sign in at s.weibo.com and m.weibo.cn in the dedicated posts Chrome window (OpenChrome).")
             subprocess.Popen(
                 [
                     "msg.exe", str(session.value), "/TIME:45",
-                    "Weibo Hot Hub: check sign-in for s.weibo.com and m.weibo.cn in the dedicated Chrome window (OpenChrome).",
+                    message,
                 ],
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
@@ -139,9 +149,11 @@ def finish_batch(state: Path, directory: Path, batch: dict) -> None:
     archive = directory.parent.parent.resolve()
     if archive not in archive_roots(state):
         raise ValueError("unexpected archive root")
-    ready_root = archive / "batches"
+    enrichment = batch.get("collection") == "enrichment"
+    ready_root = archive / ("enrichment-batches" if enrichment else "batches")
     ready = ready_root / hour_directory(batch["hour"])
-    if not directory.resolve().is_relative_to((archive / "in-progress").resolve()):
+    staging_root = archive / ("enrichment-in-progress" if enrichment else "in-progress")
+    if not directory.resolve().is_relative_to(staging_root.resolve()):
         raise ValueError("unexpected batch directory")
     if not ready.resolve().is_relative_to(ready_root.resolve()):
         raise ValueError("unexpected destination for batch")
@@ -157,6 +169,8 @@ def finish_batch(state: Path, directory: Path, batch: dict) -> None:
             raise ValueError("archive hour does not match the batch")
     counts = engagement_summary(data)
     report["collector"] = {"platform": "windows", "trigger": batch["trigger"], "batch_id": batch["id"]}
+    if enrichment:
+        report["collector"]["role"] = "local_enrichment"
     if report_kind == "post-runs":
         report["engagement_summary"] = counts["post-index"]
     atomic_json(report_path, report)
@@ -182,11 +196,13 @@ def finish_batch(state: Path, directory: Path, batch: dict) -> None:
     log(state, "batch_ready", **batch)
 
 
-def recover_batches(state: Path) -> None:
+def recover_batches(state: Path, *, enrichment: bool = False) -> None:
+    staging = "enrichment-in-progress" if enrichment else "in-progress"
+    completed = "enrichment-batches" if enrichment else "batches"
     for root in archive_roots(state):
-        for manifest in sorted((root / "in-progress").glob("*/batch.json")):
+        for manifest in sorted((root / staging).glob("*/batch.json")):
             batch = read_json(manifest)
-            ready = root / "batches" / hour_directory(batch["hour"])
+            ready = root / completed / hour_directory(batch["hour"])
             report_kind = "post-runs" if batch.get("collection") == "posts" else "runs"
             report = manifest.parent / "data" / report_kind / (batch["hour"] + ".json")
             if report.is_file() and not ready.exists():
@@ -196,6 +212,8 @@ def recover_batches(state: Path) -> None:
 def check_cloud_start(state: Path, repo: Path, hour: str) -> None:
     from .windows_publish import ArchiveGit, RemoteError
 
+    if local_enrichment_primary(state, hour) and now().minute < 40:
+        return
     with process_lock(state, "cloud-dispatch.lock") as locked:
         if not locked:
             return
@@ -215,7 +233,15 @@ def capture(args: argparse.Namespace, invoked_at: str, *, smoke: bool = False) -
     state = args.state
     profile = state / "chrome-profile"
     posts_only = args.posts_only or (state / "cloud-and-windows").is_file()
-    pc_cookie, mobile_cookie = read_or_launch(profile, args.chrome)
+    try:
+        pc_cookie, mobile_cookie = read_or_launch(profile, args.chrome)
+    except ChromeSessionError:
+        from .windows_credentials import path_for, recover
+
+        if not path_for(state).is_file():
+            raise
+        pc_cookie, mobile_cookie = recover(state)
+        log(state, "encrypted_session_used", reason="dedicated_chrome_session_unavailable")
 
     remote = base = None
     if not smoke and not args.defer_upload and not posts_only:
@@ -320,6 +346,7 @@ def main() -> int:
     parser.add_argument("--max-topics", type=int, default=4, help="topic limit for smoke only")
     parser.add_argument("--defer-upload", action="store_true", help="keep this collection queued locally")
     parser.add_argument("--background", action="store_true", help="start Chrome with the window hidden")
+    parser.add_argument("--pc-only", action="store_true", help="open the dedicated PC-only Chrome profile")
     parser.add_argument("--posts-only", action="store_true", help="use paged collection for a smoke test")
     args = parser.parse_args()
     if args.command == "smoke" and args.max_topics < 1:
@@ -337,7 +364,7 @@ def main() -> int:
                 return 0
             except (OSError, ValueError, ChromeSessionError, subprocess.SubprocessError):
                 pass
-        open_chrome(args.chrome, profile, background=args.background)
+        open_chrome(args.chrome, profile, background=args.background, pc_only=args.pc_only)
         return 0
     if args.command == "status":
         try:
@@ -346,7 +373,7 @@ def main() -> int:
         except Exception:
             print("Chrome: unavailable. Use OpenChrome, then sign in on both Weibo sites.")
         print("Archive directory:", archive_roots(state)[-1])
-        for directory in ("batches", "in-progress"):
+        for directory in ("batches", "in-progress", "enrichment-batches", "enrichment-in-progress"):
             manifests = sorted(
                 (path for root in archive_roots(state) for path in (root / directory).glob("*/batch.json")),
                 key=lambda path: path.parent.name,

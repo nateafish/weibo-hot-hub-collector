@@ -108,6 +108,54 @@ def render_month(state: Path, start: datetime, end: datetime, *, current: dateti
     return "\n".join([*rows, ""])
 
 
+def render_acceptance(state: Path, start: datetime, *, current: datetime) -> str:
+    def clock_time(value: str | None) -> str:
+        return datetime.fromisoformat(value).astimezone(BEIJING).strftime("%H:%M:%S") if value else "—"
+
+    lines = [
+        "# 12 月 4 日逐时验收", "",
+        f"北京时间 {start:%Y-%m-%d %H:%M} 起的 24 轮。更新于 {current:%Y-%m-%d %H:%M:%S}。", "",
+        "| 归档小时 | 普通微博实采 | 智搜实采及来源 | 补采时间 | 普通／引用条数 | 公开归档核对 | 本机网站 |",
+        "| --- | --- | --- | --- | ---: | --- | --- |",
+    ]
+    roots = archive_roots(state)
+    passed = 0
+    for offset in range(24):
+        hour = start + timedelta(hours=offset)
+        label = f"{hour:%H}:00"
+        receipt = state / "hourly-audits" / f"{hour:%Y-%m-%d-%H}.json"
+        if not receipt.is_file():
+            batch = batch_at(roots, hour)
+            if current < hour:
+                note = "待触发"
+            elif batch:
+                note = "本机已落盘，待公开归档核对"
+            elif current < hour + timedelta(hours=1):
+                note = "本小时进行中"
+            else:
+                note = "未完成验收"
+            lines.append(f"| {label} | — | — | — | — | {note} | — |")
+            continue
+        data = read_json(receipt)
+        passed += 1
+        ordinary = f"{clock_time(data['window_started_at'])} 至 {clock_time(data['window_finished_at'])}"
+        source = "Windows" if data["enrichment_source"] == "local_enrichment" else "GitHub Actions"
+        enrichment = f"{clock_time(data['enrichment_started_at'])} 至 {clock_time(data['enrichment_finished_at'])}（{source}）"
+        supplement = "、".join(
+            f"{clock_time(lookup['started_at'])} 至 {clock_time(lookup['finished_at'])}"
+            for lookup in data["supplement_lookups"]
+        ) or "—"
+        sha = data["commit"]
+        url = f"https://github.com/nateafish/weibo-hot-hub-collector/commit/{sha}"
+        lines.append(
+            f"| {label} | {ordinary} | {enrichment} | {supplement} | "
+            f"{data['ordinary_posts']}／{data['reference_posts']} | [通过]({url}) | "
+            f"{'通过' if data.get('local_site') else '待核对'} |"
+        )
+    lines.extend(["", f"已核对 {passed}/24 轮。缺失互动量按 `null` 留存。", ""])
+    return "\n".join(lines)
+
+
 def write_report(output: Path, contents: str) -> None:
     with NamedTemporaryFile(dir=output.parent, delete=False) as handle:
         temporary = Path(handle.name)
@@ -129,6 +177,9 @@ def refresh(state: Path) -> None:
     if "month_output" in config:
         end = datetime.strptime(config["month_end"], "%Y/%m/%d/%H").replace(tzinfo=BEIJING)
         write_report(Path(config["month_output"]), render_month(state, start, end, current=current))
+    if "acceptance_output" in config:
+        begin = datetime.strptime(config["acceptance_start"], "%Y/%m/%d/%H").replace(tzinfo=BEIJING)
+        write_report(Path(config["acceptance_output"]), render_acceptance(state, begin, current=current))
 
 
 if __name__ == "__main__":

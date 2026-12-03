@@ -8,7 +8,7 @@ from .ai_search import REFERENCE_CATEGORIES, fetch_reference_posts
 from .storage import atomic_json, slug_id
 from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, client
 from .windows_chrome import ChromeSessionError, read_cookies
-from .windows_collector import log, now, read_json, stamp
+from .windows_collector import local_enrichment_primary, log, now, read_json, safe_error, stamp
 from .windows_publish import ArchiveGit, RemoteError, json_bytes, save_batch
 
 
@@ -79,9 +79,15 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
     pc = None
     if now().strftime("%Y/%m/%d/%H") == hour:
         try:
-            pc, _ = read_cookies(state / "chrome-profile")
-        except ChromeSessionError as exc:
-            log(state, "reference_chrome_unavailable", hour=hour, reason=str(exc))
+            if local_enrichment_primary(state, hour):
+                from .windows_credentials import recover
+
+                pc, _ = recover(state / "enrichment-session")
+            else:
+                pc, _ = read_cookies(state / "chrome-profile")
+        except Exception as exc:
+            log(state, "reference_chrome_unavailable", hour=hour,
+                reason=str(exc) if isinstance(exc, ChromeSessionError) else safe_error(exc))
     with client(pc) as http:
         for topic, rows in by_topic.items():
             path = data / "topics" / topic / "post-index" / (hour + ".json")
@@ -205,6 +211,10 @@ def prepare_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict
     changes[report_path] = json_bytes({
         "captured_at": run["captured_at"], "batch_id": batch["id"], "coverage": coverage,
         "cloud_coverage": run.get("references"), "category_lookup": CATEGORY_LOOKUP, "lookups": [*lookups, lookup],
+        "original_capture": {
+            "cloud": {"started_at": run.get("started_at"), "finished_at": run.get("finished_at")},
+            "windows": {"started_at": batch.get("started_at"), "finished_at": batch.get("finished_at")},
+        },
     })
     return changes, {"reference_status": "complete", "reference_coverage": coverage}
 

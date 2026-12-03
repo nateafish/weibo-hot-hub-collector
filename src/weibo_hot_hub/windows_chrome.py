@@ -22,7 +22,7 @@ class ChromeSessionError(RuntimeError):
     pass
 
 
-def open_chrome(chrome: Path, profile: Path, *, background: bool = False) -> None:
+def open_chrome(chrome: Path, profile: Path, *, background: bool = False, pc_only: bool = False) -> None:
     profile.mkdir(parents=True, exist_ok=True)
     startup = subprocess.STARTUPINFO()
     if background:
@@ -39,7 +39,7 @@ def open_chrome(chrome: Path, profile: Path, *, background: bool = False) -> Non
             "--disable-sync",
             "--new-window",
             PC_URL,
-            MOBILE_URL,
+            *([] if pc_only else [MOBILE_URL]),
         ],
         startupinfo=startup,
         creationflags=subprocess.DETACHED_PROCESS | subprocess.CREATE_NEW_PROCESS_GROUP,
@@ -93,7 +93,7 @@ def cookie_header(cookies: list[dict[str, Any]], host: str) -> tuple[str, bool]:
     return "; ".join(f"{name}={value}" for name, value in values.items()), bool(values.get("SUB"))
 
 
-def read_cookies(profile: Path) -> tuple[str, str]:
+def read_cookies(profile: Path, *, pc_only: bool = False, refresh_tabs: bool = False) -> tuple[str, str]:
     try:
         endpoint = debugger_endpoint(profile)
         ws = websocket.create_connection(
@@ -113,22 +113,30 @@ def read_cookies(profile: Path) -> tuple[str, str]:
                 raise ChromeSessionError("debugger_command_failed")
 
             targets = request(1, "Target.getTargets")["targetInfos"]
-            target = next(
-                (
-                    item["targetId"]
-                    for item in targets
-                    if item["type"] == "page"
-                    and urlsplit(item["url"]).hostname in {"s.weibo.com", "weibo.com", "m.weibo.cn"}
-                ),
-                None,
-            )
-            if target is None:
+            pc_hosts = {"s.weibo.com", "weibo.com"}
+            host_groups = (pc_hosts,) if pc_only else (pc_hosts, {"m.weibo.cn"})
+            selected = [
+                next((item["targetId"] for item in targets
+                      if item["type"] == "page" and urlsplit(item["url"]).hostname in hosts), None)
+                for hosts in host_groups
+            ]
+            selected = [target for target in selected if target]
+            if not selected:
                 raise ChromeSessionError("weibo_tab_missing")
-            session = request(2, "Target.attachToTarget", {"targetId": target, "flatten": True})
+            session = request(2, "Target.attachToTarget", {"targetId": selected[0], "flatten": True})
+            if refresh_tabs:
+                request(4, "Page.reload", sessionId=session["sessionId"])
+                if len(selected) > 1:
+                    second = request(5, "Target.attachToTarget", {"targetId": selected[1], "flatten": True})
+                    request(6, "Page.reload", sessionId=second["sessionId"])
+                time.sleep(2)
+            urls = [PC_URL, "https://s.weibo.com/weibo"]
+            if not pc_only:
+                urls.extend([MOBILE_URL, "https://m.weibo.cn/api/config"])
             cookies = request(
                 3,
                 "Network.getCookies",
-                {"urls": [PC_URL, "https://s.weibo.com/weibo", MOBILE_URL, "https://m.weibo.cn/api/config"]},
+                {"urls": urls},
                 sessionId=session["sessionId"],
             )["cookies"]
     except ChromeSessionError:
@@ -140,22 +148,24 @@ def read_cookies(profile: Path) -> tuple[str, str]:
     mobile, mobile_logged_in = cookie_header(cookies, "m.weibo.cn")
     if not pc_logged_in:
         raise ChromeSessionError("pc_session_missing")
-    if not mobile_logged_in:
+    if not pc_only and not mobile_logged_in:
         raise ChromeSessionError("mobile_session_missing")
     return pc, mobile
 
 
-def read_or_launch(profile: Path, chrome: Path) -> tuple[str, str]:
+def read_or_launch(
+    profile: Path, chrome: Path, *, pc_only: bool = False, refresh_tabs: bool = False
+) -> tuple[str, str]:
     try:
-        return read_cookies(profile)
+        return read_cookies(profile, pc_only=pc_only, refresh_tabs=refresh_tabs)
     except ChromeSessionError as exc:
         if str(exc) not in {"dedicated_chrome_unavailable", "debugger_listener_unavailable_or_not_loopback"}:
             raise
-        open_chrome(chrome, profile, background=True)
+        open_chrome(chrome, profile, background=True, pc_only=pc_only)
         for _ in range(20):
             time.sleep(0.5)
             try:
-                return read_cookies(profile)
+                return read_cookies(profile, pc_only=pc_only)
             except ChromeSessionError as retry:
                 if str(retry) in {"pc_session_missing", "mobile_session_missing"}:
                     raise

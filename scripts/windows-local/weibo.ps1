@@ -1,10 +1,11 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory, Position = 0)]
-    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask',
+    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask', 'InstallEnrichmentTasks',
         'OpenChrome', 'StartChromeAtLogon', 'Smoke', 'SmokePosts', 'Collect', 'ScheduledCollect', 'ScheduledUpload',
         'RetryUpload', 'RetryPages', 'Status', 'WindowsPrimary', 'CloudFirst', 'CloudAndWindows',
-        'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive', 'Watchdog')]
+        'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive', 'Watchdog',
+        'OpenAiChrome', 'StartAiChromeAtLogon', 'ScheduledEnrichment', 'SmokeEnrichment', 'CheckEnrichmentLogin', 'ScheduledAiLoginCheck', 'InstallPostResilience')]
     [string]$Command,
     [int]$MaxTopics = 4,
     [int]$PagesPerTopic = 8,
@@ -24,6 +25,9 @@ $siteTask = 'Weibo Hot Hub - Local Website'
 $siteRefreshTask = 'Weibo Hot Hub - Local Website Refresh'
 $mirrorTask = 'Weibo Hot Hub - Archive Mirror'
 $watchdogTask = 'Weibo Hot Hub - Hourly Watchdog'
+$enrichmentTask = 'Weibo Hot Hub - Windows Enrichment'
+$aiChromeTask = 'Weibo Hot Hub - AI Chrome'
+$aiHealthTask = 'Weibo Hot Hub - AI Daily Login Check'
 $legacyTask = 'Weibo Hot Hub - Hourly Archive Maintenance'
 $primaryMarker = Join-Path $state 'windows-primary'
 $splitMarker = Join-Path $state 'cloud-and-windows'
@@ -35,7 +39,8 @@ function Get-SchedulerFolder {
     return $service.GetFolder('\')
 }
 
-if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask') {
+if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask',
+        'InstallWatchdogTask', 'InstallEnrichmentTasks', 'InstallPostResilience') {
     if (!(Test-Path -LiteralPath $python -PathType Leaf) -or !(Test-Path -LiteralPath $chrome -PathType Leaf)) {
         throw 'The installed Python environment or Google Chrome was not found.'
     }
@@ -78,13 +83,26 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
     if ($Command -eq 'InstallWatchdogTask') {
         $start = $first.AddMinutes(-10)
         if ($start -le $beijing) { $start = $start.AddHours(1) }
-        $items = @(@{ Name = $watchdogTask; Mode = 'Watchdog'; Trigger = 1; Limit = 'PT8M'; Start = $start; Interval = 'PT1H' })
+        $items = @(@{ Name = $watchdogTask; Mode = 'Watchdog'; Trigger = 1; Limit = 'PT8M'; Start = $start; Interval = 'PT1H'; Wake = $true })
+    }
+    if ($Command -eq 'InstallEnrichmentTasks') {
+        $morning = [DateTimeOffset]::new($beijing.Date.AddHours(9).AddMinutes(42), [TimeSpan]::FromHours(8))
+        if ($morning -le $beijing) { $morning = $morning.AddDays(1) }
+        $items = @(
+            @{ Name = $enrichmentTask; Mode = 'ScheduledEnrichment'; Trigger = 1; Limit = 'PT45M'; Start = $first; Interval = 'PT1H'; Restart = 'PT5M'; Wake = $true; RecoverOnLogon = $true },
+            @{ Name = $aiChromeTask; Mode = 'StartAiChromeAtLogon'; Trigger = 9; Limit = 'PT5M'; Restart = 'PT2M' },
+            @{ Name = $aiHealthTask; Mode = 'ScheduledAiLoginCheck'; Trigger = 2; Limit = 'PT5M'; Start = $morning }
+        )
     }
     if ($Command -eq 'InstallTasks') {
         $items += @(
             @{ Name = $chromeTask; Mode = 'StartChromeAtLogon'; Trigger = 9; Limit = 'PT5M' },
             @{ Name = $collectorTask; Mode = 'ScheduledCollect'; Trigger = 1; Limit = 'PT2H'; Start = $first; Interval = 'PT1H' }
         )
+    }
+    if ($Command -eq 'InstallPostResilience') {
+        $items = @(@{ Name = $collectorTask; Mode = 'ScheduledCollect'; Trigger = 1; Limit = 'PT2H'; Start = $first;
+                Interval = 'PT1H'; Restart = 'PT5M'; Wake = $true; RecoverOnLogon = $true })
     }
     foreach ($item in $items) {
         $definition = $service.NewTask(0)
@@ -98,7 +116,7 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         $definition.Settings.StopIfGoingOnBatteries = $false
         $definition.Settings.ExecutionTimeLimit = $item.Limit
         $definition.Settings.RunOnlyIfNetworkAvailable = $false
-        $definition.Settings.WakeToRun = $false
+        $definition.Settings.WakeToRun = [bool]$item.Wake
 
         $trigger = $definition.Triggers.Create($item.Trigger)
         if ($item.Trigger -eq 9) {
@@ -115,6 +133,11 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         if ($item.Restart) {
             $definition.Settings.RestartCount = 3
             $definition.Settings.RestartInterval = $item.Restart
+        }
+        if ($item.RecoverOnLogon) {
+            $recovery = $definition.Triggers.Create(9)
+            $recovery.UserId = $identity
+            $recovery.Delay = 'PT1M'
         }
         $action = $definition.Actions.Create(0)
         $action.Path = $powershell
@@ -136,7 +159,8 @@ if ($Command -eq 'Status') {
     if (Test-Path -LiteralPath $benchmarkFile) { Write-Host "Benchmark hour: $(Get-Content -LiteralPath $benchmarkFile)" }
     try {
         $folder = Get-SchedulerFolder
-        foreach ($name in @($collectorTask, $uploadTask, $chromeTask, $healthTask, $siteTask, $siteRefreshTask, $mirrorTask, $watchdogTask, $legacyTask)) {
+        foreach ($name in @($collectorTask, $enrichmentTask, $uploadTask, $chromeTask, $aiChromeTask, $healthTask,
+                $aiHealthTask, $siteTask, $siteRefreshTask, $mirrorTask, $watchdogTask, $legacyTask)) {
             try {
                 $task = $folder.GetTask($name)
                 [pscustomobject]@{
@@ -221,10 +245,24 @@ $env:PYTHONUTF8 = '1'
 $gitBin = Join-Path $env:ProgramFiles 'Git\cmd'
 $ghBin = Join-Path $env:LOCALAPPDATA 'Programs\GitHub CLI'
 $env:PATH = "$gitBin;$ghBin;$env:PATH"
-if ($Command -in 'CheckLogin', 'ScheduledLoginCheck') {
+if ($Command -in 'OpenAiChrome', 'StartAiChromeAtLogon') {
+    $aiArguments = @('-m', 'weibo_hot_hub.windows_collector', 'open-chrome', '--state',
+        (Join-Path $state 'enrichment-session'), '--chrome', $chrome, '--pc-only')
+    if ($Command -eq 'StartAiChromeAtLogon') { $aiArguments += '--background' }
+    & $python @aiArguments
+    exit $LASTEXITCODE
+}
+if ($Command -in 'CheckLogin', 'ScheduledLoginCheck', 'CheckEnrichmentLogin', 'ScheduledAiLoginCheck') {
     $healthArguments = @('-m', 'weibo_hot_hub.windows_cookie_health', '--state', $state, '--chrome', $chrome)
-    if ($Command -eq 'CheckLogin') { $healthArguments += '--force' }
+    if ($Command -in 'CheckLogin', 'CheckEnrichmentLogin') { $healthArguments += '--force' }
+    if ($Command -in 'CheckEnrichmentLogin', 'ScheduledAiLoginCheck') { $healthArguments += '--enrichment' }
     & $python @healthArguments
+    exit $LASTEXITCODE
+}
+if ($Command -in 'ScheduledEnrichment', 'SmokeEnrichment') {
+    $enrichmentArguments = @('-m', 'weibo_hot_hub.windows_enrichment', '--state', $state, '--repo', $repo, '--chrome', $chrome)
+    if ($Command -eq 'SmokeEnrichment') { $enrichmentArguments += '--smoke-topics', $MaxTopics }
+    & $python @enrichmentArguments
     exit $LASTEXITCODE
 }
 if ($Command -in 'ServeSite', 'RefreshSite') {
