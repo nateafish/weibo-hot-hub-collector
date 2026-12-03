@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1787321514,
+  "first_seen_at": "2026-08-21T22:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-22T09:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%AC%A2%E5%AD%90+%E6%91%86%E7%83%82%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 7728745629,
+        "idstr": "7728745629",
+        "screen_name": "中新文娱",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723774651,
+        "idstr": "7723774651",
+        "screen_name": "星财经Pro",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723617113,
+        "idstr": "7723617113",
+        "screen_name": "星娱乐star",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723479601,
+        "idstr": "7723479601",
+        "screen_name": "star星视距",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6418480627,
+        "idstr": "6418480627",
+        "screen_name": "星视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6254784663,
+        "idstr": "6254784663",
+        "screen_name": "朝九晚五Video",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "欢子 摆烂",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%AC%A2%E5%AD%90%20%E6%91%86%E7%83%82%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "欢子 摆烂",
+  "topic_id": "23152223ac5efa058bacaf102110d69baf1005"
+}

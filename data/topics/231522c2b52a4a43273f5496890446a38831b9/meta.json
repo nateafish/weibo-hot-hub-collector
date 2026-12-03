@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1795916964,
+  "first_seen_at": "2026-11-29T11:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-29T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%AE%B8%E9%A3%9E+%E5%BE%88%E7%89%8C%E5%AD%90%E5%AF%B9%E4%B8%8D%E5%AF%B9%23%26t%3D3&title=发布媒体",
+    "show_str": "15家媒体",
+    "users": [
+      {
+        "id": 3048800300,
+        "idstr": "3048800300",
+        "screen_name": "新浪圈子",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2647971081,
+        "idstr": "2647971081",
+        "screen_name": "时速新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2028810631,
+        "idstr": "2028810631",
+        "screen_name": "新浪新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1943154142,
+        "idstr": "1943154142",
+        "screen_name": "中安在线",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1938523582,
+        "idstr": "1938523582",
+        "screen_name": "宁波晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1880922220,
+        "idstr": "1880922220",
+        "screen_name": "金华晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1867427515,
+        "idstr": "1867427515",
+        "screen_name": "新派新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "许飞 很牌子对不对",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%20%E5%BE%88%E7%89%8C%E5%AD%90%E5%AF%B9%E4%B8%8D%E5%AF%B9%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "许飞 很牌子对不对",
+  "topic_id": "231522c2b52a4a43273f5496890446a38831b9"
+}

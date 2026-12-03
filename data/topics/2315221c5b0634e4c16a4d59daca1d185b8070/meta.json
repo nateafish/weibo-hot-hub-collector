@@ -1,0 +1,75 @@
+{
+  "category": "电视剧",
+  "created_at": 1792584060,
+  "first_seen_at": "2026-10-21T21:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.21-至今",
+    "created_at": "2026-10-21 20:02:10",
+    "is_claim": true,
+    "screen_name": "猫眼电影",
+    "status": 2,
+    "uid": 2611607127
+  },
+  "last_seen_at": "2026-10-22T02:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E6%94%B6%E8%A7%86%E5%86%B2%E9%A1%B6%23%26t%3D3&title=发布媒体",
+    "show_str": "51家媒体",
+    "users": [
+      {
+        "id": 2611607127,
+        "idstr": "2611607127",
+        "screen_name": "猫眼电影",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6105713761,
+        "idstr": "6105713761",
+        "screen_name": "红星新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3514732862,
+        "idstr": "3514732862",
+        "screen_name": "广西日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#小城良方收视冲顶#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E5%9F%8E%E8%89%AF%E6%96%B9%E6%94%B6%E8%A7%86%E5%86%B2%E9%A1%B6%23",
+  "sub_category": null,
+  "summary": "肖战领衔主演电视剧《小城良方》今日CCTV8首播，开播半小时实时收视登顶全网收视榜！",
+  "title": "小城良方收视冲顶",
+  "topic_id": "2315221c5b0634e4c16a4d59daca1d185b8070"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "时事",
+  "created_at": 1795518694,
+  "first_seen_at": "2026-11-24T22:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.24-至今",
+    "created_at": "2026-11-24 19:16:10",
+    "is_claim": true,
+    "screen_name": "RT今日俄罗斯",
+    "status": 2,
+    "uid": 6244553417
+  },
+  "last_seen_at": "2026-11-25T12:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E4%B8%80%E9%81%93%E4%B8%AD%E5%9B%BD%E8%8F%9C%E5%BF%B5%E5%BF%B5%E4%B8%8D%E5%BF%98%23%26t%3D3&title=发布媒体",
+    "show_str": "95家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1904947977,
+        "idstr": "1904947977",
+        "screen_name": "天山网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3242792887,
+        "idstr": "3242792887",
+        "screen_name": "吉林日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6221932120,
+        "idstr": "6221932120",
+        "screen_name": "直新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#特朗普对一道中国菜念念不忘#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E5%AF%B9%E4%B8%80%E9%81%93%E4%B8%AD%E5%9B%BD%E8%8F%9C%E5%BF%B5%E5%BF%B5%E4%B8%8D%E5%BF%98%23",
+  "sub_category": null,
+  "summary": "“我想我喜欢中国菜。你知道吗？（在深圳）我吃到了很棒的中国菜，但不知道叫什么。不过真的很好吃，（那道菜）还配了漂亮的‘帽子’。”——近日，美国总统特朗普在谈及最喜欢的中国菜时如是说。",
+  "title": "特朗普对一道中国菜念念不忘",
+  "topic_id": "23152246fba266f220002608c264fa179248ff"
+}

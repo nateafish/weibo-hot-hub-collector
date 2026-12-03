@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1792108877,
+  "first_seen_at": "2026-10-16T09:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-16T11:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%82%96%E6%88%98+%E5%A4%A7%E9%BA%A6%E4%B8%8B%E8%BD%BD%E9%87%8F%23%26t%3D3&title=发布媒体",
+    "show_str": "20家媒体",
+    "users": [
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5696766151,
+        "idstr": "5696766151",
+        "screen_name": "时间财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5822206027,
+        "idstr": "5822206027",
+        "screen_name": "北斗融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3275115274,
+        "idstr": "3275115274",
+        "screen_name": "中国吉林网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "肖战 大麦下载量",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%20%E5%A4%A7%E9%BA%A6%E4%B8%8B%E8%BD%BD%E9%87%8F%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "肖战 大麦下载量",
+  "topic_id": "2315226f87877032a27a5f236e6c1165860a92"
+}

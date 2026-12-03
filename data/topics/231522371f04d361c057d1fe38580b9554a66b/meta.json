@@ -1,0 +1,75 @@
+{
+  "category": "电视剧",
+  "created_at": 1789107990,
+  "first_seen_at": "2026-09-16T09:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.11-至今",
+    "created_at": "2026-09-11 19:20:15",
+    "is_claim": true,
+    "screen_name": "优酷",
+    "status": 2,
+    "uid": 1642904381
+  },
+  "last_seen_at": "2026-09-16T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E4%BC%98%E9%85%B72027%E5%B9%B4%E5%BA%A6%E7%89%87%E5%8D%95%23%26t%3D3&title=发布媒体",
+    "show_str": "91家媒体",
+    "users": [
+      {
+        "id": 1642592432,
+        "idstr": "1642592432",
+        "screen_name": "新浪电视",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3116322611,
+        "idstr": "3116322611",
+        "screen_name": "芭莎电影",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1688891487,
+        "idstr": "1688891487",
+        "screen_name": "优酷剧集",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1843633441,
+        "idstr": "1843633441",
+        "screen_name": "搜狐娱乐",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1985593262,
+        "idstr": "1985593262",
+        "screen_name": "新京报文娱",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6459256544,
+        "idstr": "6459256544",
+        "screen_name": "上戏啦",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#优酷2027年度片单#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E4%BC%98%E9%85%B72027%E5%B9%B4%E5%BA%A6%E7%89%87%E5%8D%95%23",
+  "sub_category": null,
+  "summary": "年度片单正式发布，赶快预约这份全年心动索引，见证精品内容上新！",
+  "title": "优酷2027年度片单",
+  "topic_id": "231522371f04d361c057d1fe38580b9554a66b"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "明星-内地",
+  "created_at": 1795479605,
+  "first_seen_at": "2026-11-24T16:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.24-至今",
+    "created_at": "2026-11-24 08:32:07",
+    "is_claim": true,
+    "screen_name": "香德梅",
+    "status": 2,
+    "uid": 7654369935
+  },
+  "last_seen_at": "2026-11-24T20:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%AB%98%E8%BF%AA%E6%86%94%E6%82%B4%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "9家媒体",
+    "users": [
+      {
+        "id": 2115259662,
+        "idstr": "2115259662",
+        "screen_name": "洪观新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1943154142,
+        "idstr": "1943154142",
+        "screen_name": "中安在线",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1738004582,
+        "idstr": "1738004582",
+        "screen_name": "纵览新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1406911561,
+        "idstr": "1406911561",
+        "screen_name": "云南广播电视台",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#高迪憔悴了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%BF%AA%E6%86%94%E6%82%B4%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "高迪憔悴了",
+  "topic_id": "231522de7a7d253e2838cb73cab87bd9d9fff5"
+}

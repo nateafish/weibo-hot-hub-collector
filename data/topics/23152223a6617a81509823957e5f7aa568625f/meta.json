@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1790984174,
+  "first_seen_at": "2026-10-03T09:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-03T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%BE%90%E6%98%8E%E6%B5%A9+%E8%8C%83%E4%B8%9E%E4%B8%9E%23%26t%3D3&title=发布媒体",
+    "show_str": "13家媒体",
+    "users": [
+      {
+        "id": 7308140398,
+        "idstr": "7308140398",
+        "screen_name": "大象新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2346437860,
+        "idstr": "2346437860",
+        "screen_name": "三峡融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7613700701,
+        "idstr": "7613700701",
+        "screen_name": "共富财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2118120483,
+        "idstr": "2118120483",
+        "screen_name": "青岛日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1943154142,
+        "idstr": "1943154142",
+        "screen_name": "中安在线",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "徐明浩 范丞丞",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%BE%90%E6%98%8E%E6%B5%A9%20%E8%8C%83%E4%B8%9E%E4%B8%9E%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "徐明浩 范丞丞",
+  "topic_id": "23152223a6617a81509823957e5f7aa568625f"
+}

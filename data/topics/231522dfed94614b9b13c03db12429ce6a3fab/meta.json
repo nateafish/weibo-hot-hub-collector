@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": "1533562056",
+  "first_seen_at": "2026-11-16T20:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-16T23:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%A4%A9%E4%B8%8B%E8%B6%B3%E7%90%83C%E7%BD%97%23%26t%3D3&title=发布媒体",
+    "show_str": "8家媒体",
+    "users": [
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6092578444,
+        "idstr": "6092578444",
+        "screen_name": "新浪种草官",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 1656737654,
+        "idstr": "1656737654",
+        "screen_name": "现代快报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2318910945,
+        "idstr": "2318910945",
+        "screen_name": "新浪热点",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "天下足球C罗",
+  "search_url": "https://s.weibo.com/weibo/%23%E5%A4%A9%E4%B8%8B%E8%B6%B3%E7%90%83c%E7%BD%97%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "天下足球c罗",
+  "topic_id": "231522dfed94614b9b13c03db12429ce6a3fab"
+}

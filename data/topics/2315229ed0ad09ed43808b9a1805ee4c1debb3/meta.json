@@ -1,0 +1,75 @@
+{
+  "category": "时事",
+  "created_at": 1793109071,
+  "first_seen_at": "2026-10-28T02:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.27-至今",
+    "created_at": "2026-10-27 21:52:10",
+    "is_claim": true,
+    "screen_name": "百姓关注",
+    "status": 2,
+    "uid": 1647210043
+  },
+  "last_seen_at": "2026-10-28T11:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E4%BA%8B%E5%90%8E%E9%81%93%E6%AD%89%E6%95%91%E4%B8%8D%E4%BA%86%E5%A7%86%E5%B7%B4%E4%BD%A9%23%26t%3D3&title=发布媒体",
+    "show_str": "94家媒体",
+    "users": [
+      {
+        "id": 1644358851,
+        "idstr": "1644358851",
+        "screen_name": "杭州日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1708877153,
+        "idstr": "1708877153",
+        "screen_name": "都市报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1630423295,
+        "idstr": "1630423295",
+        "screen_name": "都市频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7476748260,
+        "idstr": "7476748260",
+        "screen_name": "大公文匯網",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6890796357,
+        "idstr": "6890796357",
+        "screen_name": "日照日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#事后道歉救不了姆巴佩#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E4%BA%8B%E5%90%8E%E9%81%93%E6%AD%89%E6%95%91%E4%B8%8D%E4%BA%86%E5%A7%86%E5%B7%B4%E4%BD%A9%23",
+  "sub_category": null,
+  "summary": "姆巴佩，在10月26号到27号这不到24小时里，在中国市场经历了一场“集体取关”：央视叫停西甲和姆巴佩相关播出，蒙牛、东鹏、妙可蓝多齐刷刷终止合作，小红书、微博账号被禁言，懂球帝发声明，不翻译、不传播。",
+  "title": "事后道歉救不了姆巴佩",
+  "topic_id": "2315229ed0ad09ed43808b9a1805ee4c1debb3"
+}

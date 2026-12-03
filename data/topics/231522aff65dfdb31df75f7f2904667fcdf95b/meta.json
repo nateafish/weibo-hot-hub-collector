@@ -1,0 +1,40 @@
+{
+  "category": null,
+  "created_at": 1788861353,
+  "first_seen_at": "2026-10-18T22:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-19T00:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%9D%8E%E6%98%80%E9%94%90+%E8%84%B1%E7%B2%89%23%26t%3D3&title=发布媒体",
+    "show_str": "3家媒体",
+    "users": [
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2356298087,
+        "idstr": "2356298087",
+        "screen_name": "河北经视",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1806505430,
+        "idstr": "1806505430",
+        "screen_name": "合肥网—安徽商报官方网站",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "李昀锐 脱粉",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%98%80%E9%94%90%20%E8%84%B1%E7%B2%89%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "李昀锐 脱粉",
+  "topic_id": "231522aff65dfdb31df75f7f2904667fcdf95b"
+}

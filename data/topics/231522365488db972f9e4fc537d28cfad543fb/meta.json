@@ -1,0 +1,68 @@
+{
+  "category": "电视剧",
+  "created_at": null,
+  "first_seen_at": "2026-10-09T19:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-09T21:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%A3%9E%E5%A4%A9%E5%A5%96%E7%BA%A2%E6%AF%AF%23%26t%3D3&title=发布媒体",
+    "show_str": "111家媒体",
+    "users": [
+      {
+        "id": 1642591402,
+        "idstr": "1642591402",
+        "screen_name": "新浪娱乐",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1843633441,
+        "idstr": "1843633441",
+        "screen_name": "搜狐娱乐",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1893761531,
+        "idstr": "1893761531",
+        "screen_name": "闪电新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6336553950,
+        "idstr": "6336553950",
+        "screen_name": "新浪大文娱",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2900118455,
+        "idstr": "2900118455",
+        "screen_name": "山东广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1657914910,
+        "idstr": "1657914910",
+        "screen_name": "烟台日报社大小新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "飞天奖红毯",
+  "search_url": "https://s.weibo.com/weibo/%23%E9%A3%9E%E5%A4%A9%E5%A5%96%E7%BA%A2%E6%AF%AF%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "飞天奖红毯",
+  "topic_id": "231522365488db972f9e4fc537d28cfad543fb"
+}

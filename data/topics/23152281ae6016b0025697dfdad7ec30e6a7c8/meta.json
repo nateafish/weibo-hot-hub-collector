@@ -1,0 +1,75 @@
+{
+  "category": "体育",
+  "created_at": 1790834134,
+  "first_seen_at": "2026-10-01T14:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.01-至今",
+    "created_at": "2026-10-01 13:58:17",
+    "is_claim": true,
+    "screen_name": "优酷体育",
+    "status": 2,
+    "uid": 1679353042
+  },
+  "last_seen_at": "2026-10-01T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%83%91%E9%92%A6%E6%96%872%E6%AF%941%E6%96%BD%E6%99%97%23%26t%3D3&title=发布媒体",
+    "show_str": "56家媒体",
+    "users": [
+      {
+        "id": 1638781994,
+        "idstr": "1638781994",
+        "screen_name": "新浪体育",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 7354234663,
+        "idstr": "7354234663",
+        "screen_name": "大湾区之声",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5044281310,
+        "idstr": "5044281310",
+        "screen_name": "澎湃新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895394815,
+        "idstr": "1895394815",
+        "screen_name": "荆楚网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1819318401,
+        "idstr": "1819318401",
+        "screen_name": "央视网体育",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1451977335,
+        "idstr": "1451977335",
+        "screen_name": "新晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#郑钦文2比1施晗#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E9%92%A6%E6%96%872%E6%AF%941%E6%96%BD%E6%99%97%23",
+  "sub_category": null,
+  "summary": "2026中网首轮，郑钦文2-1击败施晗收获开门红，优酷体育全程直播WTA巡回赛！",
+  "title": "郑钦文2比1施晗",
+  "topic_id": "23152281ae6016b0025697dfdad7ec30e6a7c8"
+}

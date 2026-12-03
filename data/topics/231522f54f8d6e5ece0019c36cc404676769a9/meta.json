@@ -1,0 +1,75 @@
+{
+  "category": "情感",
+  "created_at": 1795895466,
+  "first_seen_at": "2026-11-29T08:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.29-至今",
+    "created_at": "2026-11-29 03:52:06",
+    "is_claim": true,
+    "screen_name": "小孩一头雾水",
+    "status": 2,
+    "uid": 1921551257
+  },
+  "last_seen_at": "2026-11-29T12:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23iPhoneDuo%E5%9C%A8%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%9A%84%E6%97%B6%E5%80%99%E5%9D%8F%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "31家媒体",
+    "users": [
+      {
+        "id": 6013508393,
+        "idstr": "6013508393",
+        "screen_name": "环球总财",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6982382342,
+        "idstr": "6982382342",
+        "screen_name": "搜狐科技",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6890796357,
+        "idstr": "6890796357",
+        "screen_name": "日照日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6867368137,
+        "idstr": "6867368137",
+        "screen_name": "大众网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6115560351,
+        "idstr": "6115560351",
+        "screen_name": "国是直通车",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5118600252,
+        "idstr": "5118600252",
+        "screen_name": "锡盟融媒",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#iPhoneDuo在人直播的时候坏了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23iphoneduo%E5%9C%A8%E4%BA%BA%E7%9B%B4%E6%92%AD%E7%9A%84%E6%97%B6%E5%80%99%E5%9D%8F%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "iphoneduo在人直播的时候坏了",
+  "topic_id": "231522f54f8d6e5ece0019c36cc404676769a9"
+}

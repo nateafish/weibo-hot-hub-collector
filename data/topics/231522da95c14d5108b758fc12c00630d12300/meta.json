@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1787397026,
+  "first_seen_at": "2026-08-22T22:00:00+08:00",
+  "host": {
+    "claim_time": "2026.08.22-至今",
+    "created_at": "2026-08-22 19:12:22",
+    "is_claim": true,
+    "screen_name": "胡萝卜好红",
+    "status": 2,
+    "uid": 6511455704
+  },
+  "last_seen_at": "2026-08-22T23:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%82%A3%E8%8B%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8C%85%E5%8E%A2%E5%A0%AA%E6%AF%94%E6%98%A5%E6%99%9A%23%26t%3D3&title=发布媒体",
+    "show_str": "38家媒体",
+    "users": [
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2118120483,
+        "idstr": "2118120483",
+        "screen_name": "青岛日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1789681642,
+        "idstr": "1789681642",
+        "screen_name": "第一现场",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2027480085,
+        "idstr": "2027480085",
+        "screen_name": "水母网",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#那英演唱会包厢堪比春晚#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%82%A3%E8%8B%B1%E6%BC%94%E5%94%B1%E4%BC%9A%E5%8C%85%E5%8E%A2%E5%A0%AA%E6%AF%94%E6%98%A5%E6%99%9A%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "那英演唱会包厢堪比春晚",
+  "topic_id": "231522da95c14d5108b758fc12c00630d12300"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1792652475,
+  "first_seen_at": "2026-10-22T17:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-22T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%A2%AB%E8%9C%B1%E8%99%AB%E5%92%AC%E4%B8%80%E5%8F%A3%E4%BB%8E%E6%AD%A4%E4%B8%8D%E8%83%BD%E5%90%83%E8%82%89%23%26t%3D3&title=发布媒体",
+    "show_str": "82家媒体",
+    "users": [
+      {
+        "id": 3251720635,
+        "idstr": "3251720635",
+        "screen_name": "邯郸网络广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6477929648,
+        "idstr": "6477929648",
+        "screen_name": "晶视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2054900587,
+        "idstr": "2054900587",
+        "screen_name": "三农频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1403842922,
+        "idstr": "1403842922",
+        "screen_name": "琅琊新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5341241739,
+        "idstr": "5341241739",
+        "screen_name": "网易健康",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2659523842,
+        "idstr": "2659523842",
+        "screen_name": "黔东南融媒",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "被蜱虫咬一口从此不能吃肉",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%A2%AB%E8%9C%B1%E8%99%AB%E5%92%AC%E4%B8%80%E5%8F%A3%E4%BB%8E%E6%AD%A4%E4%B8%8D%E8%83%BD%E5%90%83%E8%82%89%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "被蜱虫咬一口从此不能吃肉",
+  "topic_id": "2315221dd1b94b54f8d84ccc4ac0181616865c"
+}

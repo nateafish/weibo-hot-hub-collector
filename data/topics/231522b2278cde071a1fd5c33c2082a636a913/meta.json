@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1789449131,
+  "first_seen_at": "2026-09-15T15:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.15-至今",
+    "created_at": "2026-09-15 13:14:20",
+    "is_claim": true,
+    "screen_name": "央视新闻",
+    "status": 2,
+    "uid": 2656274875
+  },
+  "last_seen_at": "2026-09-15T19:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%B7%8B%E5%B7%B4%E7%98%A4%E7%9A%84%E6%97%A9%E6%9C%9F%E9%A2%84%E8%AD%A6%E4%BF%A1%E5%8F%B7%23%26t%3D3&title=发布媒体",
+    "show_str": "149家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2656274875,
+        "idstr": "2656274875",
+        "screen_name": "央视新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1677991972,
+        "idstr": "1677991972",
+        "screen_name": "晶报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1406911561,
+        "idstr": "1406911561",
+        "screen_name": "云南广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895096900,
+        "idstr": "1895096900",
+        "screen_name": "深圳新闻网",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#淋巴瘤的早期预警信号#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%B7%8B%E5%B7%B4%E7%98%A4%E7%9A%84%E6%97%A9%E6%9C%9F%E9%A2%84%E8%AD%A6%E4%BF%A1%E5%8F%B7%23",
+  "sub_category": null,
+  "summary": "淋巴瘤的关键特征是“无痛”，若无痛淋巴结肿大，同时不明原因持续发热、夜间盗汗、顽固性皮肤瘙痒、身体莫名消瘦等，务必高度警惕↓↓",
+  "title": "淋巴瘤的早期预警信号",
+  "topic_id": "231522b2278cde071a1fd5c33c2082a636a913"
+}

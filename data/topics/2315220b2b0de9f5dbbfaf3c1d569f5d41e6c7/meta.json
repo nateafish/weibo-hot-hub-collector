@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1795666385,
+  "first_seen_at": "2026-11-26T13:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-26T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C%23%26t%3D3&title=发布媒体",
+    "show_str": "23家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2087169013,
+        "idstr": "2087169013",
+        "screen_name": "法治日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2054900587,
+        "idstr": "2054900587",
+        "screen_name": "三农频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5341241739,
+        "idstr": "5341241739",
+        "screen_name": "网易健康",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7211561239,
+        "idstr": "7211561239",
+        "screen_name": "央视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6993844458,
+        "idstr": "6993844458",
+        "screen_name": "微博泛生活",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "烂牙根没拔竟拖成口腔癌",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%83%82%E7%89%99%E6%A0%B9%E6%B2%A1%E6%8B%94%E7%AB%9F%E6%8B%96%E6%88%90%E5%8F%A3%E8%85%94%E7%99%8C%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "烂牙根没拔竟拖成口腔癌",
+  "topic_id": "2315220b2b0de9f5dbbfaf3c1d569f5d41e6c7"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1791658546,
+  "first_seen_at": "2026-10-11T08:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-11T10:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%9B%9B%E5%B7%9D%E5%B7%B4%E4%B8%AD12345%E5%91%98%E5%B7%A5%E6%8A%95%E8%AF%89%E6%AC%A0%E8%96%AA%23%26t%3D3&title=发布媒体",
+    "show_str": "16家媒体",
+    "users": [
+      {
+        "id": 1959444680,
+        "idstr": "1959444680",
+        "screen_name": "云南网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5539777260,
+        "idstr": "5539777260",
+        "screen_name": "菏泽日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3275115274,
+        "idstr": "3275115274",
+        "screen_name": "中国吉林网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2337985010,
+        "idstr": "2337985010",
+        "screen_name": "瑞安融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2291471981,
+        "idstr": "2291471981",
+        "screen_name": "济宁新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2026044661,
+        "idstr": "2026044661",
+        "screen_name": "海量财经",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "四川巴中12345员工投诉欠薪",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%9B%9B%E5%B7%9D%E5%B7%B4%E4%B8%AD12345%E5%91%98%E5%B7%A5%E6%8A%95%E8%AF%89%E6%AC%A0%E8%96%AA%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "四川巴中12345员工投诉欠薪",
+  "topic_id": "23152269525c9c03e4963b549e3dd9f0921640"
+}

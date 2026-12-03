@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1790903788,
+  "first_seen_at": "2026-10-02T12:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.02-至今",
+    "created_at": "2026-10-02 09:18:17",
+    "is_claim": true,
+    "screen_name": "荔枝新闻",
+    "status": 2,
+    "uid": 1796087453
+  },
+  "last_seen_at": "2026-10-02T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%9C%A8%E5%9B%BD%E5%A4%96%E8%A2%AB%E4%B8%AD%E5%9B%BD%E7%94%B7%E6%BC%94%E5%91%98%E6%95%91%E4%BA%86%E4%B8%80%E5%91%BD%23%26t%3D3&title=发布媒体",
+    "show_str": "183家媒体",
+    "users": [
+      {
+        "id": 1796087453,
+        "idstr": "1796087453",
+        "screen_name": "荔枝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2075245652,
+        "idstr": "2075245652",
+        "screen_name": "长春晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#在国外被中国男演员救了一命#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%9C%A8%E5%9B%BD%E5%A4%96%E8%A2%AB%E4%B8%AD%E5%9B%BD%E7%94%B7%E6%BC%94%E5%91%98%E6%95%91%E4%BA%86%E4%B8%80%E5%91%BD%23",
+  "sub_category": null,
+  "summary": "近日，网友发帖表示，自己在印尼的马拉图岛潜水遇到意外，在只剩70bar的气后，突然漂向海面，潜导一下没完全拉住她，还好同船一位大哥一跃而上，一把抓住了她，和潜导一左一右地将她拉回，直至升水。后面才知道这位神秘大哥是演员章涛。",
+  "title": "在国外被中国男演员救了一命",
+  "topic_id": "231522a11b7814ffbb5443e0126bf34f6e9b5b"
+}

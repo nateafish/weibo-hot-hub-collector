@@ -1,0 +1,75 @@
+{
+  "category": "综艺-内地综艺",
+  "created_at": 1795790782,
+  "first_seen_at": "2026-11-28T20:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.27-至今",
+    "created_at": "2026-11-27 22:50:25",
+    "is_claim": true,
+    "screen_name": "追星组长",
+    "status": 2,
+    "uid": 6147191568
+  },
+  "last_seen_at": "2026-11-29T04:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%8A%92%E6%9E%9C%E8%A6%81%E5%81%9A%E6%B5%AA%E5%A6%B9%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497087080,
+        "idstr": "1497087080",
+        "screen_name": "羊城晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1406911561,
+        "idstr": "1406911561",
+        "screen_name": "云南广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7596699767,
+        "idstr": "7596699767",
+        "screen_name": "正上文娱",
+        "verified": true,
+        "verified_type": 2
+      },
+      {
+        "id": 7590570074,
+        "idstr": "7590570074",
+        "screen_name": "山海视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#芒果要做浪妹了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%8A%92%E6%9E%9C%E8%A6%81%E5%81%9A%E6%B5%AA%E5%A6%B9%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "芒果要做浪妹了",
+  "title": "芒果要做浪妹了",
+  "topic_id": "231522e2891a0e77158acfabc5bce895e15dd5"
+}

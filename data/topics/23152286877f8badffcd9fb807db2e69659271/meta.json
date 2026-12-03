@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1792732047,
+  "first_seen_at": "2026-10-23T14:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.23-至今",
+    "created_at": "2026-10-23 13:08:05",
+    "is_claim": true,
+    "screen_name": "赛事检录",
+    "status": 2,
+    "uid": 2683566153
+  },
+  "last_seen_at": "2026-10-23T17:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%8D%B7%E5%8F%91%E7%BA%A2%E8%A3%99%23%26t%3D3&title=发布媒体",
+    "show_str": "24家媒体",
+    "users": [
+      {
+        "id": 2346437860,
+        "idstr": "2346437860",
+        "screen_name": "三峡融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6587633798,
+        "idstr": "6587633798",
+        "screen_name": "崇义发布",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6140533125,
+        "idstr": "6140533125",
+        "screen_name": "冬呱视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2685336121,
+        "idstr": "2685336121",
+        "screen_name": "南宁晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2647971081,
+        "idstr": "2647971081",
+        "screen_name": "时速新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#黄多多卷发红裙#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%BB%84%E5%A4%9A%E5%A4%9A%E5%8D%B7%E5%8F%91%E7%BA%A2%E8%A3%99%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "黄多多卷发红裙",
+  "topic_id": "23152286877f8badffcd9fb807db2e69659271"
+}

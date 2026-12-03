@@ -1,0 +1,75 @@
+{
+  "category": "搞笑",
+  "created_at": 1788240135,
+  "first_seen_at": "2026-09-01T16:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.01-至今",
+    "created_at": "2026-09-01 13:24:34",
+    "is_claim": true,
+    "screen_name": "搞笑小赖赖",
+    "status": 2,
+    "uid": 5899831415
+  },
+  "last_seen_at": "2026-09-01T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%B0%8F%E7%8F%AD%E5%BC%80%E5%AD%A6%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%9C%BA%E9%9D%A2%E5%AE%8C%E5%85%A8%E5%A4%B1%E6%8E%A7%23%26t%3D3&title=发布媒体",
+    "show_str": "77家媒体",
+    "users": [
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887790981,
+        "idstr": "1887790981",
+        "screen_name": "广州日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3229962754,
+        "idstr": "3229962754",
+        "screen_name": "陕视新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2827102952,
+        "idstr": "2827102952",
+        "screen_name": "湖北日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2183542485,
+        "idstr": "2183542485",
+        "screen_name": "西安广播电视台",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#幼儿园小班开学第一天场面完全失控#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B9%BC%E5%84%BF%E5%9B%AD%E5%B0%8F%E7%8F%AD%E5%BC%80%E5%AD%A6%E7%AC%AC%E4%B8%80%E5%A4%A9%E5%9C%BA%E9%9D%A2%E5%AE%8C%E5%85%A8%E5%A4%B1%E6%8E%A7%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "幼儿园小班开学第一天场面完全失控",
+  "topic_id": "2315222b4d256583ec299d1b295cebda4a4222"
+}

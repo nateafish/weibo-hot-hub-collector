@@ -1,0 +1,75 @@
+{
+  "category": "综艺-内地综艺",
+  "created_at": 1795073846,
+  "first_seen_at": "2026-11-19T18:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.19-至今",
+    "created_at": "2026-11-19 15:38:07",
+    "is_claim": true,
+    "screen_name": "热的好快",
+    "status": 2,
+    "uid": 3884293614
+  },
+  "last_seen_at": "2026-11-20T00:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%8E%8B%E5%AD%90%E7%92%87%E6%8A%8A%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E6%A2%AD%E5%93%88%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "27家媒体",
+    "users": [
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1725252714,
+        "idstr": "1725252714",
+        "screen_name": "温度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1723167603,
+        "idstr": "1723167603",
+        "screen_name": "950MusicRadio",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7628575891,
+        "idstr": "7628575891",
+        "screen_name": "消费大嘴巴",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7568764901,
+        "idstr": "7568764901",
+        "screen_name": "数据杂志",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#王子璇把马天宇张萌梭哈了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E5%AD%90%E7%92%87%E6%8A%8A%E9%A9%AC%E5%A4%A9%E5%AE%87%E5%BC%A0%E8%90%8C%E6%A2%AD%E5%93%88%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "《后会友期》里王子璇为了和文吉儿掰扯，也是把马天宇张萌给梭哈了。",
+  "title": "王子璇把马天宇张萌梭哈了",
+  "topic_id": "23152214e39d273ac0f666038ec4e987448839"
+}

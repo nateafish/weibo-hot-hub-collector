@@ -1,0 +1,68 @@
+{
+  "category": "游戏",
+  "created_at": null,
+  "first_seen_at": "2026-10-27T20:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-27T22:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23AL%23%26t%3D3&title=发布媒体",
+    "show_str": "20家媒体",
+    "users": [
+      {
+        "id": 7460619577,
+        "idstr": "7460619577",
+        "screen_name": "托里融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6369501744,
+        "idstr": "6369501744",
+        "screen_name": "封面新闻视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5876448064,
+        "idstr": "5876448064",
+        "screen_name": "青蕉视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5867962564,
+        "idstr": "5867962564",
+        "screen_name": "达州快播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5788578441,
+        "idstr": "5788578441",
+        "screen_name": "丝路电竞",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5763593746,
+        "idstr": "5763593746",
+        "screen_name": "资阳快播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5745238615,
+        "idstr": "5745238615",
+        "screen_name": "封面快播报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "AL",
+  "search_url": "https://s.weibo.com/weibo?q=%23al%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "al",
+  "topic_id": "23152297282b278e5d51866f8e57204e4820e5"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1784524887,
+  "first_seen_at": "2026-08-16T19:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-17T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%AF%B73%E5%A4%A9%E5%81%87%E8%BF%9E%E4%BC%9113%E5%A4%A9%23%26t%3D3&title=发布媒体",
+    "show_str": "31家媒体",
+    "users": [
+      {
+        "id": 1904947977,
+        "idstr": "1904947977",
+        "screen_name": "天山网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895096900,
+        "idstr": "1895096900",
+        "screen_name": "深圳新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2659523842,
+        "idstr": "2659523842",
+        "screen_name": "黔东南新闻网官方微博",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1880922220,
+        "idstr": "1880922220",
+        "screen_name": "金华晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1725252714,
+        "idstr": "1725252714",
+        "screen_name": "温度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1943154142,
+        "idstr": "1943154142",
+        "screen_name": "中安在线",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "请3天假连休13天",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%AF%B73%E5%A4%A9%E5%81%87%E8%BF%9E%E4%BC%9113%E5%A4%A9%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "请3天假连休13天",
+  "topic_id": "2315229d1037c9c877f191300fa739fdb0f312"
+}

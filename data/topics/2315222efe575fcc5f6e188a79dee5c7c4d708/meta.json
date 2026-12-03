@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1786876843,
+  "first_seen_at": "2026-08-16T20:00:00+08:00",
+  "host": {
+    "claim_time": "2026.08.16-至今",
+    "created_at": "2026-08-16 18:44:14",
+    "is_claim": true,
+    "screen_name": "央广网",
+    "status": 2,
+    "uid": 1683472727
+  },
+  "last_seen_at": "2026-08-17T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%9A%91%E6%9C%9F%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E6%BD%9C%E8%83%BD%E5%8A%A0%E9%80%9F%E9%87%8A%E6%94%BE%23%26t%3D3&title=发布媒体",
+    "show_str": "51家媒体",
+    "users": [
+      {
+        "id": 1736708753,
+        "idstr": "1736708753",
+        "screen_name": "珠海特区报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1683472727,
+        "idstr": "1683472727",
+        "screen_name": "央广网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6115560351,
+        "idstr": "6115560351",
+        "screen_name": "国是直通车",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1929638045,
+        "idstr": "1929638045",
+        "screen_name": "现代金报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1403842922,
+        "idstr": "1403842922",
+        "screen_name": "琅琊新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5426766895,
+        "idstr": "5426766895",
+        "screen_name": "青州广电",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2001789077,
+        "idstr": "2001789077",
+        "screen_name": "兵团日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#暑期服务消费潜能加速释放#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%9A%91%E6%9C%9F%E6%9C%8D%E5%8A%A1%E6%B6%88%E8%B4%B9%E6%BD%9C%E8%83%BD%E5%8A%A0%E9%80%9F%E9%87%8A%E6%94%BE%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "暑期服务消费潜能加速释放",
+  "topic_id": "2315222efe575fcc5f6e188a79dee5c7c4d708"
+}

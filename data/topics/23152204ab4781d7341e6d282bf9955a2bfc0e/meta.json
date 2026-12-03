@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1793101950,
+  "first_seen_at": "2026-10-28T08:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-28T11:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B0%8F%E7%B1%B3%E5%91%98%E5%B7%A5%E6%88%BF%E5%8F%AA%E5%8D%96%E7%BB%99%E6%AD%A3%E5%BC%8F%E5%91%98%E5%B7%A5%23%26t%3D3&title=发布媒体",
+    "show_str": "15家媒体",
+    "users": [
+      {
+        "id": 5665264752,
+        "idstr": "5665264752",
+        "screen_name": "万物库",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5762891674,
+        "idstr": "5762891674",
+        "screen_name": "密度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7467694254,
+        "idstr": "7467694254",
+        "screen_name": "太乙科技",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 7467277921,
+        "idstr": "7467277921",
+        "screen_name": "万维视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7096189920,
+        "idstr": "7096189920",
+        "screen_name": "第1眼视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5061229888,
+        "idstr": "5061229888",
+        "screen_name": "财经网科技",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "小米员工房只卖给正式员工",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E5%91%98%E5%B7%A5%E6%88%BF%E5%8F%AA%E5%8D%96%E7%BB%99%E6%AD%A3%E5%BC%8F%E5%91%98%E5%B7%A5%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "小米员工房只卖给正式员工",
+  "topic_id": "23152204ab4781d7341e6d282bf9955a2bfc0e"
+}

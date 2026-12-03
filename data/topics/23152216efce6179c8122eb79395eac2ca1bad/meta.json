@@ -1,0 +1,75 @@
+{
+  "category": "财经",
+  "created_at": 1793774704,
+  "first_seen_at": "2026-11-04T16:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.04-至今",
+    "created_at": "2026-11-04 14:46:07",
+    "is_claim": true,
+    "screen_name": "中新经纬",
+    "status": 2,
+    "uid": 5993531560
+  },
+  "last_seen_at": "2026-11-04T19:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23A%E8%82%A1%E5%8F%B2%E8%AF%97%E7%BA%A7%E5%A4%A7%E6%B6%A8%23%26t%3D3&title=发布媒体",
+    "show_str": "57家媒体",
+    "users": [
+      {
+        "id": 5993531560,
+        "idstr": "5993531560",
+        "screen_name": "中新经纬",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1789681642,
+        "idstr": "1789681642",
+        "screen_name": "第一现场",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2118120483,
+        "idstr": "2118120483",
+        "screen_name": "青岛日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2026044661,
+        "idstr": "2026044661",
+        "screen_name": "海量财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1988800805,
+        "idstr": "1988800805",
+        "screen_name": "凤凰网财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1708877153,
+        "idstr": "1708877153",
+        "screen_name": "都市报道",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#A股史诗级大涨#",
+  "search_url": "https://s.weibo.com/weibo?q=%23a%E8%82%A1%E5%8F%B2%E8%AF%97%E7%BA%A7%E5%A4%A7%E6%B6%A8%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "a股史诗级大涨",
+  "topic_id": "23152216efce6179c8122eb79395eac2ca1bad"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1792306803,
+  "first_seen_at": "2026-10-18T17:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.18-至今",
+    "created_at": "2026-10-18 15:10:24",
+    "is_claim": true,
+    "screen_name": "央视网",
+    "status": 2,
+    "uid": 3266943013
+  },
+  "last_seen_at": "2026-10-19T07:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%B3%95%E5%9B%BD%E6%B0%91%E4%BC%97%E8%BF%99%E6%AC%A1%E7%9C%9F%E6%80%A5%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "136家媒体",
+    "users": [
+      {
+        "id": 3266943013,
+        "idstr": "3266943013",
+        "screen_name": "央视网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1700720163,
+        "idstr": "1700720163",
+        "screen_name": "钱江晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#法国民众这次真急了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%B3%95%E5%9B%BD%E6%B0%91%E4%BC%97%E8%BF%99%E6%AC%A1%E7%9C%9F%E6%80%A5%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "法国巴黎抗议者：“今天参加抗议的有消防员、护士，各行各业的人都来了，可以说整个法国都在抗议。”",
+  "title": "法国民众这次真急了",
+  "topic_id": "23152218750cb9d5c3c88f32a90c9e213ca93e"
+}

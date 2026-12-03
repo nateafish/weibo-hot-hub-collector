@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1795826561,
+  "first_seen_at": "2026-11-28T10:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.28-至今",
+    "created_at": "2026-11-28 08:44:07",
+    "is_claim": true,
+    "screen_name": "央视新闻",
+    "status": 2,
+    "uid": 2656274875
+  },
+  "last_seen_at": "2026-11-28T14:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%89%A7%E6%B0%91%E9%81%874%E5%8F%AA%E9%9B%AA%E8%B1%B9%E4%BA%94%E6%96%B9%E9%83%BD%E6%84%A3%E4%BD%8F%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "113家媒体",
+    "users": [
+      {
+        "id": 2656274875,
+        "idstr": "2656274875",
+        "screen_name": "央视新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2337985010,
+        "idstr": "2337985010",
+        "screen_name": "瑞安融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2054900587,
+        "idstr": "2054900587",
+        "screen_name": "三农频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1974576991,
+        "idstr": "1974576991",
+        "screen_name": "环球时报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1904947977,
+        "idstr": "1904947977",
+        "screen_name": "天山网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497087080,
+        "idstr": "1497087080",
+        "screen_name": "羊城晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5426766895,
+        "idstr": "5426766895",
+        "screen_name": "青州广电",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#牧民遇4只雪豹五方都愣住了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%89%A7%E6%B0%91%E9%81%874%E5%8F%AA%E9%9B%AA%E8%B1%B9%E4%BA%94%E6%96%B9%E9%83%BD%E6%84%A3%E4%BD%8F%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "近日，新疆巴音布鲁克山区，一位牧民偶遇4只雪豹结伴活动，并拍下珍贵画面。这4只雪豹体格健壮、毛发浓密，在山地草甸上警觉张望。",
+  "title": "牧民遇4只雪豹五方都愣住了",
+  "topic_id": "231522b49b207b3a9801584e9715dc1598d56c"
+}

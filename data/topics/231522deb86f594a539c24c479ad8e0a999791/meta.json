@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1787012744,
+  "first_seen_at": "2026-08-18T10:00:00+08:00",
+  "host": {
+    "claim_time": "2026.08.18-至今",
+    "created_at": "2026-08-18 08:28:09",
+    "is_claim": true,
+    "screen_name": "每日经济新闻",
+    "status": 2,
+    "uid": 1649173367
+  },
+  "last_seen_at": "2026-08-18T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%B3%A1%E9%9D%A2%E5%B7%A8%E5%A4%B4%E9%9D%A0%E6%B6%A8%E4%BB%B7%E8%B5%9A%E7%BF%BB%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "89家媒体",
+    "users": [
+      {
+        "id": 1649173367,
+        "idstr": "1649173367",
+        "screen_name": "每日经济新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3645266160,
+        "idstr": "3645266160",
+        "screen_name": "巴音郭楞融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895096900,
+        "idstr": "1895096900",
+        "screen_name": "深圳新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2360016402,
+        "idstr": "2360016402",
+        "screen_name": "宁波日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#泡面巨头靠涨价赚翻了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%B3%A1%E9%9D%A2%E5%B7%A8%E5%A4%B4%E9%9D%A0%E6%B6%A8%E4%BB%B7%E8%B5%9A%E7%BF%BB%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "这一轮的增长几乎全部由价格提升驱动：“方便面卖得更贵了。”",
+  "title": "泡面巨头靠涨价赚翻了",
+  "topic_id": "231522deb86f594a539c24c479ad8e0a999791"
+}

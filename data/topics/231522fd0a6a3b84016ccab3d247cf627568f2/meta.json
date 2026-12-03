@@ -1,0 +1,61 @@
+{
+  "category": null,
+  "created_at": 1787377542,
+  "first_seen_at": "2026-08-22T14:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-22T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B7%AB%E5%93%B2%E5%A5%BD%E5%B8%85%23%26t%3D3&title=发布媒体",
+    "show_str": "6家媒体",
+    "users": [
+      {
+        "id": 2337985010,
+        "idstr": "2337985010",
+        "screen_name": "瑞安融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3048800300,
+        "idstr": "3048800300",
+        "screen_name": "新浪圈子",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2041117703,
+        "idstr": "2041117703",
+        "screen_name": "合肥日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895096900,
+        "idstr": "1895096900",
+        "screen_name": "深圳新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1677991972,
+        "idstr": "1677991972",
+        "screen_name": "晶报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "巫哲好帅",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B7%AB%E5%93%B2%E5%A5%BD%E5%B8%85%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "巫哲好帅",
+  "topic_id": "231522fd0a6a3b84016ccab3d247cf627568f2"
+}

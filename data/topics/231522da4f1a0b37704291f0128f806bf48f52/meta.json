@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": null,
+  "first_seen_at": "2026-09-01T23:00:00+08:00",
+  "host": {
+    "claim_time": "2020.04.22-至今",
+    "created_at": "2020-04-22 11:34:22",
+    "is_claim": true,
+    "screen_name": "追什么都不如追剧",
+    "status": 2,
+    "uid": 5951219126
+  },
+  "last_seen_at": "2026-09-02T09:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%BC%94%E6%8A%80%23%26t%3D3&title=发布媒体",
+    "show_str": "9家媒体",
+    "users": [
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1704653603,
+        "idstr": "1704653603",
+        "screen_name": "鞍山日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2535760180,
+        "idstr": "2535760180",
+        "screen_name": "安徽视讯",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1960785875,
+        "idstr": "1960785875",
+        "screen_name": "津云新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "张一山演技",
+  "search_url": "https://s.weibo.com/weibo/%23%E5%BC%A0%E4%B8%80%E5%B1%B1%E6%BC%94%E6%8A%80%23",
+  "sub_category": null,
+  "summary": "在电视剧《鹿鼎记》中，张一山饰演韦小宝，演技你觉得怎么样？",
+  "title": "张一山演技",
+  "topic_id": "231522da4f1a0b37704291f0128f806bf48f52"
+}

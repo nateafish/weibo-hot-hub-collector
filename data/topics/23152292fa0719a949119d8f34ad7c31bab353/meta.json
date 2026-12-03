@@ -1,0 +1,75 @@
+{
+  "category": "电视剧",
+  "created_at": 1792663072,
+  "first_seen_at": "2026-10-23T21:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.22-至今",
+    "created_at": "2026-10-22 18:00:55",
+    "is_claim": true,
+    "screen_name": "圈内芒果捞",
+    "status": 2,
+    "uid": 6511173216
+  },
+  "last_seen_at": "2026-10-24T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B0%9A%E5%85%AC%E4%B8%BB%E9%A6%96%E6%92%AD%E5%8F%8D%E5%93%8D%23%26t%3D3&title=发布媒体",
+    "show_str": "17家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7551227875,
+        "idstr": "7551227875",
+        "screen_name": "万维文艺",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6525645286,
+        "idstr": "6525645286",
+        "screen_name": "长城视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3514732862,
+        "idstr": "3514732862",
+        "screen_name": "广西日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "尚公主首播反响",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B0%9A%E5%85%AC%E4%B8%BB%E9%A6%96%E6%92%AD%E5%8F%8D%E5%93%8D%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "尚公主首播反响",
+  "topic_id": "23152292fa0719a949119d8f34ad7c31bab353"
+}

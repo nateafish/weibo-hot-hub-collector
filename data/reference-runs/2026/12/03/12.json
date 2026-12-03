@@ -1,0 +1,33 @@
+{
+  "batch_id": "33b3461508a849e8a97e3824a51acd82",
+  "captured_at": "2026-12-03T12:00:00+08:00",
+  "category_lookup": true,
+  "cloud_coverage": {
+    "attitudes_count": 0,
+    "comments_count": 0,
+    "posts": 3046,
+    "reposts_count": 0,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 0
+  },
+  "coverage": {
+    "attitudes_count": 1649,
+    "comments_count": 1535,
+    "posts": 3046,
+    "reposts_count": 1252,
+    "snapshots": 50,
+    "views_count": 0,
+    "with_account": 1693
+  },
+  "lookups": [
+    {
+      "finished_at": "2026-12-03T12:35:55+08:00",
+      "started_at": "2026-12-03T12:33:42+08:00"
+    },
+    {
+      "finished_at": "2026-12-03T12:42:13+08:00",
+      "started_at": "2026-12-03T12:41:21+08:00"
+    }
+  ]
+}

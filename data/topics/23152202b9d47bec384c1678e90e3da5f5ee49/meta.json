@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1790040479,
+  "first_seen_at": "2026-09-22T11:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-09-22T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%80%AA%E4%B8%8D%E5%BE%97%E6%88%91%E4%BB%AC%E9%83%BD%E5%96%9C%E6%AC%A2%E7%9D%A1%E8%A7%89%E7%9B%96%E8%A2%AB%E5%AD%90%23%26t%3D3&title=发布媒体",
+    "show_str": "102家媒体",
+    "users": [
+      {
+        "id": 2027480085,
+        "idstr": "2027480085",
+        "screen_name": "水母网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2115259662,
+        "idstr": "2115259662",
+        "screen_name": "洪观新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2075245652,
+        "idstr": "2075245652",
+        "screen_name": "长春晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1774057271,
+        "idstr": "1774057271",
+        "screen_name": "生命时报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895431523,
+        "idstr": "1895431523",
+        "screen_name": "大公報-大公網",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "怪不得我们都喜欢睡觉盖被子",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%80%AA%E4%B8%8D%E5%BE%97%E6%88%91%E4%BB%AC%E9%83%BD%E5%96%9C%E6%AC%A2%E7%9D%A1%E8%A7%89%E7%9B%96%E8%A2%AB%E5%AD%90%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "怪不得我们都喜欢睡觉盖被子",
+  "topic_id": "23152202b9d47bec384c1678e90e3da5f5ee49"
+}

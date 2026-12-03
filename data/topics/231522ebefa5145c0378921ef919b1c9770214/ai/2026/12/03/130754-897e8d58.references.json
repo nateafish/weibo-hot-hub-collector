@@ -1,0 +1,169 @@
+{
+  "answer_version": "2026-12-03 13:03:54.016000-7630",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 67.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 8.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 25.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-03T13:07:54+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天12:16",
+      "excerpt": "他们说这叫有始有终 ​",
+      "mid": "5372013803733197",
+      "uid": "1202752293",
+      "url": "https://m.weibo.cn/detail/5372013803733197",
+      "username": "LGDNBW-九尾"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天12:18",
+      "excerpt": "九尾发微博了《他们说这叫有始有终》\n#kpl#\n#2026年kpl年度总决赛#\n​",
+      "mid": "5372014320686018",
+      "uid": "6666513404",
+      "url": "https://m.weibo.cn/detail/5372014320686018",
+      "username": "盼雨无眠"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天12:25",
+      "excerpt": "回家吃沙茶面离家也要吃，有始有终有仪式感的宝宝 ​",
+      "mid": "5372016177715404",
+      "uid": "5076778721",
+      "url": "https://m.weibo.cn/detail/5372016177715404",
+      "username": "西西狸的美丽传说"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "46分钟前",
+      "excerpt": "有始有终吗……\n但是不管未来会发生什么，我们都会坚定的支持这个许小尾的呀，永远是我心目中最棒的天才法刺 ​",
+      "mid": "5372020692880735",
+      "uid": "7857837421",
+      "url": "https://m.weibo.cn/detail/5372020692880735",
+      "username": "-隐烟"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "33分钟前",
+      "excerpt": "乐山大佛换你来坐 ​",
+      "mid": "5372023765205948",
+      "uid": "7483458511",
+      "url": "https://m.weibo.cn/detail/5372023765205948",
+      "username": "我也想吃炒饭"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372025399152577",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372025399152577",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372023321920510",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372023321920510",
+      "username": "xu狐狸乖乖"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371698708482481",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371698708482481",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371037786836924",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371037786836924",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:29:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天12:29",
+      "excerpt": "🔴听九尾说\n九尾：这两天找机会播下回应下别急\n#KPL#\n#王者荣耀#\n#2026kpl冬季转会期#\n​",
+      "mid": "5372017132177344",
+      "uid": "7839949296",
+      "url": "https://m.weibo.cn/detail/5372017132177344",
+      "username": "竞人吃瓜吧"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372019781667257",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372019781667257",
+      "username": "我和我的游戏日常"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372016376943345",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372016376943345",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 12,
+  "source_url": "https://s.weibo.com/aisearch?q=%E4%B9%9D%E5%B0%BE+%E4%BB%96%E4%BB%AC%E8%AF%B4%E8%BF%99%E5%8F%AB%E6%9C%89%E5%A7%8B%E6%9C%89%E7%BB%88&Refer=weibo_aisearch&t=31"
+}

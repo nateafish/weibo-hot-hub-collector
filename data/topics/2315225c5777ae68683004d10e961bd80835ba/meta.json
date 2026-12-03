@@ -1,0 +1,75 @@
+{
+  "category": "明星-内地",
+  "created_at": 1789895778,
+  "first_seen_at": "2026-09-20T20:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.20-至今",
+    "created_at": "2026-09-20 17:18:36",
+    "is_claim": true,
+    "screen_name": "娱乐鲜报",
+    "status": 2,
+    "uid": 1790550774
+  },
+  "last_seen_at": "2026-09-20T22:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%AA%A6%E9%9D%96%E7%AB%A5%E5%BC%80%E5%9C%BA%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 2162418640,
+        "idstr": "2162418640",
+        "screen_name": "凤凰网FASHION",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2318910945,
+        "idstr": "2318910945",
+        "screen_name": "新浪热点",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1789681642,
+        "idstr": "1789681642",
+        "screen_name": "第一现场",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6417271136,
+        "idstr": "6417271136",
+        "screen_name": "极目文娱",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7152917023,
+        "idstr": "7152917023",
+        "screen_name": "第一时评",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#窦靖童开场#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%AA%A6%E9%9D%96%E7%AB%A5%E5%BC%80%E5%9C%BA%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "窦靖童开场",
+  "topic_id": "2315225c5777ae68683004d10e961bd80835ba"
+}

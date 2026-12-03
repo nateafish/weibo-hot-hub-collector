@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1788497441,
+  "first_seen_at": "2026-09-04T13:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-09-04T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%BA%BB%E4%BA%86%E5%BC%80%E5%AD%A6%E7%AC%AC%E4%B8%80%E5%A4%A9%E8%A2%AB%E5%AD%A6%E5%A7%90%E7%AB%8B%E8%A7%84%E7%9F%A9%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2075245652,
+        "idstr": "2075245652",
+        "screen_name": "长春晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2360016402,
+        "idstr": "2360016402",
+        "screen_name": "宁波日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2115259662,
+        "idstr": "2115259662",
+        "screen_name": "洪观新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1636678683,
+        "idstr": "1636678683",
+        "screen_name": "长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3288875501,
+        "idstr": "3288875501",
+        "screen_name": "河南日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "麻了开学第一天被学姐立规矩",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%BA%BB%E4%BA%86%E5%BC%80%E5%AD%A6%E7%AC%AC%E4%B8%80%E5%A4%A9%E8%A2%AB%E5%AD%A6%E5%A7%90%E7%AB%8B%E8%A7%84%E7%9F%A9%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "麻了开学第一天被学姐立规矩",
+  "topic_id": "23152252956cadd22ee65e2d894384be12d62f"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1789133970,
+  "first_seen_at": "2026-09-12T09:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.11-至今",
+    "created_at": "2026-09-11 21:58:28",
+    "is_claim": true,
+    "screen_name": "头条新闻",
+    "status": 2,
+    "uid": 1618051664
+  },
+  "last_seen_at": "2026-09-12T11:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%A5%B3%E6%BC%94%E5%91%98%E8%A2%AB%E6%8C%87%E5%8D%96%E9%9F%AD%E8%8F%9C%E7%9B%92%E5%AD%90%23%26t%3D3&title=发布媒体",
+    "show_str": "21家媒体",
+    "users": [
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2346437860,
+        "idstr": "2346437860",
+        "screen_name": "三峡融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7467277921,
+        "idstr": "7467277921",
+        "screen_name": "万维视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6524697383,
+        "idstr": "6524697383",
+        "screen_name": "四川观察在现场",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6524697382,
+        "idstr": "6524697382",
+        "screen_name": "四川观察新闻眼",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6524418706,
+        "idstr": "6524418706",
+        "screen_name": "四川观察新视线",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#女演员被指卖韭菜盒子#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%A5%B3%E6%BC%94%E5%91%98%E8%A2%AB%E6%8C%87%E5%8D%96%E9%9F%AD%E8%8F%9C%E7%9B%92%E5%AD%90%23",
+  "sub_category": null,
+  "summary": "今天中午，有网友爆料：有一个女演员，此前曾自爆被前夫骗到破产，在横店演短剧赚钱还债，她说如果没戏拍会来卖韭菜盒子，今天她真的在转塘这边卖韭菜盒子了。",
+  "title": "女演员被指卖韭菜盒子",
+  "topic_id": "231522ffbfd2f658f898e725f2df55901fdb45"
+}

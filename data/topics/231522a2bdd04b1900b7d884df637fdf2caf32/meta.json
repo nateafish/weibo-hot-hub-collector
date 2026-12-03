@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1789895548,
+  "first_seen_at": "2026-09-20T18:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.20-至今",
+    "created_at": "2026-09-20 17:13:17",
+    "is_claim": true,
+    "screen_name": "央视新闻",
+    "status": 2,
+    "uid": 2656274875
+  },
+  "last_seen_at": "2026-09-21T06:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%BD%98%E5%B1%95%E4%B9%90%E5%8F%8D%E8%B6%85%E5%A4%BA%E9%87%91%23%26t%3D3&title=发布媒体",
+    "show_str": "249家媒体",
+    "users": [
+      {
+        "id": 2656274875,
+        "idstr": "2656274875",
+        "screen_name": "央视新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1708763410,
+        "idstr": "1708763410",
+        "screen_name": "浙江日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1700720163,
+        "idstr": "1700720163",
+        "screen_name": "钱江晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2921799343,
+        "idstr": "2921799343",
+        "screen_name": "天下泉城",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#潘展乐反超夺金#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%BD%98%E5%B1%95%E4%B9%90%E5%8F%8D%E8%B6%85%E5%A4%BA%E9%87%91%23",
+  "sub_category": null,
+  "summary": "名古屋亚运会男子100米自由泳决赛，中国选手@潘展乐 夺冠。祝贺！ ​​​​",
+  "title": "潘展乐反超夺金",
+  "topic_id": "231522a2bdd04b1900b7d884df637fdf2caf32"
+}

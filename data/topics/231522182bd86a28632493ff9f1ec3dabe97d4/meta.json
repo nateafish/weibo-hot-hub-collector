@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1787046385,
+  "first_seen_at": "2026-08-18T19:00:00+08:00",
+  "host": {
+    "claim_time": "2026.08.18-至今",
+    "created_at": "2026-08-18 17:48:20",
+    "is_claim": true,
+    "screen_name": "会火剧综",
+    "status": 2,
+    "uid": 2855643032
+  },
+  "last_seen_at": "2026-08-19T00:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%88%98%E4%BA%A6%E8%8F%B2%E6%95%B4%E4%B8%AA%E5%9B%A2%E9%98%9F%E9%83%BD%E7%A9%BF%E9%BB%91%E8%89%B2%23%26t%3D3&title=发布媒体",
+    "show_str": "17家媒体",
+    "users": [
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2118120483,
+        "idstr": "2118120483",
+        "screen_name": "青岛日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5539777260,
+        "idstr": "5539777260",
+        "screen_name": "菏泽日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1843633441,
+        "idstr": "1843633441",
+        "screen_name": "搜狐娱乐",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#刘亦菲整个团队都穿黑色#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%88%98%E4%BA%A6%E8%8F%B2%E6%95%B4%E4%B8%AA%E5%9B%A2%E9%98%9F%E9%83%BD%E7%A9%BF%E9%BB%91%E8%89%B2%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "刘亦菲整个团队都穿黑色",
+  "topic_id": "231522182bd86a28632493ff9f1ec3dabe97d4"
+}

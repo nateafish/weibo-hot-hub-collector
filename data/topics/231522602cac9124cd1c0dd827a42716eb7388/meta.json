@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1789548449,
+  "first_seen_at": "2026-09-16T18:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.16-至今",
+    "created_at": "2026-09-16 16:48:06",
+    "is_claim": true,
+    "screen_name": "水母网",
+    "status": 2,
+    "uid": 2027480085
+  },
+  "last_seen_at": "2026-09-17T06:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%AC%AC%E4%B8%80%E6%89%B9%E7%A9%BF%E5%BE%B7%E8%AE%AD%E9%9E%8B%E7%9A%84%E5%8F%97%E5%AE%B3%E8%80%85%E5%87%BA%E7%8E%B0%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "117家媒体",
+    "users": [
+      {
+        "id": 2027480085,
+        "idstr": "2027480085",
+        "screen_name": "水母网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2075245652,
+        "idstr": "2075245652",
+        "screen_name": "长春晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1677991972,
+        "idstr": "1677991972",
+        "screen_name": "晶报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2290787940,
+        "idstr": "2290787940",
+        "screen_name": "扬州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#第一批穿德训鞋的受害者出现了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E6%89%B9%E7%A9%BF%E5%BE%B7%E8%AE%AD%E9%9E%8B%E7%9A%84%E5%8F%97%E5%AE%B3%E8%80%85%E5%87%BA%E7%8E%B0%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "杭州32岁的应女士天生脚型宽大、脚背偏高。为了穿搭效果显脚小，她购入时下流行的德训鞋，尽管前脚掌被挤压得难受，日常通勤、逛街依旧长期穿着。",
+  "title": "第一批穿德训鞋的受害者出现了",
+  "topic_id": "231522602cac9124cd1c0dd827a42716eb7388"
+}

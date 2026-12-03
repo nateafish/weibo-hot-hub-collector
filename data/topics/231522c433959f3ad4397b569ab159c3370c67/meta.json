@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1795393717,
+  "first_seen_at": "2026-11-23T12:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.23-至今",
+    "created_at": "2026-11-23 08:30:12",
+    "is_claim": true,
+    "screen_name": "大象新闻",
+    "status": 2,
+    "uid": 7308140398
+  },
+  "last_seen_at": "2026-11-23T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%9F%A6%E4%B8%9C%E5%A5%95%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E9%9A%BE%E9%A2%98%E8%8E%B7%E5%A5%96%23%26t%3D3&title=发布媒体",
+    "show_str": "203家媒体",
+    "users": [
+      {
+        "id": 7308140398,
+        "idstr": "7308140398",
+        "screen_name": "大象新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2824067765,
+        "idstr": "2824067765",
+        "screen_name": "贺州日报官微",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1403842922,
+        "idstr": "1403842922",
+        "screen_name": "琅琊新闻网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#韦东奕攻克百年难题获奖#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%9F%A6%E4%B8%9C%E5%A5%95%E6%94%BB%E5%85%8B%E7%99%BE%E5%B9%B4%E9%9A%BE%E9%A2%98%E8%8E%B7%E5%A5%96%23",
+  "sub_category": null,
+  "summary": "2025年度北京市科技奖揭晓，北京大学数学科学学院研究员韦东奕荣获“杰出青年中关村奖”。",
+  "title": "韦东奕攻克百年难题获奖",
+  "topic_id": "231522c433959f3ad4397b569ab159c3370c67"
+}

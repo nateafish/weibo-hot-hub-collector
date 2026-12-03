@@ -1,0 +1,75 @@
+{
+  "category": "汽车",
+  "created_at": 1788690294,
+  "first_seen_at": "2026-09-06T19:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.06-至今",
+    "created_at": "2026-09-06 18:26:14",
+    "is_claim": true,
+    "screen_name": "新浪汽车",
+    "status": 2,
+    "uid": 1644088831
+  },
+  "last_seen_at": "2026-09-07T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%9B%B7%E5%86%9B%E5%90%91%E6%89%80%E6%9C%89%E5%93%81%E7%89%8C%E8%A1%A8%E8%BE%BE%E6%84%9F%E8%B0%A2%23%26t%3D3&title=发布媒体",
+    "show_str": "31家媒体",
+    "users": [
+      {
+        "id": 2659523842,
+        "idstr": "2659523842",
+        "screen_name": "黔东南新闻网官方微博",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1725252714,
+        "idstr": "1725252714",
+        "screen_name": "温度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2159765687,
+        "idstr": "2159765687",
+        "screen_name": "开封日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1685715705,
+        "idstr": "1685715705",
+        "screen_name": "长江云新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7726566047,
+        "idstr": "7726566047",
+        "screen_name": "民生微关注",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "雷军向所有品牌表达感谢",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E5%86%9B%E5%90%91%E6%89%80%E6%9C%89%E5%93%81%E7%89%8C%E8%A1%A8%E8%BE%BE%E6%84%9F%E8%B0%A2%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "雷军向所有品牌表达感谢",
+  "topic_id": "231522366de50cd8cf457299d177233bce4e0e"
+}

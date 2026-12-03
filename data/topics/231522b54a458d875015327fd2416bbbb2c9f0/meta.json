@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1794458335,
+  "first_seen_at": "2026-11-12T13:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-12T16:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%AE%B8%E9%A3%9E+%E6%88%91%E4%BB%AC%E5%A8%9C%E5%A8%9C%E5%AD%90%23%26t%3D3&title=发布媒体",
+    "show_str": "40家媒体",
+    "users": [
+      {
+        "id": 1878335471,
+        "idstr": "1878335471",
+        "screen_name": "新浪综艺",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7748987844,
+        "idstr": "7748987844",
+        "screen_name": "枣庄市中融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7728745629,
+        "idstr": "7728745629",
+        "screen_name": "中新文娱",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7590570074,
+        "idstr": "7590570074",
+        "screen_name": "山海视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7299136456,
+        "idstr": "7299136456",
+        "screen_name": "冬呱看点",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "许飞 我们娜娜子",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%20%E6%88%91%E4%BB%AC%E5%A8%9C%E5%A8%9C%E5%AD%90%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "许飞 我们娜娜子",
+  "topic_id": "231522b54a458d875015327fd2416bbbb2c9f0"
+}

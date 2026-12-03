@@ -1,0 +1,68 @@
+{
+  "category": "明星",
+  "created_at": 1788249820,
+  "first_seen_at": "2026-10-15T18:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-16T08:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%91%A8%E8%BF%85%E9%87%9C%E5%B1%B1%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BD%B1%E5%90%8E%23%26t%3D3&title=发布媒体",
+    "show_str": "75家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1642591402,
+        "idstr": "1642591402",
+        "screen_name": "新浪娱乐",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1323527941,
+        "idstr": "1323527941",
+        "screen_name": "Vista看天下",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1314608344,
+        "idstr": "1314608344",
+        "screen_name": "新闻晨报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "周迅釜山电影节影后",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E8%BF%85%E9%87%9C%E5%B1%B1%E7%94%B5%E5%BD%B1%E8%8A%82%E5%BD%B1%E5%90%8E%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "周迅釜山电影节影后",
+  "topic_id": "231522dddddca616c82596cc9321422a43db77"
+}

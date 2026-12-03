@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1796268621,
+  "first_seen_at": "2026-12-03T13:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-12-03T15:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97%23%26t%3D3&title=发布媒体",
+    "show_str": "26家媒体",
+    "users": [
+      {
+        "id": 1323527941,
+        "idstr": "1323527941",
+        "screen_name": "Vista看天下",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6217683074,
+        "idstr": "6217683074",
+        "screen_name": "N视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3966988353,
+        "idstr": "3966988353",
+        "screen_name": "尤溪县广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3594781514,
+        "idstr": "3594781514",
+        "screen_name": "陕西工人报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3552035584,
+        "idstr": "3552035584",
+        "screen_name": "央视社会与法",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "全面推行中小学教师交流轮岗",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%85%A8%E9%9D%A2%E6%8E%A8%E8%A1%8C%E4%B8%AD%E5%B0%8F%E5%AD%A6%E6%95%99%E5%B8%88%E4%BA%A4%E6%B5%81%E8%BD%AE%E5%B2%97%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "全面推行中小学教师交流轮岗",
+  "topic_id": "231522127980056aed86c8bf999137d6ad5ec0"
+}

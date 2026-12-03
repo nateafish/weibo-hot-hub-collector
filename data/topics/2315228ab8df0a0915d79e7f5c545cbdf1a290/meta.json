@@ -1,0 +1,75 @@
+{
+  "category": "明星-内地",
+  "created_at": 1665232890,
+  "first_seen_at": "2026-10-23T21:00:00+08:00",
+  "host": {
+    "claim_time": "2022.10.08-至今",
+    "created_at": "2022-10-08 20:49:42",
+    "is_claim": true,
+    "screen_name": "芒果捞追星",
+    "status": 2,
+    "uid": 5157951333
+  },
+  "last_seen_at": "2026-10-24T02:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23VOGUE%E5%86%85%E5%9C%BA%23%26t%3D3&title=发布媒体",
+    "show_str": "18家媒体",
+    "users": [
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1938523582,
+        "idstr": "1938523582",
+        "screen_name": "宁波晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2118120483,
+        "idstr": "2118120483",
+        "screen_name": "青岛日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6105713761,
+        "idstr": "6105713761",
+        "screen_name": "红星新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "VOGUE内场",
+  "search_url": "https://s.weibo.com/weibo?q=%23vogue%E5%86%85%E5%9C%BA%23",
+  "sub_category": null,
+  "summary": "VOGUE内场明星同框：主编章凝 李冰冰 周冬雨 张小斐 童谣刘雅瑟 雎晓雯 古力娜扎 孙怡  周也  檀健次",
+  "title": "vogue内场",
+  "topic_id": "2315228ab8df0a0915d79e7f5c545cbdf1a290"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1795572529,
+  "first_seen_at": "2026-11-25T11:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.25-至今",
+    "created_at": "2026-11-25 10:12:45",
+    "is_claim": true,
+    "screen_name": "小宇苗的追星日记",
+    "status": 2,
+    "uid": 6150315109
+  },
+  "last_seen_at": "2026-11-25T15:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%A4%A9%E9%9C%B8%E8%80%81%E6%9D%BF%E8%B0%88%E4%B8%BA%E4%BB%80%E4%B9%88%E6%8D%A2%E6%8E%89%E7%99%BD%E5%B0%8F%E7%BA%AF%23%26t%3D3&title=发布媒体",
+    "show_str": "13家媒体",
+    "users": [
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6369501744,
+        "idstr": "6369501744",
+        "screen_name": "封面新闻视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5876448064,
+        "idstr": "5876448064",
+        "screen_name": "青蕉视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5867962564,
+        "idstr": "5867962564",
+        "screen_name": "达州快播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5745238615,
+        "idstr": "5745238615",
+        "screen_name": "封面快播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5743709752,
+        "idstr": "5743709752",
+        "screen_name": "绵阳快播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5710586189,
+        "idstr": "5710586189",
+        "screen_name": "封面热点",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#天霸老板谈为什么换掉白小纯#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%A4%A9%E9%9C%B8%E8%80%81%E6%9D%BF%E8%B0%88%E4%B8%BA%E4%BB%80%E4%B9%88%E6%8D%A2%E6%8E%89%E7%99%BD%E5%B0%8F%E7%BA%AF%23",
+  "sub_category": null,
+  "summary": "旧事重提！天霸老板正面解释当年换下白小纯的原因，打破此前“摆烂被换”的网传说法，矛头指向队内沟通与打法分歧。",
+  "title": "天霸老板谈为什么换掉白小纯",
+  "topic_id": "23152219684ef5c817a1798225b98eee3c4c13"
+}

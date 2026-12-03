@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1787055758,
+  "first_seen_at": "2026-08-18T20:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-19T10:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23Dior%E5%85%A8%E7%90%83%E5%85%AC%E5%85%B3%E6%80%BB%E7%9B%91%E5%8E%BB%E4%B8%96%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6254784663,
+        "idstr": "6254784663",
+        "screen_name": "朝九晚五Video",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6014513352,
+        "idstr": "6014513352",
+        "screen_name": "ING直播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6004281123,
+        "idstr": "6004281123",
+        "screen_name": "梨视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6002842109,
+        "idstr": "6002842109",
+        "screen_name": "时差视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5994003317,
+        "idstr": "5994003317",
+        "screen_name": "老板联播",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "Dior全球公关总监去世",
+  "search_url": "https://s.weibo.com/weibo?q=%23dior%E5%85%A8%E7%90%83%E5%85%AC%E5%85%B3%E6%80%BB%E7%9B%91%E5%8E%BB%E4%B8%96%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "dior全球公关总监去世",
+  "topic_id": "2315226b1a09bd9399363d62dcdf08cef0445a"
+}

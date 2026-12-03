@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1792381234,
+  "first_seen_at": "2026-10-19T12:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-19T15:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%AE%8B%E4%BD%B3+%E9%87%91%E9%B8%A1%E5%A5%96%23%26t%3D3&title=发布媒体",
+    "show_str": "53家媒体",
+    "users": [
+      {
+        "id": 7590570074,
+        "idstr": "7590570074",
+        "screen_name": "山海视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2360016402,
+        "idstr": "2360016402",
+        "screen_name": "宁波日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6013658881,
+        "idstr": "6013658881",
+        "screen_name": "视听万安",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7520789718,
+        "idstr": "7520789718",
+        "screen_name": "铁骥视频科技频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7466959462,
+        "idstr": "7466959462",
+        "screen_name": "钱江频道-九点半",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "宋佳 金鸡奖",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%AE%8B%E4%BD%B3%20%E9%87%91%E9%B8%A1%E5%A5%96%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "宋佳 金鸡奖",
+  "topic_id": "2315228c75bb4c6d1dc93b3534a89549c89d5e"
+}

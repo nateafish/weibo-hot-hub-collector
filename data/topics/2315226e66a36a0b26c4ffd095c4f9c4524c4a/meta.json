@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1795876164,
+  "first_seen_at": "2026-11-29T08:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.28-至今",
+    "created_at": "2026-11-28 22:30:08",
+    "is_claim": true,
+    "screen_name": "追剧大赏",
+    "status": 2,
+    "uid": 6260534625
+  },
+  "last_seen_at": "2026-11-29T11:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%9C%8D%E5%90%AF%E5%88%9A%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E8%BF%BD%E6%B1%82%E9%83%AD%E6%99%B6%E6%99%B6%E5%85%A8%E8%BF%87%E7%A8%8B%23%26t%3D3&title=发布媒体",
+    "show_str": "24家媒体",
+    "users": [
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2632236847,
+        "idstr": "2632236847",
+        "screen_name": "香港文匯網",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5822206027,
+        "idstr": "5822206027",
+        "screen_name": "北斗融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1959444680,
+        "idstr": "1959444680",
+        "screen_name": "云南网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1280846847,
+        "idstr": "1280846847",
+        "screen_name": "指尖新闻-沈阳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "#霍启刚第一次公开追求郭晶晶全过程#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%9C%8D%E5%90%AF%E5%88%9A%E7%AC%AC%E4%B8%80%E6%AC%A1%E5%85%AC%E5%BC%80%E8%BF%BD%E6%B1%82%E9%83%AD%E6%99%B6%E6%99%B6%E5%85%A8%E8%BF%87%E7%A8%8B%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "霍启刚第一次公开追求郭晶晶全过程",
+  "topic_id": "2315226e66a36a0b26c4ffd095c4f9c4524c4a"
+}

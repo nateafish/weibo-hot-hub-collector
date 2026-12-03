@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1598369903,
+  "first_seen_at": "2026-11-14T23:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-15T04:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23WB%E5%A4%BA%E5%86%A0%23%26t%3D3&title=发布媒体",
+    "show_str": "42家媒体",
+    "users": [
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2356298087,
+        "idstr": "2356298087",
+        "screen_name": "河北经视",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2115259662,
+        "idstr": "2115259662",
+        "screen_name": "洪观新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1789681642,
+        "idstr": "1789681642",
+        "screen_name": "第一现场",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "WB夺冠",
+  "search_url": "https://s.weibo.com/weibo?q=%23wb%E5%A4%BA%E5%86%A0%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "wb夺冠",
+  "topic_id": "2315220e40a770e7c7eab020cbc14c36b94c91"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "游戏",
+  "created_at": 1793233038,
+  "first_seen_at": "2026-10-29T10:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.29-至今",
+    "created_at": "2026-10-29 08:20:15",
+    "is_claim": true,
+    "screen_name": "电竞食神",
+    "status": 2,
+    "uid": 7319615910
+  },
+  "last_seen_at": "2026-10-29T12:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%AE%A1%E6%B3%BD%E5%85%83%E5%AE%81%E7%8E%8B%E7%9C%8BiG%E6%99%8B%E7%BA%A7S16%E5%85%AB%E5%BC%BA%23%26t%3D3&title=发布媒体",
+    "show_str": "12家媒体",
+    "users": [
+      {
+        "id": 7647806002,
+        "idstr": "7647806002",
+        "screen_name": "后浪视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7590570074,
+        "idstr": "7590570074",
+        "screen_name": "山海视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7551227875,
+        "idstr": "7551227875",
+        "screen_name": "万维文艺",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 7472681405,
+        "idstr": "7472681405",
+        "screen_name": "陕西广播电视报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6092578444,
+        "idstr": "6092578444",
+        "screen_name": "新浪种草官",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "#管泽元宁王看iG晋级S16八强#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%AE%A1%E6%B3%BD%E5%85%83%E5%AE%81%E7%8E%8B%E7%9C%8Big%E6%99%8B%E7%BA%A7s16%E5%85%AB%E5%BC%BA%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "管泽元宁王看ig晋级s16八强",
+  "topic_id": "2315220304c599d7a6713d9418da8383f8155c"
+}

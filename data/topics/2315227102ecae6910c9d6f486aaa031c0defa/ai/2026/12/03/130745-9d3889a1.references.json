@@ -1,0 +1,429 @@
+{
+  "answer_version": "2026-12-03 12:57:14.049999-4243",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 25.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 43.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 25.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 7.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-03T13:07:45+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新浪明星频道官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371979856609952",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371979856609952",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "演员、歌手杨超越",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371979642438224",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371979642438224",
+      "username": "杨超越"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:09:25+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "斯凯奇官方微博",
+        "verified_type": 2,
+        "verified_type_ext": 50
+      },
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371987125340355",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371987125340355",
+      "username": "SKECHERS斯凯奇"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371996230651946",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371996230651946",
+      "username": "显微镜看娱"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:27:03+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:02",
+      "excerpt": "#奇遇羊超越#\n生活本就是一座没有边界的展厅，杨超越邀你卸下束缚随心出发。把每一段松弛前行的时光，都变成值得珍藏的展品，脚下从容，奔赴新岁万千奇遇。 ​",
+      "mid": "5371980158862049",
+      "uid": "1893711543",
+      "url": "https://m.weibo.cn/detail/5371980158862049",
+      "username": "娱乐有饭"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:27:03+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:08",
+      "excerpt": "#奇遇羊超越#\n拒绝新年的疲惫表演，和杨超越拥抱舒展的新年。以轻盈步履承载所有期许，在走走停停之间遇见惊喜，奇遇羊年，每一步都是新的超越。 ​",
+      "mid": "5371981673271281",
+      "uid": "6524697413",
+      "url": "https://m.weibo.cn/detail/5371981673271281",
+      "username": "明星V放送"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372023489430310",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372023489430310",
+      "username": "秋水小丕可容纳"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372011104699281",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372011104699281",
+      "username": "Calorie_YCY"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:09:25+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372020692878139",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372020692878139",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372013623641406",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372013623641406",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372006522422052",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372006522422052",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博娱评团官方微博",
+        "verified_type": 7,
+        "verified_type_ext": 50
+      },
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371983185580084",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371983185580084",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:11:48+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372002418295909",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372002418295909",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:27:01+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:03",
+      "excerpt": "【品牌科普·\n@SKECHERS斯凯奇\n】\n恭喜\n@杨超越\n解锁斯凯奇品牌代言人！\n#杨超越斯凯奇品牌代言人#\n💜\n#奇遇羊年舒适超越#\n@杨超越\n​",
+      "mid": "5371980515378462",
+      "uid": "6540414301",
+      "url": "https://m.weibo.cn/detail/5371980515378462",
+      "username": "杨超越全国粉丝会"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:27:01+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天00:24",
+      "excerpt": "🐑粉现在去搜索🔍杨超越有惊喜！\n#奇遇羊年舒适超越#\n​",
+      "mid": "5371834636964101",
+      "uid": "2588643192",
+      "url": "https://m.weibo.cn/detail/5371834636964101",
+      "username": "New_Beginning_Yeah__"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:27:02+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天10:01",
+      "excerpt": "\n杨超越超话\n.\n#杨超越时尚#\n.\n#杨超越私服#\n.\n#杨超越和斯凯奇的羊年奇遇#\n.\n#奇遇羊年舒适超越#\n【代言look】\n@SKECHERS斯凯奇\n更新 20261203\nAll from\n@SKECHERS斯凯奇\n@杨超越\n​​​",
+      "mid": "5371979871818387",
+      "uid": "7467260148",
+      "url": "https://m.weibo.cn/detail/5371979871818387",
+      "username": "杨超越YoungClosetYang"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:27:01+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12月02日 19:23",
+      "excerpt": "\n杨超越超话\nycy\n#奇遇羊年舒适超越#\n神秘“顶流”物料空降\n@杨超越\n​",
+      "mid": "5371758890716597",
+      "uid": "2588643192",
+      "url": "https://m.weibo.cn/detail/5371758890716597",
+      "username": "New_Beginning_Yeah__"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:03:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博明星娱乐官方微博",
+        "verified_type": 7,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371983116109810",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371983116109810",
+      "username": "娱乐星星眼"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371945203794323",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371945203794323",
+      "username": "郑是阴雨天"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T13:27:02+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天11:00",
+      "excerpt": "\n杨超越超话\n家人们买的哪款啊 有没有可以抄作业的👂\n#杨超越和斯凯奇的羊年奇遇#\n​",
+      "mid": "5371994883240939",
+      "uid": "5860352662",
+      "url": "https://m.weibo.cn/detail/5371994883240939",
+      "username": "心动周刊"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:27:01+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "今天10:46",
+      "excerpt": "\n杨超越超话\n#杨超越和斯凯奇的羊年奇遇#\n年轻人的第一双斯凯奇 ​",
+      "mid": "5371991353459696",
+      "uid": "6074862042",
+      "url": "https://m.weibo.cn/detail/5371991353459696",
+      "username": "CristianoRonaldo17S"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4554116270917592",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4554116270917592",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4366123057090902",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4366123057090902",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:27:03+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:17",
+      "excerpt": "#奇遇羊超越#\n踏入展厅，奔赴新岁篇章。和杨超越一同开启属于自己的新年规划，步履轻盈从容，保持向前的劲头，在一路前行中遇见独属于自己的奇遇。\nL\n新浪明星的微博视频\n​",
+      "mid": "5371983875539624",
+      "uid": "5710151998",
+      "url": "https://m.weibo.cn/detail/5371983875539624",
+      "username": "浪里Fun娱"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5318668549358061",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5318668549358061",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-03T13:27:04+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "今天10:09",
+      "excerpt": "#奇遇羊超越#\n羊年新序翻开，新的计划也该启程了。跟着杨超越走出属于自己的节奏，不必套进既定模板，每一次出发都有舒适稳稳托底，平凡步履也能走出独一份的奇遇。 ​",
+      "mid": "5371981992297713",
+      "uid": "1719014980",
+      "url": "https://m.weibo.cn/detail/5371981992297713",
+      "username": "明星特别任务"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:27:05+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "30分钟前",
+      "excerpt": "#奇遇羊超越#\n\n杨超越超话\n杨超越好棒，看郑雨有新装备啦～ ​",
+      "mid": "5372023932978120",
+      "uid": "2053007615",
+      "url": "https://m.weibo.cn/detail/5372023932978120",
+      "username": "夏夏宝贝越"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T13:11:48+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371991234185424",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371991234185424",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 28,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E5%A5%87%E9%81%87%E7%BE%8A%E8%B6%85%E8%B6%8A%23&Refer=weibo_aisearch&t=31"
+}

@@ -1,0 +1,353 @@
+{
+  "answer_version": "2026-12-03 15:04:35.019000-3646",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 64.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 14.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 18.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-03T15:16:36+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T15:09:30+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371981085806930",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371981085806930",
+      "username": "伊利达雷之怒"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-03T15:09:30+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372033806631241",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372033806631241",
+      "username": "世间至纯心"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T15:09:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372042728964970",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372042728964970",
+      "username": "那能一样吗V"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:12:39+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "法律人 超话粉丝大咖（人民军队超话） 头条文章作者",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372033790644448",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372033790644448",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:09:30+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "历史博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372055157737024",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372055157737024",
+      "username": "I南风-ONLY"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:09:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话创作官（郝熠然超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372052789791096",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372052789791096",
+      "username": "诸事顺遂平安无忧"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372052030883175",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372052030883175",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5361581288587738",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5361581288587738",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T15:31:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "10月31日 09:45",
+      "excerpt": "#女硕士走失十余年遭两名村民多次强奸#\n强奸多次就是发善心收留，成合法同居了，那没老婆的有福了，直接抓一个来天天强奸，真正的“生了孩子就好了”，孩子还能卖，直接无痛赚钱 ​",
+      "mid": "5360017159229012",
+      "uid": "2799280283",
+      "url": "https://m.weibo.cn/detail/5360017159229012",
+      "username": "我就是博士"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5353875302518695",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5353875302518695",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-03T15:31:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "09月25日 00:15",
+      "excerpt": "#梅姨曾收养女孩因不喜欢又送走#\n#梅姨傻儿子是花3000元买来的#\n#梅姨曾收养女孩因不喜欢又送走#\n一个把拐卖孩子当“积德”的人，自己的“儿子”也是花钱买来的，还能因为不喜欢就把收养的女孩送走。这哪里是“做好事”，分明是把孩子当成可以买卖、随意丢弃的商品。\n希望法律能给所有被拐孩子和他们的家庭一个公道。\n收起\nd",
+      "mid": "5346827830297749",
+      "uid": "1932529000",
+      "url": "https://m.weibo.cn/detail/5346827830297749",
+      "username": "Sunshine_乐乐"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:31:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "09月22日 21:19",
+      "excerpt": "陆征好心出手救下母子，没换来半句感谢，反倒被那位女子发到网上颠倒黑白。明明是救人的好心人，反倒被网暴，真是好心没好报。现实里遇上这种不懂感恩的人，一腔善意最后反倒给自己惹来麻烦，看得人心里又憋屈又无奈。\n#上微博免费看短剧#\n#短剧#\n#短剧安利计划#\n#微博剧有引力计划#\nL\n人间好晴天my的微博视频\n​",
+      "mid": "5346058647639969",
+      "uid": "8494776923",
+      "url": "https://m.weibo.cn/detail/5346058647639969",
+      "username": "人间好晴天my"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5341882495795405",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5341882495795405",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371642830391620",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371642830391620",
+      "username": "止谣君"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T15:09:30+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "法律博主 微博原创视频博主 头条文章作者",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372024371544085",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372024371544085",
+      "username": "杨文战律师"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:31:49+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天14:18",
+      "excerpt": "福祸相依，安之若素。\n感悟：福中藏忧，祸里藏机，平常心看待起落。\n沉舟侧畔千帆过，病树前头万木春。\n感悟：旧的落幕，新的生长，衰败从来不是终点。\n#好心收留无家可归女子反被顺走三千#\n​",
+      "mid": "5372044711561398",
+      "uid": "7531020669",
+      "url": "https://m.weibo.cn/detail/5372044711561398",
+      "username": "星哥日常"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-03T15:09:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372050984406105",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372050984406105",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372051661785714",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372051661785714",
+      "username": "爱发呆的小妮"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:12:39+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372028857093556",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372028857093556",
+      "username": "冰耀柠檬茶"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-03T15:31:50+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "42分钟前",
+      "excerpt": "#好心收留无家可归女子反被顺走三千#\n博主\n@函小主在医院收留了一名无家可归的女子\n，对方却在24小时内顺走三千元和手机跑路，善举换来背叛。\n好心没好报，所以现在热心的人越来越少了。  ​",
+      "mid": "5372052504577409",
+      "uid": "6620405399",
+      "url": "https://m.weibo.cn/detail/5372052504577409",
+      "username": "才梅范斯"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-03T15:09:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "西安广播电视台",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372055127589720",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372055127589720",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-03T15:09:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "读物博主 超话主持人（两木三泪超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372046173279188",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372046173279188",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 22,
+  "source_url": "https://s.weibo.com/aisearch?q=%E5%A5%BD%E5%BF%83%E6%94%B6%E7%95%99%E6%97%A0%E5%AE%B6%E5%8F%AF%E5%BD%92%E5%A5%B3%E5%AD%90%E5%8F%8D%E8%A2%AB%E9%A1%BA%E8%B5%B0%E4%B8%89%E5%8D%83&Refer=weibo_aisearch&t=31"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "综艺-内地综艺",
+  "created_at": 1792710960,
+  "first_seen_at": "2026-11-26T22:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.23-至今",
+    "created_at": "2026-10-23 09:26:37",
+    "is_claim": true,
+    "screen_name": "娱乐鲜报",
+    "status": 2,
+    "uid": 1790550774
+  },
+  "last_seen_at": "2026-11-27T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%AE%B8%E9%A3%9E%E5%8F%A3%E7%A2%91%23%26t%3D3&title=发布媒体",
+    "show_str": "19家媒体",
+    "users": [
+      {
+        "id": 2356298087,
+        "idstr": "2356298087",
+        "screen_name": "河北经视",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887790981,
+        "idstr": "1887790981",
+        "screen_name": "广州日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6407391835,
+        "idstr": "6407391835",
+        "screen_name": "星月对话",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5822812020,
+        "idstr": "5822812020",
+        "screen_name": "广视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5652470745,
+        "idstr": "5652470745",
+        "screen_name": "广西都市频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2647971081,
+        "idstr": "2647971081",
+        "screen_name": "时速新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "许飞口碑",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%AE%B8%E9%A3%9E%E5%8F%A3%E7%A2%91%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "许飞口碑",
+  "topic_id": "231522ba90ce900fa8c7bf294e4efba3efd9df"
+}

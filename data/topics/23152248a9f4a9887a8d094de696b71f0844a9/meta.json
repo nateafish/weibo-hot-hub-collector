@@ -1,0 +1,75 @@
+{
+  "category": "明星-内地",
+  "created_at": 1795602130,
+  "first_seen_at": "2026-11-25T21:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.25-至今",
+    "created_at": "2026-11-25 18:24:17",
+    "is_claim": true,
+    "screen_name": "北京广播电视台",
+    "status": 2,
+    "uid": 6868583654
+  },
+  "last_seen_at": "2026-11-25T23:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%82%96%E6%88%98%E8%AF%B4%E5%88%B0%E7%83%A4%E5%9C%B0%E7%93%9C%E5%80%AA%E5%A4%A7%E7%BA%A2%E7%AC%91%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "27家媒体",
+    "users": [
+      {
+        "id": 6868583654,
+        "idstr": "6868583654",
+        "screen_name": "北京广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1283367840,
+        "idstr": "1283367840",
+        "screen_name": "每日文艺播报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2106115754,
+        "idstr": "2106115754",
+        "screen_name": "北京文艺广播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3514732862,
+        "idstr": "3514732862",
+        "screen_name": "广西日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1904947977,
+        "idstr": "1904947977",
+        "screen_name": "天山网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1895096900,
+        "idstr": "1895096900",
+        "screen_name": "深圳新闻网",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#肖战说到烤地瓜倪大红笑了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%82%96%E6%88%98%E8%AF%B4%E5%88%B0%E7%83%A4%E5%9C%B0%E7%93%9C%E5%80%AA%E5%A4%A7%E7%BA%A2%E7%AC%91%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "《小城良方》研讨会在北京举行，#肖战说到烤地瓜倪大红笑了# @肖战 说到烤地瓜时，倪大红会心一笑，两人这是暗号对上了！北北大胆猜测，倪老师此刻心中必然飘来五个字：此子类我啊！",
+  "title": "肖战说到烤地瓜倪大红笑了",
+  "topic_id": "23152248a9f4a9887a8d094de696b71f0844a9"
+}

@@ -1,0 +1,54 @@
+{
+  "category": null,
+  "created_at": 1660805777,
+  "first_seen_at": "2026-10-01T21:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-02T02:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%99%BD%E9%B9%BF%E9%A9%AC%E7%94%B2%E7%BA%BF%23%26t%3D3&title=发布媒体",
+    "show_str": "5家媒体",
+    "users": [
+      {
+        "id": 1913382117,
+        "idstr": "1913382117",
+        "screen_name": "深圳晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1959444680,
+        "idstr": "1959444680",
+        "screen_name": "云南网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1767754040,
+        "idstr": "1767754040",
+        "screen_name": "新浪浙江健康",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1677991972,
+        "idstr": "1677991972",
+        "screen_name": "晶报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "白鹿马甲线",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%99%BD%E9%B9%BF%E9%A9%AC%E7%94%B2%E7%BA%BF%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "白鹿马甲线",
+  "topic_id": "2315224dcd33483ddd4ee2da9c06588f8924f9"
+}

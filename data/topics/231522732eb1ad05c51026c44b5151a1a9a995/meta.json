@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1787888819,
+  "first_seen_at": "2026-08-28T13:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-28T15:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%9B%B7%E6%B3%A2%E5%8E%BF%E6%95%99%E5%B8%88%E8%A2%AB%E7%BE%9E%E8%BE%B1%23%26t%3D3&title=发布媒体",
+    "show_str": "25家媒体",
+    "users": [
+      {
+        "id": 7472856103,
+        "idstr": "7472856103",
+        "screen_name": "点时新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7200280790,
+        "idstr": "7200280790",
+        "screen_name": "正观特稿",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6294758863,
+        "idstr": "6294758863",
+        "screen_name": "紫牛新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5665811463,
+        "idstr": "5665811463",
+        "screen_name": "板扎在线",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 5449334139,
+        "idstr": "5449334139",
+        "screen_name": "麦穗视频",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 5200047156,
+        "idstr": "5200047156",
+        "screen_name": "扬子晚报泰州频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5044281310,
+        "idstr": "5044281310",
+        "screen_name": "澎湃新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "雷波县教师被羞辱",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%9B%B7%E6%B3%A2%E5%8E%BF%E6%95%99%E5%B8%88%E8%A2%AB%E7%BE%9E%E8%BE%B1%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "雷波县教师被羞辱",
+  "topic_id": "231522732eb1ad05c51026c44b5151a1a9a995"
+}

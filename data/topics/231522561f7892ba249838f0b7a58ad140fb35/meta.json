@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1786839508,
+  "first_seen_at": "2026-08-16T10:00:00+08:00",
+  "host": {
+    "claim_time": "2026.08.16-至今",
+    "created_at": "2026-08-16 08:20:13",
+    "is_claim": true,
+    "screen_name": "手机上的新浪",
+    "status": 2,
+    "uid": 1712686623
+  },
+  "last_seen_at": "2026-08-16T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%80%81%E4%BA%BA%E9%97%AF%E9%AB%98%E9%80%9F%E8%BA%AB%E4%BA%A1%E5%AD%90%E5%A5%B3%E7%B4%A2%E8%B5%9413%E4%B8%87%23%26t%3D3&title=发布媒体",
+    "show_str": "37家媒体",
+    "users": [
+      {
+        "id": 2028810631,
+        "idstr": "2028810631",
+        "screen_name": "新浪新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1938424152,
+        "idstr": "1938424152",
+        "screen_name": "搜狐财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1717833412,
+        "idstr": "1717833412",
+        "screen_name": "华商报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1267454277,
+        "idstr": "1267454277",
+        "screen_name": "凤凰周刊",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7308140398,
+        "idstr": "7308140398",
+        "screen_name": "大象新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6508016609,
+        "idstr": "6508016609",
+        "screen_name": "风闻社区",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5539777260,
+        "idstr": "5539777260",
+        "screen_name": "菏泽日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#老人闯高速身亡子女索赔13万#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%80%81%E4%BA%BA%E9%97%AF%E9%AB%98%E9%80%9F%E8%BA%AB%E4%BA%A1%E5%AD%90%E5%A5%B3%E7%B4%A2%E8%B5%9413%E4%B8%87%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "老人闯高速身亡子女索赔13万",
+  "topic_id": "231522561f7892ba249838f0b7a58ad140fb35"
+}

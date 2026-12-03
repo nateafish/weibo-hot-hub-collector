@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1789976560,
+  "first_seen_at": "2026-09-21T16:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-09-21T17:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%9D%8E%E6%A2%A6%E8%80%8D%E5%A4%A7%E7%89%8C%E4%BA%8B%E4%BB%B6%23%26t%3D3&title=发布媒体",
+    "show_str": "35家媒体",
+    "users": [
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7192225377,
+        "idstr": "7192225377",
+        "screen_name": "时代报告健康",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6966062673,
+        "idstr": "6966062673",
+        "screen_name": "大河报邻妹妹",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6832629459,
+        "idstr": "6832629459",
+        "screen_name": "麦穗财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6373459851,
+        "idstr": "6373459851",
+        "screen_name": "麦穗视频快快看",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6369501744,
+        "idstr": "6369501744",
+        "screen_name": "封面新闻视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6207911580,
+        "idstr": "6207911580",
+        "screen_name": "大河报豫视频",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "李梦耍大牌事件",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%A2%A6%E8%80%8D%E5%A4%A7%E7%89%8C%E4%BA%8B%E4%BB%B6%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "李梦耍大牌事件",
+  "topic_id": "23152215c1d4860efc0f2d2152895ea2ae14a9"
+}

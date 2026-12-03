@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1795649851,
+  "first_seen_at": "2026-11-26T09:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-26T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%BE%8E%E6%9C%AF%E7%94%9F%E4%B8%8D%E6%98%AF%E8%A2%ABAI%E5%B9%B2%E6%8E%89%E7%9A%84%23%26t%3D3&title=发布媒体",
+    "show_str": "39家媒体",
+    "users": [
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1406911561,
+        "idstr": "1406911561",
+        "screen_name": "云南广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1738006505,
+        "idstr": "1738006505",
+        "screen_name": "机锋网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2659523842,
+        "idstr": "2659523842",
+        "screen_name": "黔东南融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1647210043,
+        "idstr": "1647210043",
+        "screen_name": "百姓关注",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7474259554,
+        "idstr": "7474259554",
+        "screen_name": "快报帮",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "美术生不是被AI干掉的",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E6%9C%AF%E7%94%9F%E4%B8%8D%E6%98%AF%E8%A2%ABai%E5%B9%B2%E6%8E%89%E7%9A%84%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "美术生不是被ai干掉的",
+  "topic_id": "231522633902536a4a07df70b306e419120b0c"
+}

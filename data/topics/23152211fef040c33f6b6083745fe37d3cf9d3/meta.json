@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1789460121,
+  "first_seen_at": "2026-09-15T19:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-09-15T23:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%B9%B3%E5%8F%B0%E6%9C%88%E4%BB%98%E5%B0%86%E9%80%80%E5%87%BA%E6%94%AF%E4%BB%98%E9%80%89%E9%A1%B9%23%26t%3D3&title=发布媒体",
+    "show_str": "69家媒体",
+    "users": [
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1725252714,
+        "idstr": "1725252714",
+        "screen_name": "温度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5828047833,
+        "idstr": "5828047833",
+        "screen_name": "观天下",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1943154142,
+        "idstr": "1943154142",
+        "screen_name": "中安在线",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1738006505,
+        "idstr": "1738006505",
+        "screen_name": "机锋网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1649173367,
+        "idstr": "1649173367",
+        "screen_name": "每日经济新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "平台月付将退出支付选项",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%B9%B3%E5%8F%B0%E6%9C%88%E4%BB%98%E5%B0%86%E9%80%80%E5%87%BA%E6%94%AF%E4%BB%98%E9%80%89%E9%A1%B9%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "平台月付将退出支付选项",
+  "topic_id": "23152211fef040c33f6b6083745fe37d3cf9d3"
+}

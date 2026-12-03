@@ -1,0 +1,75 @@
+{
+  "category": "电影",
+  "created_at": 1794317353,
+  "first_seen_at": "2026-11-10T22:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.10-至今",
+    "created_at": "2026-11-10 21:30:11",
+    "is_claim": true,
+    "screen_name": "淘票票",
+    "status": 2,
+    "uid": 2095820504
+  },
+  "last_seen_at": "2026-11-11T09:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%A2%81%E5%AE%B6%E8%BE%89%E5%BD%B1%E5%8F%B2%E7%AC%AC%E4%BA%8C%E4%BD%8D%E4%B8%89%E9%87%91%E5%BD%B1%E5%B8%9D%23%26t%3D3&title=发布媒体",
+    "show_str": "60家媒体",
+    "users": [
+      {
+        "id": 2632236847,
+        "idstr": "2632236847",
+        "screen_name": "香港文匯網",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1789681642,
+        "idstr": "1789681642",
+        "screen_name": "第一现场",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1642591402,
+        "idstr": "1642591402",
+        "screen_name": "新浪娱乐",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1043320390,
+        "idstr": "1043320390",
+        "screen_name": "半岛晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3514732862,
+        "idstr": "3514732862",
+        "screen_name": "广西日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#梁家辉影史第二位三金影帝#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%A2%81%E5%AE%B6%E8%BE%89%E5%BD%B1%E5%8F%B2%E7%AC%AC%E4%BA%8C%E4%BD%8D%E4%B8%89%E9%87%91%E5%BD%B1%E5%B8%9D%23",
+  "sub_category": null,
+  "summary": "第39届中国电影金鸡奖最佳男主角：梁家辉 （《捕风追影》饰傅隆生）",
+  "title": "梁家辉影史第二位三金影帝",
+  "topic_id": "2315222ef9149f2b6b123e3bfcc07268821ff6"
+}

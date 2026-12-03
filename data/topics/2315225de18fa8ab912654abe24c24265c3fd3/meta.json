@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1789961262,
+  "first_seen_at": "2026-09-21T12:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-09-21T19:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%90%B8%E7%83%9F+%E5%8F%96%E6%B6%88%E5%AD%A6%E8%B4%B9%E5%87%8F%E5%85%8D%23%26t%3D3&title=发布媒体",
+    "show_str": "84家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1642088277,
+        "idstr": "1642088277",
+        "screen_name": "财经网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1714800385,
+        "idstr": "1714800385",
+        "screen_name": "第一帮帮团",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1314608344,
+        "idstr": "1314608344",
+        "screen_name": "新闻晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5118600252,
+        "idstr": "5118600252",
+        "screen_name": "锡盟融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2821669511,
+        "idstr": "2821669511",
+        "screen_name": "农民日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "吸烟 取消学费减免",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%90%B8%E7%83%9F%20%E5%8F%96%E6%B6%88%E5%AD%A6%E8%B4%B9%E5%87%8F%E5%85%8D%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "吸烟 取消学费减免",
+  "topic_id": "2315225de18fa8ab912654abe24c24265c3fd3"
+}

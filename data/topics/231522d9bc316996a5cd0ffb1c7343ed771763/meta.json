@@ -1,0 +1,75 @@
+{
+  "category": "体育",
+  "created_at": 1743645370,
+  "first_seen_at": "2026-10-10T20:00:00+08:00",
+  "host": {
+    "claim_time": "2025.05.03-至今",
+    "created_at": "2025-05-03 10:18:07",
+    "is_claim": true,
+    "screen_name": "优酷体育",
+    "status": 2,
+    "uid": 1679353042
+  },
+  "last_seen_at": "2026-10-10T22:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%83%91%E9%92%A6%E6%96%87vs%E6%A2%85%E5%B0%94%E6%BB%95%E6%96%AF%23%26t%3D3&title=发布媒体",
+    "show_str": "152家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7051979649,
+        "idstr": "7051979649",
+        "screen_name": "咪咕冰雪",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1234849602,
+        "idstr": "1234849602",
+        "screen_name": "新浪网球",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6092578444,
+        "idstr": "6092578444",
+        "screen_name": "新浪种草官",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "郑钦文vs梅尔滕斯",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E9%92%A6%E6%96%87vs%E6%A2%85%E5%B0%94%E6%BB%95%E6%96%AF%23",
+  "sub_category": null,
+  "summary": "郑钦文2-0击败梅尔腾斯，成为首位晋级中网决赛的本土选手！她将与安德列娃争冠！",
+  "title": "郑钦文vs梅尔滕斯",
+  "topic_id": "231522d9bc316996a5cd0ffb1c7343ed771763"
+}

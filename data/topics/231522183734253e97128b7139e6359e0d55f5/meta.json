@@ -1,0 +1,75 @@
+{
+  "category": "游戏",
+  "created_at": 1794809863,
+  "first_seen_at": "2026-11-16T16:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.16-至今",
+    "created_at": "2026-11-16 14:20:36",
+    "is_claim": true,
+    "screen_name": "召唤师Park",
+    "status": 2,
+    "uid": 2522098777
+  },
+  "last_seen_at": "2026-11-16T19:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23S16%E5%87%BB%E6%9D%80%E6%A6%9C%E5%85%AC%E5%B8%83%23%26t%3D3&title=发布媒体",
+    "show_str": "15家媒体",
+    "users": [
+      {
+        "id": 2028810631,
+        "idstr": "2028810631",
+        "screen_name": "新浪新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1712686623,
+        "idstr": "1712686623",
+        "screen_name": "手机上的新浪",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7647806002,
+        "idstr": "7647806002",
+        "screen_name": "后浪视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7472681405,
+        "idstr": "7472681405",
+        "screen_name": "陕西广播电视报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6536846182,
+        "idstr": "6536846182",
+        "screen_name": "现代快报快快看视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6485704310,
+        "idstr": "6485704310",
+        "screen_name": "贵港广播电视台",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#S16击杀榜公布#",
+  "search_url": "https://s.weibo.com/weibo?q=%23s16%E5%87%BB%E6%9D%80%E6%A6%9C%E5%85%AC%E5%B8%83%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "s16击杀榜公布",
+  "topic_id": "231522183734253e97128b7139e6359e0d55f5"
+}

@@ -1,0 +1,75 @@
+{
+  "category": "体育",
+  "created_at": 1790070173,
+  "first_seen_at": "2026-09-22T17:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.22-至今",
+    "created_at": "2026-09-22 17:44:17",
+    "is_claim": true,
+    "screen_name": "咪咕体育",
+    "status": 2,
+    "uid": 6320391439
+  },
+  "last_seen_at": "2026-09-22T20:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%BD%98%E5%B1%95%E4%B9%90%E7%AC%AC3%E9%87%91%23%26t%3D3&title=发布媒体",
+    "show_str": "31家媒体",
+    "users": [
+      {
+        "id": 2375086267,
+        "idstr": "2375086267",
+        "screen_name": "参考消息",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1651428902,
+        "idstr": "1651428902",
+        "screen_name": "21世纪经济报道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7354234663,
+        "idstr": "7354234663",
+        "screen_name": "大湾区之声",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7051979649,
+        "idstr": "7051979649",
+        "screen_name": "咪咕冰雪",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6299534218,
+        "idstr": "6299534218",
+        "screen_name": "北青体育",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2360016402,
+        "idstr": "2360016402",
+        "screen_name": "宁波日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#潘展乐第3金#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%BD%98%E5%B1%95%E4%B9%90%E7%AC%AC3%E9%87%91%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "潘展乐第3金",
+  "topic_id": "2315227cc4aa59d9892c29aa01a6d0f1fdb13e"
+}

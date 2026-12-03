@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1790774837,
+  "first_seen_at": "2026-09-30T23:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-01T08:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%BF%AA%E6%8B%9C%E8%88%AA%E7%A9%BA%E7%A1%AE%E8%AE%A4%E8%88%AA%E7%8F%AD%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%23%26t%3D3&title=发布媒体",
+    "show_str": "35家媒体",
+    "users": [
+      {
+        "id": 1893801487,
+        "idstr": "1893801487",
+        "screen_name": "微天下",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2087169013,
+        "idstr": "2087169013",
+        "screen_name": "法治日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2075245652,
+        "idstr": "2075245652",
+        "screen_name": "长春晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1959444680,
+        "idstr": "1959444680",
+        "screen_name": "云南网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1887344341,
+        "idstr": "1887344341",
+        "screen_name": "观察者网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6105713761,
+        "idstr": "6105713761",
+        "screen_name": "红星新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2950854882,
+        "idstr": "2950854882",
+        "screen_name": "英伦圈",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "迪拜航空确认航班发生事故",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%BF%AA%E6%8B%9C%E8%88%AA%E7%A9%BA%E7%A1%AE%E8%AE%A4%E8%88%AA%E7%8F%AD%E5%8F%91%E7%94%9F%E4%BA%8B%E6%95%85%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "迪拜航空确认航班发生事故",
+  "topic_id": "2315221a16c08ae6c38f3373a70e9cffdd4d00"
+}

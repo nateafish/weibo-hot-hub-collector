@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1795915742,
+  "first_seen_at": "2026-11-29T10:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-29T14:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%81%BF%E9%A3%8E%E5%A1%98+%E7%82%B8%E5%91%B3%E7%B2%BE%23%26t%3D3&title=发布媒体",
+    "show_str": "17家媒体",
+    "users": [
+      {
+        "id": 2346437860,
+        "idstr": "2346437860",
+        "screen_name": "三峡融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1700720163,
+        "idstr": "1700720163",
+        "screen_name": "钱江晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3251720635,
+        "idstr": "3251720635",
+        "screen_name": "邯郸网络广播电视台",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3037284894,
+        "idstr": "3037284894",
+        "screen_name": "经济日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2685336121,
+        "idstr": "2685336121",
+        "screen_name": "南宁晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2660940103,
+        "idstr": "2660940103",
+        "screen_name": "环球网科技频道",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2535760180,
+        "idstr": "2535760180",
+        "screen_name": "安徽视讯",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "避风塘 炸味精",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%81%BF%E9%A3%8E%E5%A1%98%20%E7%82%B8%E5%91%B3%E7%B2%BE%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "避风塘 炸味精",
+  "topic_id": "231522ffb0f7f441d96d674a86b9107170c792"
+}

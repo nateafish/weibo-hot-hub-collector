@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1789273535,
+  "first_seen_at": "2026-09-13T18:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.13-至今",
+    "created_at": "2026-09-13 12:34:37",
+    "is_claim": true,
+    "screen_name": "北京日报",
+    "status": 2,
+    "uid": 1893892941
+  },
+  "last_seen_at": "2026-09-14T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E4%B8%8B%E5%91%A8%E4%B8%8A5%E4%BC%911%E5%86%8D%E4%B8%8A1%23%26t%3D3&title=发布媒体",
+    "show_str": "119家媒体",
+    "users": [
+      {
+        "id": 1893892941,
+        "idstr": "1893892941",
+        "screen_name": "北京日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1774057271,
+        "idstr": "1774057271",
+        "screen_name": "生命时报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3288875501,
+        "idstr": "3288875501",
+        "screen_name": "河南日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1751714412,
+        "idstr": "1751714412",
+        "screen_name": "大皖新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5044281310,
+        "idstr": "5044281310",
+        "screen_name": "澎湃新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2685336121,
+        "idstr": "2685336121",
+        "screen_name": "南宁晚报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#下周上5休1再上1#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E4%B8%8B%E5%91%A8%E4%B8%8A5%E4%BC%911%E5%86%8D%E4%B8%8A1%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "下周上5休1再上1",
+  "topic_id": "2315224e0924371d9f2b1f2704e7759f4de992"
+}

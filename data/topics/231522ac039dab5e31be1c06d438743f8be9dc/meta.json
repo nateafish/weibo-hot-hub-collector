@@ -1,0 +1,75 @@
+{
+  "category": "社会",
+  "created_at": 1790396033,
+  "first_seen_at": "2026-09-26T14:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.26-至今",
+    "created_at": "2026-09-26 12:18:21",
+    "is_claim": true,
+    "screen_name": "新浪热点",
+    "status": 2,
+    "uid": 2318910945
+  },
+  "last_seen_at": "2026-09-26T21:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E5%8F%91%E5%87%BA%E4%B8%A5%E5%8E%89%E8%AD%A6%E5%91%8A%23%26t%3D3&title=发布媒体",
+    "show_str": "40家媒体",
+    "users": [
+      {
+        "id": 2318910945,
+        "idstr": "2318910945",
+        "screen_name": "新浪热点",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1941424392,
+        "idstr": "1941424392",
+        "screen_name": "台州晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1750070171,
+        "idstr": "1750070171",
+        "screen_name": "36氪",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6225118126,
+        "idstr": "6225118126",
+        "screen_name": "好奇实验室LabCurio",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5118600252,
+        "idstr": "5118600252",
+        "screen_name": "锡盟融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2097288255,
+        "idstr": "2097288255",
+        "screen_name": "都市快报大杭州",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1847582585,
+        "idstr": "1847582585",
+        "screen_name": "都市快报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#比尔盖茨发出严厉警告#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%AF%94%E5%B0%94%E7%9B%96%E8%8C%A8%E5%8F%91%E5%87%BA%E4%B8%A5%E5%8E%89%E8%AD%A6%E5%91%8A%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "比尔盖茨发出严厉警告",
+  "topic_id": "231522ac039dab5e31be1c06d438743f8be9dc"
+}

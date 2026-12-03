@@ -1,0 +1,14 @@
+{
+  "checked_at": "2026-12-03T15:12:02+08:00",
+  "mobile": {
+    "login": true,
+    "sample_posts": 15,
+    "sample_status": "valid",
+    "status": "valid"
+  },
+  "pc": {
+    "reason": "pc_hotlist_no_rows_or_login_marker",
+    "status": "invalid"
+  },
+  "status": "invalid"
+}

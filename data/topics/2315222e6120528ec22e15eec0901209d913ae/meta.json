@@ -1,0 +1,75 @@
+{
+  "category": "游戏",
+  "created_at": 1794822690,
+  "first_seen_at": "2026-11-16T20:00:00+08:00",
+  "host": {
+    "claim_time": "2026.11.16-至今",
+    "created_at": "2026-11-16 17:54:46",
+    "is_claim": true,
+    "screen_name": "召唤师Park",
+    "status": 2,
+    "uid": 2522098777
+  },
+  "last_seen_at": "2026-11-17T03:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%9B%9DBLG%E5%92%8CiG%E8%AE%AD%E7%BB%83%E8%B5%9B%E6%9C%80%E5%A4%9A%23%26t%3D3&title=发布媒体",
+    "show_str": "15家媒体",
+    "users": [
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723774651,
+        "idstr": "7723774651",
+        "screen_name": "星财经Pro",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723617113,
+        "idstr": "7723617113",
+        "screen_name": "星娱乐star",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7723479601,
+        "idstr": "7723479601",
+        "screen_name": "star星视距",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6418480627,
+        "idstr": "6418480627",
+        "screen_name": "星视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6092578444,
+        "idstr": "6092578444",
+        "screen_name": "新浪种草官",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "#曝BLG和iG训练赛最多#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%9B%9Dblg%E5%92%8Cig%E8%AE%AD%E7%BB%83%E8%B5%9B%E6%9C%80%E5%A4%9A%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "曝blg和ig训练赛最多",
+  "topic_id": "2315222e6120528ec22e15eec0901209d913ae"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1786841728,
+  "first_seen_at": "2026-08-16T09:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-08-16T13:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E6%B2%AA%E4%B8%8A%E9%98%BF%E5%A7%A8+%E8%B9%AD%E6%B5%81%E9%87%8F%23%26t%3D3&title=发布媒体",
+    "show_str": "35家媒体",
+    "users": [
+      {
+        "id": 1497087080,
+        "idstr": "1497087080",
+        "screen_name": "羊城晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7694378984,
+        "idstr": "7694378984",
+        "screen_name": "大象综艺",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7308140398,
+        "idstr": "7308140398",
+        "screen_name": "大象新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6750126856,
+        "idstr": "6750126856",
+        "screen_name": "大象微公益",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6560653260,
+        "idstr": "6560653260",
+        "screen_name": "大象视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6294758863,
+        "idstr": "6294758863",
+        "screen_name": "紫牛新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5665811463,
+        "idstr": "5665811463",
+        "screen_name": "板扎在线",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "沪上阿姨 蹭流量",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E6%B2%AA%E4%B8%8A%E9%98%BF%E5%A7%A8%20%E8%B9%AD%E6%B5%81%E9%87%8F%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "沪上阿姨 蹭流量",
+  "topic_id": "2315224040dc694eca288f14295933951ab406"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1792391381,
+  "first_seen_at": "2026-10-19T15:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-10-19T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%8B%97%E7%8B%97%E8%AF%AF%E4%BB%A5%E4%B8%BA%E4%B8%BB%E4%BA%BA%E4%B9%B0%E4%BA%86%E4%B8%80%E6%8D%86%E6%8F%8D%E5%AE%83%E7%9A%84%E6%A3%8D%E5%AD%90%23%26t%3D3&title=发布媒体",
+    "show_str": "24家媒体",
+    "users": [
+      {
+        "id": 2337985010,
+        "idstr": "2337985010",
+        "screen_name": "瑞安融媒",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1704185933,
+        "idstr": "1704185933",
+        "screen_name": "聊城晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1497418417,
+        "idstr": "1497418417",
+        "screen_name": "掌上温岭",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5396094153,
+        "idstr": "5396094153",
+        "screen_name": "大众新闻-大众日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6890796357,
+        "idstr": "6890796357",
+        "screen_name": "日照日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3684007222,
+        "idstr": "3684007222",
+        "screen_name": "自主汽车网",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "狗狗误以为主人买了一捆揍它的棍子",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%8B%97%E7%8B%97%E8%AF%AF%E4%BB%A5%E4%B8%BA%E4%B8%BB%E4%BA%BA%E4%B9%B0%E4%BA%86%E4%B8%80%E6%8D%86%E6%8F%8D%E5%AE%83%E7%9A%84%E6%A3%8D%E5%AD%90%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "狗狗误以为主人买了一捆揍它的棍子",
+  "topic_id": "231522e1ac6a8df34dcd2da709adfeb057f30f"
+}

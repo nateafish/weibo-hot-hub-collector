@@ -1,0 +1,75 @@
+{
+  "category": "综艺-内地综艺",
+  "created_at": 1788344786,
+  "first_seen_at": "2026-09-02T21:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.02-至今",
+    "created_at": "2026-09-02 18:28:26",
+    "is_claim": true,
+    "screen_name": "葵花娱乐",
+    "status": 2,
+    "uid": 2572247607
+  },
+  "last_seen_at": "2026-09-03T05:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E8%8A%B1%E5%B0%914%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E6%9D%A8%E5%B9%82%E7%BB%93%E6%9D%9F%E4%B8%83%E4%B8%AA%E6%9D%A8%E5%B9%82%23%26t%3D3&title=发布媒体",
+    "show_str": "15家媒体",
+    "users": [
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7422806367,
+        "idstr": "7422806367",
+        "screen_name": "中网传播",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7761793874,
+        "idstr": "7761793874",
+        "screen_name": "白鹿科技",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7750531853,
+        "idstr": "7750531853",
+        "screen_name": "朱雀财经",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7575030448,
+        "idstr": "7575030448",
+        "screen_name": "白鹿视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5168259491,
+        "idstr": "5168259491",
+        "screen_name": "听听FM",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#花少4开始一个杨幂结束七个杨幂#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E8%8A%B1%E5%B0%914%E5%BC%80%E5%A7%8B%E4%B8%80%E4%B8%AA%E6%9D%A8%E5%B9%82%E7%BB%93%E6%9D%9F%E4%B8%83%E4%B8%AA%E6%9D%A8%E5%B9%82%23",
+  "sub_category": null,
+  "summary": "花少4开始一个杨幂结束七个杨幂",
+  "title": "花少4开始一个杨幂结束七个杨幂",
+  "topic_id": "231522880fdfb12ff8beca24673e1640e563ce"
+}

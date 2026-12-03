@@ -1,0 +1,75 @@
+{
+  "category": "明星",
+  "created_at": 1788680004,
+  "first_seen_at": "2026-09-06T17:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.06-至今",
+    "created_at": "2026-09-06 15:34:10",
+    "is_claim": true,
+    "screen_name": "互联网的学姐",
+    "status": 2,
+    "uid": 6311417880
+  },
+  "last_seen_at": "2026-09-06T20:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E8%BD%A6%E5%B0%BE%E8%A2%AB%E6%92%9E%E6%88%90%E8%BF%99%E4%BA%86%23%26t%3D3&title=发布媒体",
+    "show_str": "35家媒体",
+    "users": [
+      {
+        "id": 1655444627,
+        "idstr": "1655444627",
+        "screen_name": "潇湘晨报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2460937233,
+        "idstr": "2460937233",
+        "screen_name": "热度新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2252846093,
+        "idstr": "2252846093",
+        "screen_name": "长春新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2000016880,
+        "idstr": "2000016880",
+        "screen_name": "逐浪新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7708039348,
+        "idstr": "7708039348",
+        "screen_name": "北青娱见",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 7590570074,
+        "idstr": "7590570074",
+        "screen_name": "山海视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6444725927,
+        "idstr": "6444725927",
+        "screen_name": "吉祥新闻",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#王一博的车尾被撞成这了#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E4%B8%80%E5%8D%9A%E7%9A%84%E8%BD%A6%E5%B0%BE%E8%A2%AB%E6%92%9E%E6%88%90%E8%BF%99%E4%BA%86%23",
+  "sub_category": null,
+  "summary": "注意安全",
+  "title": "王一博的车尾被撞成这了",
+  "topic_id": "231522792ad430b11ccee34ba94cece0909c51"
+}

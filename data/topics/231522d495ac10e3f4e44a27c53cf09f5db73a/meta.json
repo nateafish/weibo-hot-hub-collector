@@ -1,0 +1,75 @@
+{
+  "category": "体育",
+  "created_at": 1791439832,
+  "first_seen_at": "2026-10-08T15:00:00+08:00",
+  "host": {
+    "claim_time": "2026.10.08-至今",
+    "created_at": "2026-10-08 14:38:50",
+    "is_claim": true,
+    "screen_name": "中国蓝新闻",
+    "status": 2,
+    "uid": 2286092114
+  },
+  "last_seen_at": "2026-10-08T18:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E5%91%A8%E5%90%AF%E8%B1%AA3%E6%AF%940%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C%23%26t%3D3&title=发布媒体",
+    "show_str": "219家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2286092114,
+        "idstr": "2286092114",
+        "screen_name": "中国蓝新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1699432410,
+        "idstr": "1699432410",
+        "screen_name": "新华社",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 5860927040,
+        "idstr": "5860927040",
+        "screen_name": "湃视频",
+        "verified": true,
+        "verified_type": 2
+      },
+      {
+        "id": 1645167401,
+        "idstr": "1645167401",
+        "screen_name": "候鸟视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2054900587,
+        "idstr": "2054900587",
+        "screen_name": "三农频道",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "#周启豪3比0张本智和#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E5%91%A8%E5%90%AF%E8%B1%AA3%E6%AF%940%E5%BC%A0%E6%9C%AC%E6%99%BA%E5%92%8C%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "周启豪3比0张本智和",
+  "topic_id": "231522d495ac10e3f4e44a27c53cf09f5db73a"
+}

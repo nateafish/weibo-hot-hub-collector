@@ -1,0 +1,75 @@
+{
+  "category": "体育",
+  "created_at": 1788472419,
+  "first_seen_at": "2026-09-04T06:00:00+08:00",
+  "host": {
+    "claim_time": "2026.09.04-至今",
+    "created_at": "2026-09-04 06:04:08",
+    "is_claim": true,
+    "screen_name": "克母鸡",
+    "status": 2,
+    "uid": 6588821515
+  },
+  "last_seen_at": "2026-09-04T09:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E9%83%91%E9%92%A6%E6%96%87%E9%A6%96%E8%83%9C%E6%99%AE%E4%B8%81%E5%A1%9E%E5%A8%83%23%26t%3D3&title=发布媒体",
+    "show_str": "127家媒体",
+    "users": [
+      {
+        "id": 1744332207,
+        "idstr": "1744332207",
+        "screen_name": "钱江视频",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1618051664,
+        "idstr": "1618051664",
+        "screen_name": "头条新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1234849602,
+        "idstr": "1234849602",
+        "screen_name": "新浪网球",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 1727472420,
+        "idstr": "1727472420",
+        "screen_name": "泰山晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 6590980486,
+        "idstr": "6590980486",
+        "screen_name": "捉谣记",
+        "verified": true,
+        "verified_type": 7
+      },
+      {
+        "id": 6092578444,
+        "idstr": "6092578444",
+        "screen_name": "新浪种草官",
+        "verified": true,
+        "verified_type": 7
+      }
+    ]
+  },
+  "query": "#郑钦文首胜普丁塞娃#",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E9%83%91%E9%92%A6%E6%96%87%E9%A6%96%E8%83%9C%E6%99%AE%E4%B8%81%E5%A1%9E%E5%A8%83%23",
+  "sub_category": null,
+  "summary": "美网女单第二轮，郑钦文6-4/2-6/6-1力克普丁塞娃，职业生涯首胜对方，重返大满贯32强！",
+  "title": "郑钦文首胜普丁塞娃",
+  "topic_id": "231522c2560c8d26922c8c042beaca91fcf80c"
+}

@@ -1,0 +1,68 @@
+{
+  "category": null,
+  "created_at": 1795668999,
+  "first_seen_at": "2026-11-26T14:00:00+08:00",
+  "host": null,
+  "last_seen_at": "2026-11-26T19:00:00+08:00",
+  "media_info": {
+    "scheme_url": "sinaweibo://cardlist?containerid=100103type%3D164%26q%3D%23%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2+%E9%94%99%E4%BD%8D%23%26t%3D3&title=发布媒体",
+    "show_str": "59家媒体",
+    "users": [
+      {
+        "id": 2992050891,
+        "idstr": "2992050891",
+        "screen_name": "北京时间",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2010802407,
+        "idstr": "2010802407",
+        "screen_name": "中国台州网",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1288429914,
+        "idstr": "1288429914",
+        "screen_name": "今视频长天新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 2115259662,
+        "idstr": "2115259662",
+        "screen_name": "洪观新闻",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1663072851,
+        "idstr": "1663072851",
+        "screen_name": "中国日报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 1653603955,
+        "idstr": "1653603955",
+        "screen_name": "扬子晚报",
+        "verified": true,
+        "verified_type": 3
+      },
+      {
+        "id": 3288875501,
+        "idstr": "3288875501",
+        "screen_name": "河南日报",
+        "verified": true,
+        "verified_type": 3
+      }
+    ]
+  },
+  "query": "画地为牢 错位",
+  "search_url": "https://s.weibo.com/weibo?q=%23%E7%94%BB%E5%9C%B0%E4%B8%BA%E7%89%A2%20%E9%94%99%E4%BD%8D%23",
+  "sub_category": null,
+  "summary": "",
+  "title": "画地为牢 错位",
+  "topic_id": "231522eb2cb7485b5d9b38eb1be984feff3fe4"
+}
