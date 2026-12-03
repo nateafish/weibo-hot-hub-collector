@@ -60,7 +60,7 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
     }
 
     $items = @(
-        @{ Name = $uploadTask; Mode = 'ScheduledUpload'; Trigger = 1; Limit = 'PT10M'; Start = $uploadStart; Interval = 'PT10M' }
+        @{ Name = $uploadTask; Mode = 'ScheduledUpload'; Trigger = 1; Limit = 'PT25M'; Start = $uploadStart; Interval = 'PT10M' }
     )
     if ($Command -eq 'InstallHealthTask') {
         $morning = [DateTimeOffset]::new($beijing.Date.AddHours(9).AddMinutes(40), [TimeSpan]::FromHours(8))

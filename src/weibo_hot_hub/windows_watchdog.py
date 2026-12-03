@@ -1,7 +1,6 @@
 from __future__ import annotations
 
 import argparse
-import subprocess
 from contextlib import closing
 from datetime import datetime, timedelta
 from http.client import HTTPConnection, HTTPException
@@ -11,7 +10,7 @@ from .storage import atomic_json
 from .weibo import LoginRequired
 from .windows_audit import audit
 from .windows_collector import (
-    archive_roots, configured_path, hour_directory, local_enrichment_primary, log, now, process_lock, read_json,
+    archive_roots, configured_path, hour_directory, local_enrichment_primary, log, now, process_lock, read_json, request_task,
     safe_error,
 )
 from .windows_publish import COLLECTOR_REPOSITORY, ArchiveGit, RemoteError
@@ -19,18 +18,6 @@ from .windows_site import PORT, active_site
 
 
 TRACKING_REF = "refs/remotes/origin/main"
-
-
-def request_task(name: str) -> str:
-    try:
-        result = subprocess.run(
-            ["schtasks.exe", "/Run", "/TN", f"Weibo Hot Hub - {name}"], stdin=subprocess.DEVNULL,
-            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10,
-            creationflags=subprocess.CREATE_NO_WINDOW,
-        )
-        return "requested" if result.returncode == 0 else "unavailable"
-    except (OSError, subprocess.TimeoutExpired):
-        return "unavailable"
 
 
 def site_available() -> bool:

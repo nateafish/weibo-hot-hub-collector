@@ -11,10 +11,10 @@ from .weibo import LoginRequired
 from .windows_chrome import read_or_launch
 from .windows_collector import (
     archive_roots, configured_path, finish_batch, hour_directory, local_enrichment_primary,
-    log, now, process_lock, recover_batches, safe_error, stamp,
+    log, now, process_lock, recover_batches, request_task, safe_error, stamp,
 )
 from .windows_credentials import recover, refresh
-from .windows_publish import ArchiveGit, RemoteError, process_queue
+from .windows_publish import ArchiveGit, RemoteError
 
 
 def run(state: Path, repo: Path, chrome: Path, *, smoke_topics: int = 0) -> int:
@@ -38,7 +38,8 @@ def collect(state: Path, repo: Path, chrome: Path, *, smoke_topics: int) -> int:
         if not local_enrichment_primary(state, hour):
             return 0
         if any((root / "enrichment-batches" / hour_directory(hour)).exists() for root in roots):
-            return process_queue(state, git.repo)
+            request_task("Upload Queue")
+            return 0
         try:
             if git.hour_exists(git.fetch(timeout=8), hour):
                 log(state, "enrichment_remote_already_archived", hour=hour)
@@ -60,7 +61,8 @@ def collect(state: Path, repo: Path, chrome: Path, *, smoke_topics: int) -> int:
     if not smoke_topics and not local_enrichment_primary(state, hour):
         return 0
     if not smoke_topics and any((root / "enrichment-batches" / hour_directory(hour)).exists() for root in roots):
-        return process_queue(state, git.repo)
+        request_task("Upload Queue")
+        return 0
     batch_id = uuid.uuid4().hex
     directory = (Path(tempfile.mkdtemp(prefix="enrichment-smoke-", dir=state)) if smoke_topics
                  else roots[-1] / "enrichment-in-progress" / batch_id)
@@ -88,7 +90,8 @@ def collect(state: Path, repo: Path, chrome: Path, *, smoke_topics: int) -> int:
             started_at=report["started_at"], finished_at=report["finished_at"])
         return int(report["status"] != "ok")
     finish_batch(state, directory, batch)
-    return process_queue(state, git.repo)
+    log(state, "enrichment_upload_queue_requested", hour=hour, result=request_task("Upload Queue"))
+    return 0
 
 
 if __name__ == "__main__":

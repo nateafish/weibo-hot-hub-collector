@@ -98,6 +98,18 @@ def safe_error(exc: Exception) -> str:
     return type(exc).__name__
 
 
+def request_task(name: str) -> str:
+    try:
+        result = subprocess.run(
+            ["schtasks.exe", "/Run", "/TN", f"Weibo Hot Hub - {name}"], stdin=subprocess.DEVNULL,
+            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=10,
+            creationflags=subprocess.CREATE_NO_WINDOW,
+        )
+        return "requested" if result.returncode == 0 else "unavailable"
+    except (OSError, subprocess.TimeoutExpired):
+        return "unavailable"
+
+
 def notify_login(*, enrichment: bool = False) -> None:
     session = ctypes.c_ulong()
     if ctypes.windll.kernel32.ProcessIdToSessionId(os.getpid(), ctypes.byref(session)) and session.value:
@@ -386,14 +398,17 @@ def main() -> int:
         return 0
     if args.command == "retry-upload" and args.trigger == "scheduled" and (state / "cloud-and-windows").is_file():
         check_cloud_start(state, args.repo, now().strftime("%Y/%m/%d/%H"))
-    with process_lock(state) as locked:
-        if not locked:
-            log(state, "busy", trigger=args.trigger, invoked_at=invoked_at)
-            return 0
-        log(state, "invoked", trigger=args.trigger, command=args.command, invoked_at=invoked_at)
-        try:
-            recover_batches(state)
-            if args.command in {"smoke", "collect"}:
+    capturing = args.command in {"smoke", "collect"}
+    result = 0
+    try:
+        with process_lock(state) as locked:
+            if not locked and capturing:
+                log(state, "busy", trigger=args.trigger, invoked_at=invoked_at)
+                return 0
+            log(state, "invoked", trigger=args.trigger, command=args.command, invoked_at=invoked_at)
+            if locked:
+                recover_batches(state)
+            if capturing:
                 try:
                     capture(args, invoked_at, smoke=args.command == "smoke")
                 except (ChromeSessionError, LoginRequired) as exc:
@@ -401,19 +416,19 @@ def main() -> int:
                         action="OpenChrome and sign in at s.weibo.com and m.weibo.cn")
                     if args.trigger == "scheduled":
                         notify_login()
-                    if args.command == "smoke" or args.defer_upload:
-                        return 2
-                    from .windows_publish import process_queue
-                    process_queue(state, args.repo)
-                    return 2
-                if args.command == "smoke" or args.defer_upload:
-                    return 0
-            from .windows_publish import process_queue
+                    result = 2
+        if args.command == "smoke" or args.defer_upload:
+            return result
+        if capturing and args.trigger == "scheduled":
+            log(state, "upload_queue_requested", result=request_task("Upload Queue"))
+            return result
+        from .windows_publish import process_queue
 
-            return process_queue(state, args.repo, pages_only=args.command == "retry-pages")
-        except Exception as exc:
-            log(state, "operation_failed", error=safe_error(exc))
-            return 1
+        uploaded = process_queue(state, args.repo, pages_only=args.command == "retry-pages")
+        return result or uploaded
+    except Exception as exc:
+        log(state, "operation_failed", error=safe_error(exc))
+        return 1
 
 
 if __name__ == "__main__":
