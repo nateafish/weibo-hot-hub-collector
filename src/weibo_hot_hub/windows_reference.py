@@ -4,7 +4,7 @@ import json
 from collections import defaultdict
 from pathlib import Path, PurePosixPath
 
-from .ai_search import REFERENCE_CATEGORIES, fetch_reference_posts
+from .ai_search import REFERENCE_CATEGORIES, REFERENCE_STOP_STATUSES, fetch_reference_posts, pace_reference_requests
 from .storage import atomic_json, slug_id
 from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, client
 from .windows_chrome import ChromeSessionError, read_cookies
@@ -77,7 +77,11 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
     source = {}
     categories = [category for category in REFERENCE_CATEGORIES if category != "media"]
     pc = None
-    if now().strftime("%Y/%m/%d/%H") == hour:
+    initial_responses = (run.get("reference_http") or {}).get("responses", {})
+    stop_statuses = sorted(status for status in REFERENCE_STOP_STATUSES if initial_responses.get(str(status)))
+    if stop_statuses:
+        log(state, "reference_network_supplement_paused", hour=hour, statuses=stop_statuses)
+    elif now().strftime("%Y/%m/%d/%H") == hour:
         try:
             if local_enrichment_primary(state, hour):
                 from .windows_credentials import recover
@@ -89,6 +93,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
             log(state, "reference_chrome_unavailable", hour=hour,
                 reason=str(exc) if isinstance(exc, ChromeSessionError) else safe_error(exc))
     with client(pc) as http:
+        http_stats = pace_reference_requests(http, 1.0) if pc else None
         for topic, rows in by_topic.items():
             topic_data = data / "topics" / topic
             path = topic_data / "post-index" / (hour + ".json")
@@ -139,6 +144,8 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
                         if post.account and all((post.engagement or {}).get(key) is not None for key in INTERACTION_FIELDS)
                     )
             source[topic] = matching
+    if http_stats:
+        log(state, "reference_supplement_http", hour=hour, **http_stats)
     return source
 
 

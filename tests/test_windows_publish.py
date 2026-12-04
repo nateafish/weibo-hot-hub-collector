@@ -2,9 +2,11 @@ import json
 from contextlib import nullcontext
 from datetime import datetime
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 
+from weibo_hot_hub import windows_reference
 from weibo_hot_hub.ai_search import normalize_ai_answer
 from weibo_hot_hub.hotlist import HotTopic
 from weibo_hot_hub.post_hourly import run_posts_hourly
@@ -24,6 +26,37 @@ def archive(tmp_path: Path) -> Path:
     for kind in ("hotlists", "runs"):
         atomic_json(root / kind / (HOUR + ".json"), {"captured_at": "2026-12-03T10:00:00+08:00"})
     return root
+
+
+@pytest.mark.parametrize(("current", "responses"), [
+    ("2026-12-03T11:00:00+08:00", {}),
+    ("2026-12-03T10:24:00+08:00", {"200": 12, "418": 1}),
+])
+def test_reference_lookup_reuses_archived_post_excerpt(tmp_path, monkeypatch, current, responses):
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat(current))
+    monkeypatch.setattr(windows_reference, "read_cookies", lambda _: pytest.fail("unexpected network lookup"))
+    monkeypatch.setattr(windows_reference, "client", lambda cookie: nullcontext(None))
+    body = "正文" * 140
+    atomic_json(tmp_path / "topics/sample/posts/objects/123.json", {"mid": "123", "body": body})
+    reference = f"{PREFIX}/reference-index/{HOUR}/100000.json"
+    trace = f"{PREFIX}/ai/2026/12/03/100000-sample.references.json"
+    remote = {
+        reference: json_bytes({
+            "answer_path": "ai/2026/12/03/100000-sample.md", "resolved_count": 0,
+            "posts": [{"mid": "123", "account": None, "engagement": {}}],
+        }),
+        trace: json_bytes({"posts": [{"mid": "123", "url": "https://m.weibo.cn/detail/123", "excerpt": None}]}),
+    }
+    git = SimpleNamespace(blobs=lambda revision: nullcontext(remote.get))
+
+    run = {"topics": [], "reference_http": {"responses": responses}}
+    sources = windows_reference.lookup_sources(git, "base", [reference], run, tmp_path, HOUR, tmp_path)
+    changes, _ = windows_reference.plan_reference_changes(git, "base", [reference], sources)
+
+    assert list(changes) == [trace]
+    assert json.loads(changes[trace])["posts"][0] == {
+        "mid": "123", "url": "https://m.weibo.cn/detail/123", "excerpt": body[:240],
+    }
 
 
 def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):

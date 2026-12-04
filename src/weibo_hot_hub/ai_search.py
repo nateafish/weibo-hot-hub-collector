@@ -79,9 +79,13 @@ def ai_client(cookie: str) -> httpx.Client:
     return httpx.Client(headers=ai_headers(cookie), timeout=90, follow_redirects=True)
 
 
+REFERENCE_STOP_STATUSES = frozenset({418, 429})
+
+
 def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, Any]:
     condition = Condition()
     next_request = 0.0
+    stopped_by: int | None = None
     responses: dict[str, int] = {}
     stats = {"interval_seconds": interval, "requests": 0, "responses": responses, "paused": 0}
 
@@ -90,23 +94,25 @@ def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, An
         if request.url.path != "/aisearchmore":
             return
         with condition:
-            while not responses.get("429"):
+            while stopped_by is None:
                 delay = next_request - time.monotonic()
                 if delay <= 0:
                     break
                 condition.wait(timeout=delay)
-            if responses.get("429"):
+            if stopped_by is not None:
                 stats["paused"] += 1
-                raise httpx.RequestError("reference requests paused after HTTP 429", request=request)
+                raise httpx.RequestError(f"reference requests paused after HTTP {stopped_by}", request=request)
             next_request = time.monotonic() + interval
             stats["requests"] += 1
 
     def record_reference_response(response: httpx.Response) -> None:
+        nonlocal stopped_by
         if response.request.url.path == "/aisearchmore":
             status = str(response.status_code)
             with condition:
                 responses[status] = responses.get(status, 0) + 1
-                if status == "429":
+                if response.status_code in REFERENCE_STOP_STATUSES and stopped_by is None:
+                    stopped_by = response.status_code
                     condition.notify_all()
 
     http.event_hooks["request"].append(wait_for_reference_request)
