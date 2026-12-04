@@ -80,6 +80,7 @@ def ai_client(cookie: str) -> httpx.Client:
 
 
 REFERENCE_STOP_STATUSES = frozenset({418, 429})
+WINDOWS_REFERENCE_INTERVAL_SECONDS = 2.0
 
 
 def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, Any]:

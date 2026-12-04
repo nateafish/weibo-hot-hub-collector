@@ -5,6 +5,7 @@ import tempfile
 import uuid
 from pathlib import Path
 
+from .ai_search import WINDOWS_REFERENCE_INTERVAL_SECONDS
 from .hourly import run_hourly
 from .storage import atomic_json
 from .weibo import LoginRequired
@@ -83,7 +84,7 @@ def collect(state: Path, repo: Path, chrome: Path, *, smoke_topics: int) -> int:
     report = run_hourly(
         directory / "data", pages=1, max_topics=smoke_topics, started_at=started, pc_cookie=pc,
         error_message=safe_error, allow_public_hotlist=True, enrichment_only=True, workers=2,
-        reference_request_interval=1.0,
+        reference_request_interval=WINDOWS_REFERENCE_INTERVAL_SECONDS,
     )
     if smoke_topics:
         log(state, "enrichment_smoke_finished", hour=hour, path=str(directory), workers=2,
