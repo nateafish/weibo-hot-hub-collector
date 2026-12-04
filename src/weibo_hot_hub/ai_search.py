@@ -83,7 +83,9 @@ REFERENCE_STOP_STATUSES = frozenset({418, 429})
 WINDOWS_REFERENCE_INTERVAL_SECONDS = 2.0
 
 
-def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, Any]:
+def pace_reference_requests(
+    http: httpx.Client, interval: float, *, path_prefix: str = "/aisearchmore",
+) -> dict[str, Any]:
     condition = Condition()
     next_request = 0.0
     stopped_by: int | None = None
@@ -92,7 +94,7 @@ def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, An
 
     def wait_for_reference_request(request: httpx.Request) -> None:
         nonlocal next_request
-        if request.url.path != "/aisearchmore":
+        if not request.url.path.startswith(path_prefix):
             return
         with condition:
             while stopped_by is None:
@@ -108,7 +110,7 @@ def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, An
 
     def record_reference_response(response: httpx.Response) -> None:
         nonlocal stopped_by
-        if response.request.url.path == "/aisearchmore":
+        if response.request.url.path.startswith(path_prefix):
             status = str(response.status_code)
             with condition:
                 responses[status] = responses.get(status, 0) + 1

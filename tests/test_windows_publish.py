@@ -4,9 +4,10 @@ from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
 
+import httpx
 import pytest
 
-from weibo_hot_hub import windows_publish, windows_reference
+from weibo_hot_hub import windows_credentials, windows_publish, windows_reference
 from weibo_hot_hub.ai_search import normalize_ai_answer
 from weibo_hot_hub.hotlist import HotTopic
 from weibo_hot_hub.post_hourly import run_posts_hourly
@@ -85,6 +86,47 @@ def test_reference_category_lookups_skip_completed_and_unrelated_posts(tmp_path,
 
     assert requested == [("gold_orange_v", {"2"}), ("verified", {"1"})]
     assert {mid: samples[0]["engagement"]["reposts_count"] for mid, samples in sources["sample"].items()} == {"1": 0, "2": 0}
+
+
+def test_original_reference_is_fetched_once_and_keeps_its_observation_time(tmp_path, monkeypatch):
+    references = [f"data/topics/{topic}/reference-index/{HOUR}/100000.json" for topic in ("first", "second")]
+    traces = [f"data/topics/{topic}/ai/2026/12/03/100000-sample.references.json" for topic in ("first", "second")]
+    archive = {
+        **{path: json_bytes({
+            "answer_path": "ai/2026/12/03/100000-sample.md", "resolved_count": 0,
+            "posts": [{"mid": "123", "account": None, "engagement": {"comments_count": 0}}],
+        }) for path in references},
+        **{path: json_bytes({"posts": [{"mid": "123", "excerpt": None}]}) for path in traces},
+    }
+    git = SimpleNamespace(blobs=lambda _: nullcontext(archive.get))
+    requests = []
+
+    def respond(request: httpx.Request) -> httpx.Response:
+        requests.append(request.url.path)
+        status = {"id": "123", "text": "正文", "user": {"id": "11", "screen_name": "作者", "verified": False},
+                  "comments_count": 9}
+        return httpx.Response(200, text="var $render_data = " + json.dumps([{"status": status}]) + "[0]")
+
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:24:00+08:00"))
+    monkeypatch.setattr(windows_credentials, "recover", lambda _: ("pc", "mobile"))
+    monkeypatch.setattr(
+        windows_reference, "mobile_client", lambda _: httpx.Client(transport=httpx.MockTransport(respond)),
+    )
+    sources = {}
+
+    windows_reference.lookup_original_details(git, "base", references, HOUR, tmp_path, sources)
+    changes, totals = windows_reference.plan_reference_changes(git, "base", references, sources)
+
+    assert requests == ["/detail/123"]
+    assert totals["with_account"] == 2
+    for path in references:
+        [row] = json.loads(changes[path])["posts"]
+        assert row["engagement"]["comments_count"] == 0
+        assert row["reference_observations"]["account"]["source"] == "m.weibo.cn/detail"
+    for path in traces:
+        [row] = json.loads(changes[path])["posts"]
+        assert row["excerpt"] == "正文"
+        assert row["reference_observations"]["excerpt"]["source"] == "m.weibo.cn/detail"
 
 
 def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):

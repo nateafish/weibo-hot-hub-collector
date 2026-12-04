@@ -2,20 +2,24 @@ from __future__ import annotations
 
 import json
 from collections import defaultdict
+from itertools import islice
 from pathlib import Path, PurePosixPath
+
+import httpx
 
 from .ai_search import (
     REFERENCE_CATEGORIES, REFERENCE_STOP_STATUSES, WINDOWS_REFERENCE_INTERVAL_SECONDS,
     fetch_reference_posts, pace_reference_requests,
 )
 from .storage import atomic_json, slug_id
-from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, client
+from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, client, fetch_full_mblog, mobile_client, post_from_mblog
 from .windows_chrome import ChromeSessionError, read_cookies
 from .windows_collector import local_enrichment_primary, log, now, read_json, safe_error, stamp
 from .windows_publish import ArchiveGit, RemoteError, json_bytes, save_batch
 
 
 CATEGORY_LOOKUP = "all_public_categories"
+DIRECT_DETAIL_LIMIT = 120
 
 
 def cloud_references(git: ArchiveGit, base: str, hour: str) -> tuple[dict, list[str]]:
@@ -58,8 +62,14 @@ def supplement_snapshot(document: dict, sources: dict) -> dict:
     rows = []
     for row in document["posts"]:
         samples = sources.get(row["mid"], [])
-        account = row.get("account") or next((sample["account"] for sample in samples if sample.get("account")), None)
-        rows.append({**row, "account": account, "engagement": fill_counts(row["engagement"], samples)})
+        account_sample = next((sample for sample in samples if sample.get("account")), {})
+        account = row.get("account") or account_sample.get("account")
+        enriched = {**row, "account": account, "engagement": fill_counts(row["engagement"], samples)}
+        if not row.get("account") and account_sample.get("reference_observation"):
+            enriched["reference_observations"] = {
+                **(row.get("reference_observations") or {}), "account": account_sample["reference_observation"],
+            }
+        rows.append(enriched)
     resolved = sum(bool(row.get("account")) or any(
         row["engagement"].get(field) is not None for field in INTERACTION_FIELDS
     ) for row in rows)
@@ -147,15 +157,90 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
             source[topic] = matching
     if http_stats:
         log(state, "reference_supplement_http", hour=hour, **http_stats)
+        if not any(http_stats["responses"].get(str(status)) for status in REFERENCE_STOP_STATUSES | {401, 403}):
+            try:
+                lookup_original_details(git, base, paths, hour, state, source)
+            except Exception as exc:
+                log(state, "reference_original_lookup_incomplete", hour=hour, reason=safe_error(exc))
     return source
 
 
-def add_reference_posts(matching: dict, found: dict) -> None:
+def lookup_original_details(
+    git: ArchiveGit, base: str, paths: list[str], hour: str, state: Path, sources: dict,
+) -> None:
+    if now().strftime("%Y/%m/%d/%H") != hour:
+        return
+    targets = defaultdict(set)
+    with git.blobs(base) as read:
+        for path in paths:
+            document = json.loads(read(path))
+            if not document.get("answer_path"):
+                continue
+            topic = path.split("/")[2]
+            answer = PurePosixPath(document["answer_path"].replace("\\", "/")).with_suffix(".references.json")
+            content = read(f"data/topics/{topic}/{answer}")
+            if not content:
+                continue
+            excerpts = {row["mid"] for row in json.loads(content)["posts"] if row.get("excerpt")}
+            existing = sources.get(topic, {})
+            for row in document["posts"]:
+                mid = row["mid"]
+                samples = existing.get(mid, [])
+                has_account = row.get("account") or any(sample.get("account") for sample in samples)
+                has_excerpt = mid in excerpts or any(sample.get("excerpt") for sample in samples)
+                if not has_account or not has_excerpt:
+                    targets[mid].add(topic)
+    if not targets:
+        return
+    from .windows_credentials import recover
+
+    try:
+        _, mobile = recover(state)
+    except Exception as exc:
+        log(state, "reference_original_session_unavailable", hour=hour, reason=safe_error(exc))
+        return
+    if not mobile:
+        return
+    resolved = 0
+    with mobile_client(mobile) as http:
+        http.timeout = httpx.Timeout(10)
+        stats = pace_reference_requests(http, WINDOWS_REFERENCE_INTERVAL_SECONDS, path_prefix="/detail/")
+        for mid, topics in islice(targets.items(), DIRECT_DETAIL_LIMIT):
+            if now().strftime("%Y/%m/%d/%H") != hour:
+                break
+            started_at = stamp()
+            try:
+                raw = fetch_full_mblog(http, mid)
+                post = post_from_mblog(raw) if raw else None
+            except httpx.HTTPStatusError as exc:
+                if exc.response.status_code in REFERENCE_STOP_STATUSES | {401, 403}:
+                    break
+                continue
+            except (httpx.RequestError, ValueError):
+                continue
+            if not post or post.mid != mid or not (post.body or post.account):
+                continue
+            observation = {"source": "m.weibo.cn/detail", "window": {
+                "started_at": started_at, "finished_at": stamp(),
+            }}
+            for topic in topics:
+                add_reference_posts(sources.setdefault(topic, {}), {mid: post}, observation=observation)
+            resolved += 1
+    log(state, "reference_original_http", hour=hour, targets=len(targets), resolved=resolved, **stats)
+
+
+def add_reference_posts(matching: dict, found: dict, *, observation: dict | None = None) -> None:
     for mid, post in found.items():
-        matching.setdefault(mid, []).insert(0, {
+        sample = {
             "account": post.account, "engagement": post.engagement, "username": post.username,
             "uid": post.uid, "created_at_text": post.created_at_text, "excerpt": post.body[:240],
-        })
+            **({"reference_observation": observation} if observation else {}),
+        }
+        samples = matching.setdefault(mid, [])
+        if observation:
+            samples.append(sample)
+        else:
+            samples.insert(0, sample)
 
 
 def plan_reference_changes(git: ArchiveGit, base: str, paths: list[str], sources: dict) -> tuple[dict, dict]:
@@ -187,10 +272,17 @@ def plan_reference_changes(git: ArchiveGit, base: str, paths: list[str], sources
                     rows = []
                     for row in original_trace["posts"]:
                         additions = {}
+                        observations = {}
                         for sample in samples.get(row["mid"], []):
                             for key in ("account", "username", "uid", "created_at_text", "excerpt"):
-                                if sample.get(key) and not row.get(key):
-                                    additions.setdefault(key, sample[key])
+                                if sample.get(key) and not row.get(key) and key not in additions:
+                                    additions[key] = sample[key]
+                                    if key in ("account", "excerpt") and sample.get("reference_observation"):
+                                        observations[key] = sample["reference_observation"]
+                        if observations:
+                            additions["reference_observations"] = {
+                                **(row.get("reference_observations") or {}), **observations,
+                            }
                         rows.append({**row, **additions})
                     if rows != original_trace["posts"]:
                         changes[trace] = json_bytes({**original_trace, "posts": rows})
