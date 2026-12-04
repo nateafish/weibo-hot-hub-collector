@@ -461,6 +461,13 @@ def collect_mobile_search_pages(
     return output
 
 
+def fetch_pc_search_page(http: httpx.Client, topic: str, page: int) -> list[Post]:
+    response = http.get(search_url(topic, page), headers={"Referer": "https://s.weibo.com/"})
+    response.raise_for_status()
+    assert_authenticated(response)
+    return parse_search_page(response.text)
+
+
 def collect_search_pages(
     http: httpx.Client,
     topic: str,
@@ -470,13 +477,7 @@ def collect_search_pages(
     result: list[list[Post]] = []
     seen: set[str] = set()
     for page in range(1, pages + 1):
-        response = http.get(
-            search_url(topic, page),
-            headers={"Referer": "https://s.weibo.com/"},
-        )
-        response.raise_for_status()
-        assert_authenticated(response)
-        parsed = parse_search_page(response.text)
+        parsed = fetch_pc_search_page(http, topic, page)
         result.append([post for post in parsed if not (post.mid in seen or seen.add(post.mid))])
         if page != pages:
             time.sleep(random.uniform(*delay_range))

@@ -473,6 +473,7 @@ def prepare_current_local_batch(state: Path, roots: tuple[Path, ...]) -> None:
     paths = [path.relative_to(enrichment).as_posix()
              for path in (enrichment / "data/topics").glob(f"*/reference-index/{hour}/*.json")]
     started = stamp()
+    log(state, "reference_maintenance_started", hour=hour, topic_indices=len(paths), retry=bool(previous))
     review = {"checked_mids": previous.get("checked_mids", []), "retry_needed": False}
     sources = lookup_sources(
         LocalReferenceArchive(enrichment), "", paths, run, ordinary / "data", hour, state, direct_only=True,

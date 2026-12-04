@@ -14,10 +14,13 @@ from .topic import TopicIdentityMissing, fetch_topic_identity, topic_client
 from .trend_watch import is_rate_limit_error
 from .weibo import (
     LoginRequired,
+    ParseError,
     Post,
     _sleep_with_jitter,
     check_mobile_login,
+    client,
     collect_mobile_search_pages,
+    fetch_pc_search_page,
     mobile_client,
     retry_transient,
 )
@@ -34,6 +37,7 @@ class TopicPosts:
     last_observed_at: str | None = None
     elapsed_after_pages: list[float] = field(default_factory=list)
     page_retries: int = 0
+    use_pc_search: bool = False
 
     def record_retry(self) -> None:
         self.page_retries += 1
@@ -53,7 +57,34 @@ class TopicPosts:
             "first_observed_at": self.first_observed_at,
             "last_observed_at": self.last_observed_at,
             "pages_at_30_minutes": sum(at <= 30 * 60 for at in self.elapsed_after_pages),
+            **({"search_source": "pc"} if self.use_pc_search else {}),
         }
+
+
+def no_search_results(message: str) -> bool:
+    return any(term in message for term in ("暂无", "没有内容", "找不到", "没有找到"))
+
+
+def collect_regular_page(topic: TopicPosts, page: int, mobile, pc) -> list[Post]:
+    query = topic.topic.query
+    if not topic.use_pc_search:
+        try:
+            [posts] = retry_transient(
+                lambda: collect_mobile_search_pages(
+                    mobile, query, pages=1, start_page=page, attempts=1, verify_login=False, fetch_full_text=page == 1,
+                ),
+                on_retry=topic.record_retry,
+            )
+        except ParseError as exc:
+            if page != 1 or not no_search_results(str(exc)):
+                raise
+            posts = []
+        if posts or page > 1:
+            return posts
+    posts = retry_transient(lambda: fetch_pc_search_page(pc, query, page), on_retry=topic.record_retry)
+    if posts:
+        topic.use_pc_search = True
+    return posts
 
 
 def run_posts_hourly(
@@ -76,7 +107,7 @@ def run_posts_hourly(
     skipped = []
     reason = "page_limit"
     rounds_at_30 = 0
-    with topic_client() as topics, mobile_client(mobile_cookie) as mobile:
+    with topic_client() as topics, mobile_client(mobile_cookie) as mobile, client(pc_cookie) as pc:
         if not retry_transient(lambda: check_mobile_login(mobile)):
             raise LoginRequired("mobile_api_config_reports_logged_out")
         identities = set()
@@ -107,13 +138,7 @@ def run_posts_hourly(
                 for topic in active:
                     _sleep_with_jitter(2.5, 0.35)
                     try:
-                        [posts] = retry_transient(
-                            lambda: collect_mobile_search_pages(
-                                mobile, topic.topic.query, pages=1, start_page=page, attempts=1,
-                                verify_login=False, fetch_full_text=page == 1,
-                            ),
-                            on_retry=topic.record_retry,
-                        )
+                        posts = collect_regular_page(topic, page, mobile, pc)
                     except Exception as exc:
                         if is_rate_limit_error(str(exc)):
                             reason = "upstream_rate_limit"
@@ -121,7 +146,7 @@ def run_posts_hourly(
                         message = str(exc)
                         topic.stop = (
                             "no_more_results"
-                            if any(term in message for term in ("暂无", "没有内容", "找不到", "没有找到"))
+                            if no_search_results(message)
                             else error_message(exc)
                         )
                         continue

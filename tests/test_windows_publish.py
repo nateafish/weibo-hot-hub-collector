@@ -456,6 +456,28 @@ def test_search_term_without_platform_topic_id_still_saves_posts_and_ai(tmp_path
     assert json.loads(published[f"data/topics/{key}/meta.json"])["platform_topic_id"] is None
 
 
+def test_pc_search_is_used_for_a_mobile_first_page_with_no_posts(monkeypatch):
+    from weibo_hot_hub import post_hourly
+
+    hot = HotTopic(1, "临时热搜", "临时热搜", "https://s.weibo.com/", 1, None)
+    topic = post_hourly.TopicPosts(hot, "platform-topic")
+    requested = []
+
+    def no_mobile_posts(*_, **__):
+        requested.append("mobile")
+        return [[]]
+
+    def pc_page(_http, query, page):
+        requested.append((query, page))
+        return [Post(str(page), None, None, None, "原帖", None)]
+
+    monkeypatch.setattr(post_hourly, "collect_mobile_search_pages", no_mobile_posts)
+    monkeypatch.setattr(post_hourly, "fetch_pc_search_page", pc_page)
+    assert post_hourly.collect_regular_page(topic, 1, None, None)[0].mid == "1"
+    assert post_hourly.collect_regular_page(topic, 2, None, None)[0].mid == "2"
+    assert requested == ["mobile", (hot.query, 1), (hot.query, 2)]
+
+
 @pytest.mark.parametrize(
     ("archived", "running", "outcome"),
     [(True, False, "already_archived"), (False, True, "already_running"), (False, False, "requested")],
