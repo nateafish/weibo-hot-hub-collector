@@ -110,11 +110,14 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
                 Interval = 'PT1H'; Restart = 'PT5M'; Wake = $true; RecoverOnLogon = $true })
     }
     if ($Command -in 'InstallTasks', 'InstallReferenceMaintenanceTask') {
-        $start = $first.AddMinutes(-30)
-        while ($start -le $beijing) { $start = $start.AddMinutes(10) }
+        $starts = foreach ($minute in @(30, 40, 50)) {
+            $start = $first.AddHours(-1).AddMinutes($minute)
+            if ($start -le $beijing) { $start = $start.AddHours(1) }
+            $start
+        }
         $referenceItem = @{
             Name = $referenceTask; Mode = 'ScheduledReferenceMaintenance'; Trigger = 1
-            Limit = 'PT35M'; Start = $start; Interval = 'PT10M'; Wake = $true
+            Limit = 'PT35M'; Starts = $starts; Interval = 'PT1H'; Wake = $true
         }
         if ($Command -eq 'InstallReferenceMaintenanceTask') { $items = @($referenceItem) }
         else { $items += $referenceItem }
@@ -137,16 +140,24 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         $definition.Settings.RunOnlyIfNetworkAvailable = $false
         $definition.Settings.WakeToRun = [bool]$item.Wake
 
-        $trigger = $definition.Triggers.Create($item.Trigger)
-        if ($item.Trigger -eq 9) {
-            $trigger.UserId = $identity
-        } else {
-            $trigger.StartBoundary = $item.Start.ToString('yyyy-MM-ddTHH:mm:sszzz')
-            if ($item.Trigger -eq 2) {
-                $trigger.DaysInterval = 1
-                $item.Restart = 'PT1H'
-            } else {
+        if ($item.Starts) {
+            foreach ($start in $item.Starts) {
+                $trigger = $definition.Triggers.Create(1)
+                $trigger.StartBoundary = $start.ToString('yyyy-MM-ddTHH:mm:sszzz')
                 $trigger.Repetition.Interval = $item.Interval
+            }
+        } else {
+            $trigger = $definition.Triggers.Create($item.Trigger)
+            if ($item.Trigger -eq 9) {
+                $trigger.UserId = $identity
+            } else {
+                $trigger.StartBoundary = $item.Start.ToString('yyyy-MM-ddTHH:mm:sszzz')
+                if ($item.Trigger -eq 2) {
+                    $trigger.DaysInterval = 1
+                    $item.Restart = 'PT1H'
+                } else {
+                    $trigger.Repetition.Interval = $item.Interval
+                }
             }
         }
         if ($item.Restart) {
