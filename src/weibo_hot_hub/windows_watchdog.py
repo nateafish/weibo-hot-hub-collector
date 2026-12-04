@@ -130,6 +130,12 @@ def verify_saved_hours(
                     reason=str(exc) if isinstance(exc, RemoteError) else safe_error(exc))
 
 
+def data_tree(git: ArchiveGit, revision: str | None) -> bytes:
+    if not revision or not re.fullmatch(r"[0-9a-f]{40}", revision):
+        return b""
+    return git.git("rev-parse", "--verify", f"{revision}:data", check=False).strip()
+
+
 def inspect(state: Path, repo: Path) -> int:
     with process_lock(state, "watchdog.lock") as locked:
         if not locked:
@@ -180,14 +186,17 @@ def inspect(state: Path, repo: Path) -> int:
         mirror_path = configured_path(state, "mirror-repo.txt", repo)
         mirror = ArchiveGit(mirror_path, COLLECTOR_REPOSITORY)
         mirror_head = mirror.git("rev-parse", TRACKING_REF, check=False).decode().strip()
-        mirrored = len(mirror_head) == 40 and mirror.has_blob(mirror_head, f"data/post-runs/{hour}.json")
-        if merged and not mirrored:
+        source_tree = data_tree(git, revision)
+        mirror_current = bool(source_tree and data_tree(mirror, mirror_head) == source_tree)
+        mirrored = merged and mirror_current
+        if source_tree and not mirror_current:
             actions["mirror"] = request_task("Archive Mirror")
         site_root = configured_path(state, "site-root.txt", state / "site")
         site_head = active_site(site_root).get("revision")
-        site_data = bool(site_head and git.has_blob(site_head, f"data/post-runs/{hour}.json"))
+        site_current = bool(source_tree and data_tree(git, site_head) == source_tree)
+        site_data = merged and site_current
         site_serving = site_available()
-        if merged and not site_data:
+        if source_tree and not site_current:
             actions["site"] = request_task("Local Website Refresh")
         if site_head and not site_serving:
             actions["site_server"] = request_task("Local Website")

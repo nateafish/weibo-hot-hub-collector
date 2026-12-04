@@ -1,7 +1,7 @@
 [CmdletBinding()]
 param(
     [Parameter(Mandatory, Position = 0)]
-    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask', 'InstallWatchdogTask', 'InstallEnrichmentTasks',
+    [ValidateSet('InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallSiteRefreshTask', 'InstallMirrorTask', 'InstallWatchdogTask', 'InstallEnrichmentTasks',
         'OpenChrome', 'StartChromeAtLogon', 'Smoke', 'SmokePosts', 'Collect', 'ScheduledCollect', 'ScheduledUpload',
         'RetryUpload', 'RetryPages', 'Status', 'WindowsPrimary', 'CloudFirst', 'CloudAndWindows',
         'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive', 'Watchdog',
@@ -43,7 +43,7 @@ function Get-SchedulerFolder {
     return $service.GetFolder('\')
 }
 
-if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask',
+if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallSiteRefreshTask', 'InstallMirrorTask',
         'InstallWatchdogTask', 'InstallEnrichmentTasks', 'InstallPostResilience', 'InstallReferenceMaintenanceTask',
         'InstallConnectivityBackupTask') {
     if (!(Test-Path -LiteralPath $python -PathType Leaf) -or !(Test-Path -LiteralPath $chrome -PathType Leaf)) {
@@ -65,24 +65,27 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
     }
 
     $items = @(
-        @{ Name = $uploadTask; Mode = 'ScheduledUpload'; Trigger = 1; Limit = 'PT25M'; Start = $uploadStart; Interval = 'PT10M' }
+        @{ Name = $uploadTask; Mode = 'ScheduledUpload'; Trigger = 1; Limit = 'PT25M';
+            Start = $uploadStart; Interval = 'PT10M'; Restart = 'PT2M' }
     )
     if ($Command -eq 'InstallHealthTask') {
         $morning = [DateTimeOffset]::new($beijing.Date.AddHours(9).AddMinutes(40), [TimeSpan]::FromHours(8))
         if ($morning -le $beijing) { $morning = $morning.AddDays(1) }
         $items = @(@{ Name = $healthTask; Mode = 'ScheduledLoginCheck'; Trigger = 2; Limit = 'PT5M'; Start = $morning })
     }
-    if ($Command -in 'InstallSiteTasks', 'InstallMirrorTask') {
+    if ($Command -in 'InstallSiteTasks', 'InstallSiteRefreshTask', 'InstallMirrorTask') {
         $start = $first.AddMinutes(-25)
         while ($start.AddMinutes(-20) -gt $beijing) { $start = $start.AddMinutes(-20) }
         if ($start -le $beijing) { $start = $start.AddMinutes(20) }
-        if ($Command -eq 'InstallSiteTasks') {
-            $items = @(
-                @{ Name = $siteTask; Mode = 'ServeSite'; Trigger = 9; Limit = 'PT0S'; Restart = 'PT1M' },
-                @{ Name = $siteRefreshTask; Mode = 'RefreshSite'; Trigger = 1; Limit = 'PT25M'; Start = $start; Interval = 'PT20M' }
-            )
+        if ($Command -eq 'InstallMirrorTask') {
+            $items = @(@{ Name = $mirrorTask; Mode = 'MirrorArchive'; Trigger = 1; Limit = 'PT20M';
+                    Start = $start; Interval = 'PT20M'; Restart = 'PT2M' })
         } else {
-            $items = @(@{ Name = $mirrorTask; Mode = 'MirrorArchive'; Trigger = 1; Limit = 'PT20M'; Start = $start; Interval = 'PT20M' })
+            $items = @(@{ Name = $siteRefreshTask; Mode = 'RefreshSite'; Trigger = 1; Limit = 'PT25M';
+                    Start = $start; Interval = 'PT20M'; Restart = 'PT2M' })
+            if ($Command -eq 'InstallSiteTasks') {
+                $items += @{ Name = $siteTask; Mode = 'ServeSite'; Trigger = 9; Limit = 'PT0S'; Restart = 'PT1M' }
+            }
         }
     }
     if ($Command -eq 'InstallWatchdogTask') {
@@ -117,7 +120,7 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         }
         $referenceItem = @{
             Name = $referenceTask; Mode = 'ScheduledReferenceMaintenance'; Trigger = 1
-            Limit = 'PT35M'; Starts = $starts; Interval = 'PT1H'; Wake = $true
+            Limit = 'PT35M'; Starts = $starts; Interval = 'PT1H'; Wake = $true; Restart = 'PT3M'
         }
         if ($Command -eq 'InstallReferenceMaintenanceTask') { $items = @($referenceItem) }
         else { $items += $referenceItem }
