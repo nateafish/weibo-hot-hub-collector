@@ -9,8 +9,8 @@ from statistics import median
 from typing import Callable
 
 from .hotlist import HotTopic, fetch_hotlist, hotlist_client, save_hotlist
-from .storage import atomic_json, save_post_pages
-from .topic import fetch_topic_identity, topic_client
+from .storage import atomic_json, save_post_pages, save_search_topic
+from .topic import TopicIdentityMissing, fetch_topic_identity, topic_client
 from .trend_watch import is_rate_limit_error
 from .weibo import (
     LoginRequired,
@@ -83,15 +83,17 @@ def run_posts_hourly(
         for topic in selected:
             try:
                 topic_id, _ = retry_transient(lambda: fetch_topic_identity(topics, topic.query))
+            except TopicIdentityMissing:
+                topic_id = save_search_topic(data, topic.title, topic.query, captured_at)
             except Exception as exc:
                 skipped.append({"query": topic.query, "error": error_message(exc)})
                 if is_rate_limit_error(str(exc)):
                     reason = "upstream_rate_limit"
                     break
-            else:
-                if topic_id not in identities:
-                    work.append(TopicPosts(topic, topic_id))
-                    identities.add(topic_id)
+                continue
+            if topic_id not in identities:
+                work.append(TopicPosts(topic, topic_id))
+                identities.add(topic_id)
         if reason != "upstream_rate_limit":
             page_numbers = range(1, max_pages + 1) if max_pages is not None else count(1)
             for page in page_numbers:

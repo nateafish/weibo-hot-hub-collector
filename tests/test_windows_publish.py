@@ -12,6 +12,7 @@ from weibo_hot_hub.ai_search import normalize_ai_answer
 from weibo_hot_hub.hotlist import HotTopic
 from weibo_hot_hub.post_hourly import run_posts_hourly
 from weibo_hot_hub.storage import atomic_json, save_ai_answer
+from weibo_hot_hub.topic import TopicIdentityMissing
 from weibo_hot_hub.weibo import Post
 from weibo_hot_hub.windows_collector import recover_batches
 from weibo_hot_hub.windows_publish import ArchiveCollision, ArchiveGit, json_bytes, merge_archive, merge_post_index
@@ -353,6 +354,48 @@ def test_benchmark_still_finishes_first_page_for_every_topic(tmp_path, monkeypat
     assert report["summary"]["topics_with_posts"] == 2
     assert report["at_30_minutes"]["topics_with_posts"] == 1
     assert report["at_30_minutes"]["complete_rounds"] == 0
+
+
+def test_search_term_without_platform_topic_id_still_saves_posts_and_ai(tmp_path, monkeypatch):
+    from weibo_hot_hub import hourly, post_hourly
+
+    topic = HotTopic(1, "临时热搜", "临时热搜", "https://s.weibo.com/", 1, None)
+
+    def no_platform_id(*_):
+        raise TopicIdentityMissing("Topic detail is missing a stable id")
+
+    for module in (hourly, post_hourly):
+        for name in ("hotlist_client", "topic_client"):
+            monkeypatch.setattr(module, name, lambda *_: nullcontext(None))
+        monkeypatch.setattr(module, "fetch_hotlist", lambda _: [topic])
+        monkeypatch.setattr(module, "fetch_topic_identity", no_platform_id)
+    for name in ("client", "ai_client"):
+        monkeypatch.setattr(hourly, name, lambda *_: nullcontext(None))
+    monkeypatch.setattr(hourly, "fetch_topic_bundle", no_platform_id)
+    monkeypatch.setattr(hourly, "fetch_ai_answer", lambda *_: normalize_ai_answer({"msg": "智搜答复"}))
+    monkeypatch.setattr(post_hourly, "mobile_client", lambda *_: nullcontext(None))
+    monkeypatch.setattr(post_hourly, "check_mobile_login", lambda _: True)
+    monkeypatch.setattr(
+        post_hourly, "collect_mobile_search_pages", lambda *_, **__: [[Post("1", None, None, None, "原帖", None)]],
+    )
+    started = datetime.fromisoformat("2026-12-03T10:00:00+08:00")
+
+    ai = hourly.run_hourly(tmp_path / "ai", started_at=started, pc_cookie="session", enrichment_only=True)
+    posts = run_posts_hourly(
+        tmp_path / "posts", started_at=started, pc_cookie="session", mobile_cookie="mobile",
+        error_message=str, max_pages=1,
+    )
+
+    [topic_record] = ai["topics"]
+    [post_record] = posts["topics"]
+    key = topic_record["topic_id"]
+    assert topic_record["metrics"] == "failed"
+    assert topic_record["ai"] == "saved"
+    assert post_record["topic_id"] == key
+    assert posts["summary"]["topics_with_posts"] == 1
+    assert list((tmp_path / "ai/topics" / key / "ai").rglob("*.md"))
+    published = merge_archive(tmp_path / "posts", HOUR, lambda _: None, posts_only=True)
+    assert json.loads(published[f"data/topics/{key}/meta.json"])["platform_topic_id"] is None
 
 
 @pytest.mark.parametrize(

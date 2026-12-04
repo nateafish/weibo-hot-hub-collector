@@ -24,9 +24,10 @@ from .storage import (
     atomic_json,
     save_ai_answer,
     save_post_pages,
+    save_search_topic,
     save_topic_bundle,
 )
-from .topic import fetch_topic_bundle, fetch_topic_identity, topic_client
+from .topic import TopicIdentityMissing, fetch_topic_bundle, fetch_topic_identity, topic_client
 from .trend_watch import is_rate_limit_error
 from .weibo import (
     ENGAGEMENT_FIELDS,
@@ -209,12 +210,18 @@ def run_hourly(
                     item["circuit_breaker"] = "rate_limit"
                     throttled.set()
                     return item
-                if enrichment_only and not item.get("topic_id"):
+                identity_missing = isinstance(exc, TopicIdentityMissing)
+                if enrichment_only and not identity_missing and not item.get("topic_id"):
                     try:
                         item["topic_id"], _ = retry_transient(lambda: fetch_topic_identity(public_http, hot_topic.query))
+                    except TopicIdentityMissing:
+                        identity_missing = True
                     except Exception as identity_error:
                         item["ai_error"] = error_message(identity_error)
-                if not enrichment_only or not item.get("topic_id"):
+                if identity_missing:
+                    item["topic_id"] = save_search_topic(data_root, hot_topic.title, hot_topic.query, captured_at)
+                    item["topic_id_source"] = "query"
+                elif not enrichment_only or not item.get("topic_id"):
                     return item
 
             if mobile_http is not None:

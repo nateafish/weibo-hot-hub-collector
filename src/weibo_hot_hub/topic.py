@@ -17,6 +17,10 @@ class TopicFetchError(RuntimeError):
     pass
 
 
+class TopicIdentityMissing(TopicFetchError):
+    pass
+
+
 @dataclass(frozen=True)
 class TopicBundle:
     topic_id: str
@@ -107,7 +111,9 @@ def _topic_identity(detail: dict[str, Any]) -> tuple[str, str]:
     obj = (detail.get("baseInfo") or {}).get("object") or {}
     topic_id = str((obj.get("biz") or {}).get("containerid") or obj.get("id") or "")
     title = str(obj.get("display_name") or "").strip("#")
-    if not topic_id or not title:
+    if not topic_id:
+        raise TopicIdentityMissing("Topic detail is missing a stable id")
+    if not title:
         raise TopicFetchError("Topic detail is missing a stable id or title")
     return topic_id, title
 

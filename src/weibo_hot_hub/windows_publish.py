@@ -409,6 +409,9 @@ def merge_post_archive(data: Path, hour: str, read) -> dict[str, bytes]:
         local_index = topic / index_path
         if not local_index.is_file():
             continue
+        local_meta = topic / "meta.json"
+        if local_meta.is_file() and read(f"{prefix}/meta.json") is None:
+            changes[f"{prefix}/meta.json"] = local_meta.read_bytes()
         path = f"{prefix}/{index_path}"
         current = read(path)
         local = local_index.read_bytes()

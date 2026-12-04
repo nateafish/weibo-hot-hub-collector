@@ -73,6 +73,18 @@ def upsert_jsonl(path: Path, key: str, record: dict[str, Any]) -> None:
     os.replace(temporary, path)
 
 
+def save_search_topic(root: Path, title: str, query: str, captured_at: datetime) -> str:
+    topic_id = "query-" + content_hash(query.strip().strip("#").strip())[:20]
+    path = root / "topics" / topic_id / "meta.json"
+    old = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
+    atomic_json(path, {
+        "topic_id": topic_id, "platform_topic_id": None, "title": title, "query": query,
+        "first_seen_at": old.get("first_seen_at") or captured_at.isoformat(),
+        "last_seen_at": captured_at.isoformat(),
+    })
+    return topic_id
+
+
 def save_topic_bundle(
     root: Path,
     bundle: TopicBundle,
