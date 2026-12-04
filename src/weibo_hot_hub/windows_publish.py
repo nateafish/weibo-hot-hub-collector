@@ -476,15 +476,7 @@ def publish_batch(git: ArchiveGit, state: Path, manifest: Path, batch: dict) -> 
             raise ArchiveCollision("partially_published_hour")
         if git.cloud_busy():
             raise RemoteError("cloud_hourly_active")
-        extra, details = {}, {}
-        if posts_only:
-            from .windows_reference import prepare_references
-
-            try:
-                extra, details = prepare_references(git, state, manifest, batch, base)
-            except Exception as exc:
-                log(state, "reference_preparation_retained", hour=batch["hour"], reason=safe_error(exc))
-        sha = git.build(base, manifest.parent / "data", batch, extra)
+        sha = git.build(base, manifest.parent / "data", batch)
         if git.fetch() != base:
             log(state, "branch_advanced", hour=batch["hour"], previous_head=base)
             continue
@@ -502,7 +494,7 @@ def publish_batch(git: ArchiveGit, state: Path, manifest: Path, batch: dict) -> 
             continue
         save_batch(state, manifest, batch, "upload_finished", status="uploaded", commit=sha,
                    repository=git.repository, uploaded_at=stamp(),
-                   pages="pending" if git.pages_enabled else "disabled", last_error=None, **details)
+                   pages="pending" if git.pages_enabled else "disabled", last_error=None)
         return
     raise RemoteError(reason)
 

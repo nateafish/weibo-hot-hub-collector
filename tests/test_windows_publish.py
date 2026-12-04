@@ -6,7 +6,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from weibo_hot_hub import windows_reference
+from weibo_hot_hub import windows_publish, windows_reference
 from weibo_hot_hub.ai_search import normalize_ai_answer
 from weibo_hot_hub.hotlist import HotTopic
 from weibo_hot_hub.post_hourly import run_posts_hourly
@@ -59,6 +59,34 @@ def test_reference_lookup_reuses_archived_post_excerpt(tmp_path, monkeypatch, cu
     }
 
 
+def test_reference_category_lookups_skip_completed_and_unrelated_posts(tmp_path, monkeypatch):
+    reference = f"{PREFIX}/reference-index/{HOUR}/100000.json"
+    rows = [
+        {"mid": mid, "account": {"badge": "蓝V"}, "category": category,
+         "engagement": {"reposts_count": None, "comments_count": 2, "attitudes_count": 3}}
+        for mid, category in (("1", "认证用户"), ("2", None))
+    ]
+    git = SimpleNamespace(blobs=lambda _: nullcontext({reference: json_bytes({"posts": rows})}.get))
+    requested = []
+
+    def lookup(_http, _query, mids, *, category):
+        requested.append((category, mids))
+        return {mid: Post(mid, None, None, None, "excerpt", None, engagement={"reposts_count": 0}) for mid in mids}
+
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:24:00+08:00"))
+    monkeypatch.setattr(windows_reference, "local_enrichment_primary", lambda *_: False)
+    monkeypatch.setattr(windows_reference, "read_cookies", lambda _: ("session", ""))
+    monkeypatch.setattr(windows_reference, "client", lambda _: nullcontext(None))
+    monkeypatch.setattr(windows_reference, "pace_reference_requests", lambda *_: {})
+    monkeypatch.setattr(windows_reference, "fetch_reference_posts", lookup)
+
+    run = {"topics": [{"topic_id": "sample", "query": "#sample#"}]}
+    sources = windows_reference.lookup_sources(git, "base", [reference], run, tmp_path, HOUR, tmp_path, category_only=True)
+
+    assert requested == [("gold_orange_v", {"2"}), ("verified", {"1"})]
+    assert {mid: samples[0]["engagement"]["reposts_count"] for mid, samples in sources["sample"].items()} == {"1": 0, "2": 0}
+
+
 def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):
     data = archive(tmp_path)
     topic = data / "topics/sample"
@@ -82,6 +110,43 @@ def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):
     assert f"{PREFIX}/posts/objects/123.json" not in files
     trends = [json.loads(row) for row in files[f"{PREFIX}/trends/2026/12-03.jsonl"].splitlines()]
     assert [row["reads"] for row in trends] == [3, 22]
+
+
+def test_ordinary_upload_survives_a_reference_supplement_failure(tmp_path, monkeypatch):
+    state = tmp_path / "state"
+    archive_root = tmp_path / "archive"
+    manifest = archive_root / "batches/2026-12-03-10/batch.json"
+    atomic_json(manifest, {"id": "recorded-batch", "hour": HOUR, "status": "pending", "collection": "posts"})
+    pushes = []
+    attempts = []
+    git = SimpleNamespace(
+        repository=windows_publish.REPOSITORY, pages_enabled=False,
+        fetch=lambda: "base",
+        has_blob=lambda _base, path: "/post-runs/" not in path,
+        cloud_busy=lambda: False,
+        build=lambda *_: "ordinary-commit",
+        push=pushes.append,
+    )
+    monkeypatch.setattr(windows_publish, "archive_roots", lambda _: (archive_root,))
+    monkeypatch.setattr(ArchiveGit, "from_state", lambda *_: git)
+    monkeypatch.setattr(windows_reference, "prepare_references", lambda *_: pytest.fail("ordinary upload waited for references"))
+
+    def supplement(_git, _state, path, batch):
+        attempts.append(path)
+        assert json.loads(path.read_text(encoding="utf-8"))["commit"] == "ordinary-commit"
+        if len(attempts) == 1:
+            raise RuntimeError("provider unavailable")
+        windows_publish.save_batch(state, path, batch, "reference_merge_finished", reference_status="complete")
+
+    monkeypatch.setattr(windows_reference, "repair_references", supplement)
+    assert windows_publish.upload_batches(state, tmp_path, pages_only=False) == 1
+    first = json.loads(manifest.read_text(encoding="utf-8"))
+    assert first["status"] == "uploaded"
+    assert "reference_status" not in first
+    assert windows_publish.upload_batches(state, tmp_path, pages_only=False) == 0
+    assert attempts == [manifest, manifest]
+    assert pushes == ["ordinary-commit"]
+    assert json.loads(manifest.read_text(encoding="utf-8"))["reference_status"] == "complete"
 
 
 def test_existing_hour_or_conflicting_snapshot_is_protected(tmp_path):

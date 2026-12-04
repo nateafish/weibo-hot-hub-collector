@@ -66,6 +66,12 @@ def supplement_snapshot(document: dict, sources: dict) -> dict:
     return {**document, "posts": rows, "resolved_count": max(resolved, document.get("resolved_count", 0))}
 
 
+def reference_needs_details(row: dict, samples: list[dict]) -> bool:
+    account = row.get("account") or any(sample.get("account") for sample in samples)
+    engagement = fill_counts(row["engagement"], samples)
+    return not account or any(engagement.get(field) is None for field in INTERACTION_FIELDS)
+
+
 def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data: Path,
                    hour: str, state: Path, *, category_only: bool = False) -> dict:
     by_topic = defaultdict(list)
@@ -78,7 +84,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
         slug_id(item["topic_id"]): item["query"] for item in run["topics"] if item.get("topic_id")
     }
     source = {}
-    categories = [category for category in REFERENCE_CATEGORIES if category != "media"]
+    categories = {label: category for category, label in REFERENCE_CATEGORIES.items() if category != "media"}
     pc = None
     initial_responses = (run.get("reference_http") or {}).get("responses", {})
     stop_statuses = sorted(status for status in REFERENCE_STOP_STATUSES if initial_responses.get(str(status)))
@@ -102,7 +108,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
             path = topic_data / "post-index" / (hour + ".json")
             index = read_json(path) if path.is_file() else {}
             matching = {}
-            wanted = set()
+            wanted = {}
             for row in rows:
                 mid = row["mid"]
                 post = {
@@ -120,31 +126,23 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
                     })
                 if post["account"] or post["engagement"] or post.get("excerpt"):
                     matching[mid] = [post]
-                merged = supplement_snapshot({"posts": [row]}, matching)["posts"][0]
-                if not merged["account"] or any(merged["engagement"].get(field) is None for field in INTERACTION_FIELDS):
-                    wanted.add(mid)
+                if reference_needs_details(row, matching.get(mid, [])):
+                    wanted[mid] = row
             if pc and wanted and topic in queries and now().strftime("%Y/%m/%d/%H") == hour:
                 query = queries[topic]
                 if not category_only:
-                    add_reference_posts(matching, fetch_reference_posts(http, query, wanted))
-                pending = set()
-                for row in rows:
-                    mid = row["mid"]
-                    if mid not in wanted:
-                        continue
-                    merged = supplement_snapshot({"posts": [row]}, matching)["posts"][0]
-                    if not merged["account"] or any(
-                        merged["engagement"].get(field) is None for field in INTERACTION_FIELDS
-                    ):
-                        pending.add(mid)
-                for category in categories:
+                    add_reference_posts(matching, fetch_reference_posts(http, query, set(wanted)))
+                pending = {mid for mid, row in wanted.items() if reference_needs_details(row, matching.get(mid, []))}
+                for category in categories.values():
                     if not pending or now().strftime("%Y/%m/%d/%H") != hour:
                         break
-                    found = fetch_reference_posts(http, query, pending, category=category)
+                    eligible = {mid for mid in pending if categories.get(wanted[mid].get("category"), category) == category}
+                    if not eligible:
+                        continue
+                    found = fetch_reference_posts(http, query, eligible, category=category)
                     add_reference_posts(matching, found)
                     pending.difference_update(
-                        mid for mid, post in found.items()
-                        if post.account and all((post.engagement or {}).get(key) is not None for key in INTERACTION_FIELDS)
+                        mid for mid in found if not reference_needs_details(wanted[mid], matching[mid])
                     )
             source[topic] = matching
     if http_stats:
