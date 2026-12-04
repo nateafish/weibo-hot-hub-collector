@@ -90,7 +90,8 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
                 reason=str(exc) if isinstance(exc, ChromeSessionError) else safe_error(exc))
     with client(pc) as http:
         for topic, rows in by_topic.items():
-            path = data / "topics" / topic / "post-index" / (hour + ".json")
+            topic_data = data / "topics" / topic
+            path = topic_data / "post-index" / (hour + ".json")
             index = read_json(path) if path.is_file() else {}
             matching = {}
             wanted = set()
@@ -100,7 +101,16 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
                     "account": index.get("accounts", {}).get(mid),
                     "engagement": index.get("engagement", {}).get(mid),
                 }
-                if post["account"] or post["engagement"]:
+                archived_path = topic_data / "posts" / "objects" / f"{mid}.json"
+                if archived_path.is_file():
+                    archived = read_json(archived_path)
+                    post.update({
+                        "excerpt": (archived.get("body") or "")[:240],
+                        "username": archived.get("username"),
+                        "uid": archived.get("uid"),
+                        "created_at_text": archived.get("created_at_text"),
+                    })
+                if post["account"] or post["engagement"] or post.get("excerpt"):
                     matching[mid] = [post]
                 merged = supplement_snapshot({"posts": [row]}, matching)["posts"][0]
                 if not merged["account"] or any(merged["engagement"].get(field) is None for field in INTERACTION_FIELDS):
