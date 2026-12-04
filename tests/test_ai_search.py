@@ -1,16 +1,44 @@
 import json
+import time
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 import httpx
+import pytest
 
-from weibo_hot_hub.ai_search import fetch_ai_answer, message_to_markdown, normalize_ai_answer, reference_list_url
+from weibo_hot_hub.ai_search import (
+    fetch_ai_answer, message_to_markdown, normalize_ai_answer, pace_reference_requests, reference_list_url,
+)
 from weibo_hot_hub.site_export import export_site_data
 from weibo_hot_hub.storage import save_ai_answer
 from weibo_hot_hub.weibo import post_from_mblog
 
 
 CAPTURED = datetime(2026, 8, 12, 20, 0, tzinfo=ZoneInfo("Asia/Shanghai"))
+
+
+def test_reference_requests_are_paced_and_pause_after_http_429() -> None:
+    reference_requests = []
+
+    def respond(request: httpx.Request) -> httpx.Response:
+        if request.url.path == "/aisearchmore":
+            reference_requests.append(time.monotonic())
+            return httpx.Response(200 if len(reference_requests) == 1 else 429)
+        return httpx.Response(200)
+
+    interval = 0.02
+    with httpx.Client(base_url="https://s.weibo.com", transport=httpx.MockTransport(respond)) as http:
+        stats = pace_reference_requests(http, interval)
+        assert http.get("/aisearchmore?page=1").status_code == 200
+        assert http.get("/aisearchmore?page=2").status_code == 429
+        with pytest.raises(httpx.RequestError, match="HTTP 429"):
+            http.get("/aisearchmore?page=3")
+        assert http.get("/aisearch").status_code == 200
+
+    assert len(reference_requests) == 2
+    # The request hook starts the interval just before the transport sees the first request.
+    assert reference_requests[1] - reference_requests[0] >= interval / 2
+    assert stats == {"interval_seconds": interval, "requests": 2, "responses": {"200": 1, "429": 1}, "paused": 1}
 
 
 def test_custom_blocks_become_https_links() -> None:

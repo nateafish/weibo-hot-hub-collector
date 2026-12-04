@@ -10,7 +10,7 @@ from threading import Event, Lock
 from typing import Any, Callable
 from zoneinfo import ZoneInfo
 
-from .ai_search import ai_client, fetch_ai_answer
+from .ai_search import ai_client, fetch_ai_answer, pace_reference_requests
 from .hotlist import (
     HOTLIST_URL,
     PUBLIC_HOTLIST_URL,
@@ -120,6 +120,7 @@ def run_hourly(
     allow_public_hotlist: bool = False,
     enrichment_only: bool = False,
     workers: int = 1,
+    reference_request_interval: float | None = None,
 ) -> dict[str, Any]:
     if workers not in (1, 2) or (workers != 1 and not enrichment_only):
         raise ValueError("only enrichment collection supports two workers")
@@ -163,6 +164,8 @@ def run_hourly(
         client(pc_cookie) as post_pc_http,
         ai_client(pc_cookie) as ai_http,
     ):
+        if reference_request_interval is not None:
+            report["reference_http"] = pace_reference_requests(post_pc_http, reference_request_interval)
         if mobile_http is not None and not retry_transient(lambda: check_mobile_login(mobile_http)):
             raise LoginRequired("WEIBO_MOBILE_COOKIE failed /api/config login check")
         use_mobile_posts = True

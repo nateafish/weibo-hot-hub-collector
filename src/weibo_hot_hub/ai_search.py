@@ -5,6 +5,7 @@ import json
 import re
 import time
 from dataclasses import dataclass
+from threading import Condition
 from typing import Any
 from urllib.parse import parse_qs, urlparse
 
@@ -76,6 +77,41 @@ def ai_headers(cookie: str) -> dict[str, str]:
 
 def ai_client(cookie: str) -> httpx.Client:
     return httpx.Client(headers=ai_headers(cookie), timeout=90, follow_redirects=True)
+
+
+def pace_reference_requests(http: httpx.Client, interval: float) -> dict[str, Any]:
+    condition = Condition()
+    next_request = 0.0
+    responses: dict[str, int] = {}
+    stats = {"interval_seconds": interval, "requests": 0, "responses": responses, "paused": 0}
+
+    def wait_for_reference_request(request: httpx.Request) -> None:
+        nonlocal next_request
+        if request.url.path != "/aisearchmore":
+            return
+        with condition:
+            while not responses.get("429"):
+                delay = next_request - time.monotonic()
+                if delay <= 0:
+                    break
+                condition.wait(timeout=delay)
+            if responses.get("429"):
+                stats["paused"] += 1
+                raise httpx.RequestError("reference requests paused after HTTP 429", request=request)
+            next_request = time.monotonic() + interval
+            stats["requests"] += 1
+
+    def record_reference_response(response: httpx.Response) -> None:
+        if response.request.url.path == "/aisearchmore":
+            status = str(response.status_code)
+            with condition:
+                responses[status] = responses.get(status, 0) + 1
+                if status == "429":
+                    condition.notify_all()
+
+    http.event_hooks["request"].append(wait_for_reference_request)
+    http.event_hooks["response"].append(record_reference_response)
+    return stats
 
 
 def fetch_ai_answer(http: httpx.Client, topic: str) -> AiAnswer:

@@ -83,6 +83,7 @@ def collect(state: Path, repo: Path, chrome: Path, *, smoke_topics: int) -> int:
     report = run_hourly(
         directory / "data", pages=1, max_topics=smoke_topics, started_at=started, pc_cookie=pc,
         error_message=safe_error, allow_public_hotlist=True, enrichment_only=True, workers=2,
+        reference_request_interval=1.0,
     )
     if smoke_topics:
         log(state, "enrichment_smoke_finished", hour=hour, path=str(directory), workers=2,
