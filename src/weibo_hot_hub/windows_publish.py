@@ -548,7 +548,10 @@ def upload_batches(state: Path, repo: Path, *, pages_only: bool) -> int:
         path for root in archive_roots(state) for group in ("enrichment-batches", "batches")
         for path in (root / group).glob("*/batch.json")
     )
-    for manifest in sorted(manifests, key=lambda path: (path.parent.name, path.parent.parent.name != "enrichment-batches")):
+    queue = sorted(
+        manifests, key=lambda path: (path.parent.name, path.parent.parent.name == "enrichment-batches"), reverse=True,
+    )
+    for manifest in queue:
         batch = read_json(manifest)
         if uploads_available and batch["status"] == "pending":
             try:

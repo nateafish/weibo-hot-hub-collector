@@ -149,6 +149,31 @@ def test_ordinary_upload_survives_a_reference_supplement_failure(tmp_path, monke
     assert json.loads(manifest.read_text(encoding="utf-8"))["reference_status"] == "complete"
 
 
+def test_upload_queue_prioritizes_current_capture_over_backlog(tmp_path, monkeypatch):
+    archive = tmp_path / "archive"
+    records = (
+        ("batches", "2026-12-03-09", "older"),
+        ("batches", "2026-12-03-10", "posts"),
+        ("enrichment-batches", "2026-12-03-10", "enrichment"),
+    )
+    for directory, timestamp, name in records:
+        atomic_json(archive / directory / timestamp / "batch.json", {
+            "id": name, "hour": timestamp.replace("-", "/"), "status": "pending",
+        })
+    seen = []
+
+    def publish(_git, _state, _path, batch):
+        seen.append(batch["id"])
+        if batch["id"] == "older":
+            raise windows_publish.RemoteError("git_fetch_failed")
+
+    monkeypatch.setattr(windows_publish, "archive_roots", lambda _: (archive,))
+    monkeypatch.setattr(ArchiveGit, "from_state", lambda *_: SimpleNamespace(pages_enabled=False))
+    monkeypatch.setattr(windows_publish, "publish_batch", publish)
+    assert windows_publish.upload_batches(tmp_path / "state", tmp_path, pages_only=False) == 1
+    assert seen == ["enrichment", "posts", "older"]
+
+
 def test_existing_hour_or_conflicting_snapshot_is_protected(tmp_path):
     data = archive(tmp_path)
     with pytest.raises(ArchiveCollision, match="existing_hour_record"):
