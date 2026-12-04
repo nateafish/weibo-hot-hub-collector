@@ -96,39 +96,49 @@ def test_original_reference_is_fetched_once_and_keeps_its_observation_time(tmp_p
     archive = {
         **{path: json_bytes({
             "answer_path": "ai/2026/12/03/100000-sample.md", "resolved_count": 0,
-            "posts": [{"mid": "123", "account": None, "engagement": {"comments_count": 0}}],
+            "posts": [
+                {"mid": "123", "account": None, "engagement": {"comments_count": 0}},
+                {"mid": "456", "account": {"badge": "蓝V"}, "engagement": {}},
+            ],
         }) for path in references},
-        **{path: json_bytes({"posts": [{"mid": "123", "excerpt": None}]}) for path in traces},
+        **{path: json_bytes({"posts": [
+            {"mid": "123", "excerpt": None}, {"mid": "456", "excerpt": "已有正文"},
+        ]}) for path in traces},
     }
     git = SimpleNamespace(blobs=lambda _: nullcontext(archive.get))
     requests = []
 
     def respond(request: httpx.Request) -> httpx.Response:
         requests.append(request.url.path)
-        status = {"id": "123", "text": "正文", "user": {"id": "11", "screen_name": "作者", "verified": False},
+        status = {"id": request.url.path.rsplit("/", 1)[-1], "text": "正文",
+                  "user": {"id": "11", "screen_name": "作者", "verified": False},
                   "comments_count": 9}
         return httpx.Response(200, text="var $render_data = " + json.dumps([{"status": status}]) + "[0]")
 
-    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:24:00+08:00"))
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:31:00+08:00"))
+    monkeypatch.setattr(windows_reference, "WINDOWS_REFERENCE_INTERVAL_SECONDS", 0)
     monkeypatch.setattr(windows_credentials, "recover", lambda _: ("pc", "mobile"))
     monkeypatch.setattr(
         windows_reference, "mobile_client", lambda _: httpx.Client(transport=httpx.MockTransport(respond)),
     )
     sources = {}
 
-    windows_reference.lookup_original_details(git, "base", references, HOUR, tmp_path, sources)
+    windows_reference.lookup_original_details(git, "base", references, HOUR, tmp_path, sources, maintenance_window=True)
     changes, totals = windows_reference.plan_reference_changes(git, "base", references, sources)
 
-    assert requests == ["/detail/123"]
-    assert totals["with_account"] == 2
+    assert requests == ["/detail/123", "/detail/456"]
+    assert totals["with_account"] == 4
     for path in references:
-        [row] = json.loads(changes[path])["posts"]
+        row, interactions = json.loads(changes[path])["posts"]
         assert row["engagement"]["comments_count"] == 0
         assert row["reference_observations"]["account"]["source"] == "m.weibo.cn/detail"
+        assert interactions["engagement"]["comments_count"] == 9
+        assert interactions["account"] == {"badge": "蓝V"}
     for path in traces:
-        [row] = json.loads(changes[path])["posts"]
+        row, existing = json.loads(changes[path])["posts"]
         assert row["excerpt"] == "正文"
         assert row["reference_observations"]["excerpt"]["source"] == "m.weibo.cn/detail"
+        assert existing["excerpt"] == "已有正文"
 
 
 @pytest.mark.parametrize("temporary_failure", [False, True])

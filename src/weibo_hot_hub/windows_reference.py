@@ -202,6 +202,7 @@ def lookup_original_details(
         return
     completed = set(review.get("checked_mids", [])) if review is not None else set()
     targets = defaultdict(set)
+    interaction_targets = defaultdict(set)
     with git.blobs(base) as read:
         for path in paths:
             document = json.loads(read(path))
@@ -223,6 +224,12 @@ def lookup_original_details(
                 has_excerpt = mid in excerpts or any(sample.get("excerpt") for sample in samples)
                 if not has_account or not has_excerpt:
                     targets[mid].add(topic)
+                elif maintenance_window:
+                    engagement = fill_counts(row["engagement"], samples)
+                    if all(engagement.get(field) is None for field in INTERACTION_FIELDS):
+                        interaction_targets[mid].add(topic)
+    for mid, topics in interaction_targets.items():
+        targets[mid].update(topics)
     if not targets:
         return
     from .windows_credentials import recover
@@ -280,7 +287,8 @@ def lookup_original_details(
             for topic in topics:
                 add_reference_posts(sources.setdefault(topic, {}), {mid: post}, observation=observation)
             resolved += 1
-    log(state, "reference_original_http", hour=hour, targets=len(targets), resolved=resolved, **stats)
+    log(state, "reference_original_http", hour=hour, targets=len(targets),
+        without_interactions=len(interaction_targets), resolved=resolved, **stats)
     if review is not None:
         review["checked_mids"] = sorted(completed)
         review["retry_needed"] = bool(transient_failures) and not restricted
