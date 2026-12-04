@@ -1,4 +1,5 @@
 import json
+import subprocess
 from contextlib import nullcontext
 from datetime import datetime
 from pathlib import Path
@@ -128,6 +129,37 @@ def test_original_reference_is_fetched_once_and_keeps_its_observation_time(tmp_p
         [row] = json.loads(changes[path])["posts"]
         assert row["excerpt"] == "正文"
         assert row["reference_observations"]["excerpt"]["source"] == "m.weibo.cn/detail"
+
+
+def test_half_hour_review_prepares_raw_files_once_even_before_upload(tmp_path, monkeypatch):
+    root = tmp_path / "archive"
+    state = tmp_path / "state"
+    ordinary = root / "batches/2026-12-03-10"
+    enrichment = root / "enrichment-batches/2026-12-03-10"
+    reference = f"data/topics/sample/reference-index/{HOUR}/100000.json"
+    atomic_json(ordinary / "batch.json", {"status": "pending"})
+    atomic_json(enrichment / "data/runs" / (HOUR + ".json"), {"collector": {"batch_id": "original-ai"}})
+    atomic_json(enrichment / reference, {"posts": [{"mid": "123"}]})
+    calls = []
+
+    def lookup(archive, revision, paths, _run, raw_posts, hour, _state, *, direct_only):
+        assert direct_only and hour == HOUR and raw_posts == ordinary / "data"
+        assert paths == [reference]
+        with archive.blobs(revision) as read:
+            assert json.loads(read(reference))["posts"][0]["mid"] == "123"
+        calls.append(hour)
+        return {"sample": {"123": [{"excerpt": "原帖摘录"}]}}
+
+    monkeypatch.setattr(windows_reference, "lookup_sources", lookup)
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:24:00+08:00"))
+    windows_reference.prepare_current_local_batch(state, (root,))
+    assert not calls
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:31:00+08:00"))
+    windows_reference.prepare_current_local_batch(state, (root,))
+    windows_reference.prepare_current_local_batch(state, (root,))
+    assert calls == [HOUR]
+    payload = json.loads((ordinary / "reference-supplement.json").read_bytes())
+    assert payload["enrichment_batch_id"] == "original-ai"
 
 
 def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):
@@ -411,6 +443,29 @@ def test_cloud_dispatch_runs_only_when_needed(tmp_path, monkeypatch, archived, r
     monkeypatch.setattr(git, "execute", lambda argv, *_args, **_kwargs: dispatched.append(argv))
     assert git.dispatch_cloud_if_missing(HOUR) == outcome
     assert bool(dispatched) == (outcome == "requested")
+
+
+@pytest.mark.parametrize("initial_failure", [b"connection reset by peer", b"HTTP 429"])
+def test_github_transport_uses_local_proxy_for_connection_failure(tmp_path, monkeypatch, initial_failure):
+    attempts = []
+    git = ArchiveGit(tmp_path)
+
+    def run(argv, *, env, **_kwargs):
+        attempts.append(env.get("HTTPS_PROXY"))
+        if len(attempts) == 1:
+            return subprocess.CompletedProcess(argv, 1, b"", initial_failure)
+        return subprocess.CompletedProcess(argv, 0, b"ok", b"")
+
+    monkeypatch.setenv("WEIBO_CONNECTIVITY_PROXY", "http://127.0.0.1:17897")
+    monkeypatch.delenv("WEIBO_NETWORK_STATE", raising=False)
+    monkeypatch.setattr(windows_publish.subprocess, "run", run)
+    if initial_failure == b"HTTP 429":
+        with pytest.raises(windows_publish.RemoteError, match="git_fetch_failed"):
+            git.execute(["git", "fetch"], "git_fetch")
+        assert len(attempts) == 1
+    else:
+        assert git.execute(["git", "fetch"], "git_fetch").stdout == b"ok"
+        assert attempts[1] == "http://127.0.0.1:17897"
 
 
 def test_reference_fallback_preserves_zero_and_records_real_observation_source():

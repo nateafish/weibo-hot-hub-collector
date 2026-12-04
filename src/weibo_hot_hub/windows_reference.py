@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import json
 from collections import defaultdict
+from contextlib import nullcontext
 from itertools import islice
 from pathlib import Path, PurePosixPath
 
@@ -14,12 +15,27 @@ from .ai_search import (
 from .storage import atomic_json, slug_id
 from .weibo import ENGAGEMENT_FIELDS, INTERACTION_FIELDS, client, fetch_full_mblog, mobile_client, post_from_mblog
 from .windows_chrome import ChromeSessionError, read_cookies
-from .windows_collector import local_enrichment_primary, log, now, read_json, safe_error, stamp
+from .windows_collector import (
+    archive_roots, configured_path, hour_directory, local_enrichment_primary, log, now,
+    process_lock, read_json, safe_error, stamp,
+)
 from .windows_publish import ArchiveGit, RemoteError, json_bytes, save_batch
 
 
 CATEGORY_LOOKUP = "all_public_categories"
 DIRECT_DETAIL_LIMIT = 120
+
+
+class LocalReferenceArchive:
+    def __init__(self, root: Path):
+        self.root = root
+
+    def blobs(self, _revision: str):
+        def read(path: str) -> bytes | None:
+            target = self.root / path
+            return target.read_bytes() if target.is_file() else None
+
+        return nullcontext(read)
 
 
 def cloud_references(git: ArchiveGit, base: str, hour: str) -> tuple[dict, list[str]]:
@@ -83,7 +99,8 @@ def reference_needs_details(row: dict, samples: list[dict]) -> bool:
 
 
 def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data: Path,
-                   hour: str, state: Path, *, category_only: bool = False) -> dict:
+                   hour: str, state: Path, *, category_only: bool = False,
+                   direct_only: bool = False, allow_network: bool = True) -> dict:
     by_topic = defaultdict(list)
     with git.blobs(base) as read:
         for path in paths:
@@ -100,7 +117,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
     stop_statuses = sorted(status for status in REFERENCE_STOP_STATUSES if initial_responses.get(str(status)))
     if stop_statuses:
         log(state, "reference_network_supplement_paused", hour=hour, statuses=stop_statuses)
-    elif now().strftime("%Y/%m/%d/%H") == hour:
+    elif allow_network and not direct_only and now().strftime("%Y/%m/%d/%H") == hour:
         try:
             if local_enrichment_primary(state, hour):
                 from .windows_credentials import recover
@@ -157,18 +174,25 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
             source[topic] = matching
     if http_stats:
         log(state, "reference_supplement_http", hour=hour, **http_stats)
-        if not any(http_stats["responses"].get(str(status)) for status in REFERENCE_STOP_STATUSES | {401, 403}):
-            try:
-                lookup_original_details(git, base, paths, hour, state, source)
-            except Exception as exc:
-                log(state, "reference_original_lookup_incomplete", hour=hour, reason=safe_error(exc))
+    responses = http_stats["responses"] if http_stats else initial_responses
+    restricted = any(responses.get(str(status)) for status in REFERENCE_STOP_STATUSES | {401, 403})
+    if allow_network and not restricted and (http_stats or direct_only):
+        try:
+            lookup_original_details(git, base, paths, hour, state, source, maintenance_window=direct_only)
+        except Exception as exc:
+            log(state, "reference_original_lookup_incomplete", hour=hour, reason=safe_error(exc))
     return source
 
 
 def lookup_original_details(
     git: ArchiveGit, base: str, paths: list[str], hour: str, state: Path, sources: dict,
+    *, maintenance_window: bool = False,
 ) -> None:
-    if now().strftime("%Y/%m/%d/%H") != hour:
+    def within_window() -> bool:
+        current = now()
+        return current.strftime("%Y/%m/%d/%H") == hour and (not maintenance_window or 30 <= current.minute < 58)
+
+    if not within_window():
         return
     targets = defaultdict(set)
     with git.blobs(base) as read:
@@ -205,8 +229,9 @@ def lookup_original_details(
     with mobile_client(mobile) as http:
         http.timeout = httpx.Timeout(10)
         stats = pace_reference_requests(http, WINDOWS_REFERENCE_INTERVAL_SECONDS, path_prefix="/detail/")
-        for mid, topics in islice(targets.items(), DIRECT_DETAIL_LIMIT):
-            if now().strftime("%Y/%m/%d/%H") != hour:
+        queue = targets.items() if maintenance_window else islice(targets.items(), DIRECT_DETAIL_LIMIT)
+        for mid, topics in queue:
+            if not within_window():
                 break
             started_at = stamp()
             try:
@@ -290,7 +315,8 @@ def plan_reference_changes(git: ArchiveGit, base: str, paths: list[str], sources
 
 
 def prepare_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict, base: str,
-                       *, category_only: bool = False) -> tuple[dict, dict]:
+                       *, category_only: bool = False, direct_only: bool = False,
+                       allow_network: bool = True) -> tuple[dict, dict]:
     hour = batch["hour"]
     report_path = f"data/reference-runs/{hour}.json"
     with git.blobs(base) as read:
@@ -302,13 +328,16 @@ def prepare_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict
     if not paths:
         return {}, {"reference_status": "unavailable"}
     cache = manifest.parent / ("reference-all-categories.json" if category_only else "reference-supplement.json")
-    if cache.is_file():
-        payload = read_json(cache)
-    else:
+    payload = read_json(cache) if cache.is_file() else {}
+    source_id = run.get("collector", {}).get("batch_id")
+    if payload.get("enrichment_batch_id") and payload["enrichment_batch_id"] != source_id:
+        cache = manifest.parent / "reference-supplement-published.json"
+        payload = read_json(cache) if cache.is_file() else {}
+    if not payload:
         log(state, "reference_lookup_started", hour=hour, snapshots=len(paths))
         started_at = stamp()
         sources = lookup_sources(git, base, paths, run, manifest.parent / "data", hour, state,
-                                 category_only=category_only)
+                                 category_only=category_only, direct_only=direct_only, allow_network=allow_network)
         payload = {"started_at": started_at, "finished_at": stamp(), "sources": sources}
         atomic_json(cache, payload)
     changes, coverage = plan_reference_changes(git, base, paths, payload["sources"])
@@ -330,7 +359,7 @@ def prepare_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict
 
 
 def repair_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict, *,
-                      category_only: bool = False) -> None:
+                      category_only: bool = False, direct_only: bool = False, allow_network: bool = True) -> None:
     hour = batch["hour"]
     report_path = f"data/reference-runs/{hour}.json"
     for _ in range(3):
@@ -349,7 +378,10 @@ def repair_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict,
             return
         if git.cloud_busy():
             raise RemoteError("cloud_hourly_active")
-        changes, details = prepare_references(git, state, manifest, batch, base, category_only=category_only)
+        changes, details = prepare_references(
+            git, state, manifest, batch, base, category_only=category_only,
+            direct_only=direct_only, allow_network=allow_network,
+        )
         if not changes:
             event = "reference_no_new_fields" if details["reference_status"] == "complete" else "reference_unavailable"
             save_batch(state, manifest, batch, event, **details)
@@ -373,3 +405,77 @@ def repair_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict,
         )
         return
     raise RemoteError("branch_advanced")
+
+
+def prepare_current_local_batch(state: Path, roots: tuple[Path, ...]) -> None:
+    current = now()
+    if not 30 <= current.minute < 58:
+        return
+    hour = current.strftime("%Y/%m/%d/%H")
+    directory = hour_directory(hour)
+    ordinary = next((root / "batches" / directory for root in roots
+                     if (root / "batches" / directory / "batch.json").is_file()), None)
+    enrichment = next((root / "enrichment-batches" / directory for root in roots
+                       if (root / "enrichment-batches" / directory / "data/runs" / (hour + ".json")).is_file()), None)
+    if ordinary is None or enrichment is None:
+        return
+    batch = read_json(ordinary / "batch.json")
+    cache = ordinary / "reference-supplement.json"
+    if batch["status"] not in {"pending", "uploaded"} or batch.get("reference_status") or cache.is_file():
+        return
+    run = read_json(enrichment / "data/runs" / (hour + ".json"))
+    paths = [path.relative_to(enrichment).as_posix()
+             for path in (enrichment / "data/topics").glob(f"*/reference-index/{hour}/*.json")]
+    started = stamp()
+    sources = lookup_sources(
+        LocalReferenceArchive(enrichment), "", paths, run, ordinary / "data", hour, state, direct_only=True,
+    )
+    atomic_json(cache, {
+        "started_at": started, "finished_at": stamp(), "sources": sources,
+        "enrichment_batch_id": run.get("collector", {}).get("batch_id"),
+    })
+    log(state, "reference_maintenance_cached", hour=hour, topic_indices=len(paths))
+
+
+def run_reference_maintenance(state: Path, repo: Path) -> int:
+    with process_lock(state, "reference-maintenance.lock") as locked:
+        if not locked:
+            return 0
+        roots = archive_roots(state)
+        try:
+            prepare_current_local_batch(state, roots)
+        except Exception as exc:
+            log(state, "reference_maintenance_local_incomplete", reason=safe_error(exc))
+        git = ArchiveGit.from_state(state, configured_path(state, "publish-repo.txt", repo))
+        manifests = sorted(
+            (path for root in roots for path in (root / "batches").glob("*/batch.json")),
+            key=lambda path: path.parent.name,
+            reverse=True,
+        )
+        failure = False
+        for manifest in manifests:
+            batch = read_json(manifest)
+            current = now()
+            if (batch.get("collection") != "posts" or batch.get("status") != "uploaded"
+                    or batch.get("reference_status") or batch.get("repository", git.repository) != git.repository):
+                continue
+            if (batch["hour"] == current.strftime("%Y/%m/%d/%H") and current.minute < 30
+                    and not (manifest.parent / "reference-supplement.json").is_file()):
+                continue
+            try:
+                base = git.fetch(timeout=15)
+                prepare_references(git, state, manifest, batch, base, direct_only=True)
+                with process_lock(state, "upload.lock") as publish:
+                    if not publish:
+                        log(state, "reference_maintenance_publish_deferred", hour=batch["hour"])
+                        return 0
+                    repair_references(
+                        git, state, manifest, read_json(manifest), direct_only=True, allow_network=False,
+                    )
+            except Exception as exc:
+                reason = str(exc) if isinstance(exc, RemoteError) else safe_error(exc)
+                log(state, "reference_upload_retained", hour=batch["hour"], reason=reason)
+                failure = True
+                if isinstance(exc, RemoteError) and reason.startswith(("git_fetch_", "github_actions_status_")):
+                    break
+        return int(failure)

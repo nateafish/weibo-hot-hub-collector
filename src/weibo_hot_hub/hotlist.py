@@ -10,6 +10,8 @@ from urllib.parse import parse_qs, urljoin, urlparse
 import httpx
 from bs4 import BeautifulSoup
 
+from .network import WeiboClient
+
 from .storage import atomic_json
 from .weibo import LoginRequired, cookie_from_env, search_url
 
@@ -34,7 +36,7 @@ class HotTopic:
 
 
 def hotlist_client(cookie: str) -> httpx.Client:
-    return httpx.Client(
+    return WeiboClient(
         headers={
             "Cookie": cookie,
             "User-Agent": (

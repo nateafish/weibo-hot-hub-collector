@@ -7,6 +7,7 @@ from urllib.parse import quote
 
 import httpx
 
+from .network import WeiboClient
 from .weibo import _sleep_with_jitter
 
 
@@ -58,7 +59,7 @@ def topic_referer(topic: str) -> str:
 
 
 def topic_client() -> httpx.Client:
-    return httpx.Client(
+    return WeiboClient(
         headers={
             "User-Agent": (
                 "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "

@@ -2,6 +2,7 @@ import httpx
 import pytest
 
 from weibo_hot_hub.hourly import validate_report
+from weibo_hot_hub.network import WeiboClient
 from weibo_hot_hub.weibo import ParseError, collect_mobile_search_pages, retry_transient
 
 
@@ -67,3 +68,32 @@ def test_cloud_enrichment_marks_unfinished_topics_degraded():
         "collection": "enrichment", "selected_count": 10,
         "summary": {"metrics_saved": 9, "ai_saved": 8, "ai_refused": 1},
     }) == ["metrics=90%", "ai=90%"]
+
+
+@pytest.mark.parametrize("status", [None, 418, 429])
+def test_connectivity_backup_handles_transport_errors_only(monkeypatch, status):
+    seen = []
+    original_client = httpx.Client
+
+    def direct(request):
+        seen.append("direct")
+        if status is None:
+            raise httpx.ConnectError("test connection failure", request=request)
+        return httpx.Response(status)
+
+    def proxy_client(**options):
+        assert options.pop("proxy") == "http://127.0.0.1:17897"
+
+        def proxied(request):
+            assert request.headers["X-Sample"] == "value"
+            seen.append("backup")
+            return httpx.Response(200)
+
+        return original_client(transport=httpx.MockTransport(proxied), **options)
+
+    monkeypatch.setenv("WEIBO_CONNECTIVITY_PROXY", "http://127.0.0.1:17897")
+    monkeypatch.setattr(httpx, "Client", proxy_client)
+    with WeiboClient(transport=httpx.MockTransport(direct), headers={"X-Sample": "value"}) as client:
+        result = client.get("https://s.weibo.com/")
+    assert result.status_code == (200 if status is None else status)
+    assert seen == (["direct", "backup"] if status is None else ["direct"])

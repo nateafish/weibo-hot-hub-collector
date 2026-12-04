@@ -173,6 +173,9 @@ def inspect(state: Path, repo: Path) -> int:
                 actions["windows"] = request_task("Windows Collection")
         if batch and batch["status"] == "pending" and cloud:
             actions["upload"] = request_task("Upload Queue")
+        if (batch and not batch.get("reference_status") and check_time.minute >= 30
+                and (state / "reference-maintenance-task").is_file()):
+            actions["reference_maintenance"] = request_task("Reference Maintenance")
 
         mirror_path = configured_path(state, "mirror-repo.txt", repo)
         mirror = ArchiveGit(mirror_path, COLLECTOR_REPOSITORY)

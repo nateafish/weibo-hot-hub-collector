@@ -10,6 +10,7 @@ from datetime import datetime
 from pathlib import Path, PurePosixPath
 from tempfile import TemporaryDirectory
 
+from .network import backup_proxy, github_transport_failed, record_backup_use
 from .storage import atomic_json, canonical_json
 from .weibo import ENGAGEMENT_FIELDS
 from .windows_collector import BEIJING, archive_roots, log, now, process_lock, read_json, safe_error, stamp
@@ -161,13 +162,34 @@ class ArchiveGit:
         extra_env: dict | None = None, timeout: int = 45, check: bool = True, attempts: int = 1,
     ) -> subprocess.CompletedProcess[bytes]:
         error = label + "_unavailable"
+        environment = {**self.env, **(extra_env or {})}
+        proxy = backup_proxy()
+        used_backup = False
+
+        def invoke(env: dict) -> subprocess.CompletedProcess[bytes]:
+            return subprocess.run(argv, input=data, capture_output=True, cwd=self.repo, env=env, timeout=timeout)
+
         for attempt in range(attempts):
+            result = None
+            timed_out = False
             try:
-                result = subprocess.run(
-                    argv, input=data, capture_output=True, cwd=self.repo,
-                    env={**self.env, **(extra_env or {})}, timeout=timeout,
-                )
-            except (OSError, subprocess.TimeoutExpired):
+                result = invoke(environment)
+            except subprocess.TimeoutExpired:
+                timed_out = True
+            except OSError:
+                pass
+            output = result.stdout + result.stderr if result is not None else b""
+            if (check and proxy and not used_backup and (result is None or result.returncode)
+                    and github_transport_failed(label, output, timed_out)):
+                used_backup = True
+                try:
+                    result = invoke({**environment, "HTTPS_PROXY": proxy, "HTTP_PROXY": proxy,
+                                     "NO_PROXY": "127.0.0.1,localhost"})
+                except (OSError, subprocess.TimeoutExpired):
+                    result = None
+                if result is not None and not result.returncode:
+                    record_backup_use("github")
+            if result is None:
                 error = label + "_unavailable"
             else:
                 if not check or not result.returncode:
@@ -547,6 +569,7 @@ def upload_batches(state: Path, repo: Path, *, pages_only: bool) -> int:
     refreshed_pages = False
     uploads_available = not pages_only
     pages_available = git.pages_enabled
+    reference_maintenance = (state / "reference-maintenance-task").is_file()
     manifests = (
         path for root in archive_roots(state) for group in ("enrichment-batches", "batches")
         for path in (root / group).glob("*/batch.json")
@@ -572,7 +595,8 @@ def upload_batches(state: Path, repo: Path, *, pages_only: bool) -> int:
             except CloudArchivePending as exc:
                 if batch.get("last_error") != str(exc):
                     save_batch(state, manifest, batch, "waiting_for_cloud", last_error=str(exc))
-        if (uploads_available and batch.get("collection") == "posts" and batch["status"] == "uploaded"
+        if (not reference_maintenance and uploads_available and batch.get("collection") == "posts"
+                and batch["status"] == "uploaded"
                 and batch.get("repository", REPOSITORY) == git.repository and not batch.get("reference_status")):
             from .windows_reference import repair_references
 

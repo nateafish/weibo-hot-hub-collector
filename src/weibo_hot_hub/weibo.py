@@ -16,6 +16,8 @@ from zoneinfo import ZoneInfo
 import httpx
 from bs4 import BeautifulSoup, Tag
 
+from .network import WeiboClient
+
 
 LOGIN_HOSTS = {"passport.weibo.com"}
 MOBILE_HOST = "https://m.weibo.cn"
@@ -212,11 +214,11 @@ def client(cookie: str | None = None) -> httpx.Client:
     }
     if cookie:
         headers["Cookie"] = cookie
-    return httpx.Client(headers=headers, follow_redirects=True, timeout=30)
+    return WeiboClient(headers=headers, follow_redirects=True, timeout=30)
 
 
 def mobile_client(cookie: str) -> httpx.Client:
-    return httpx.Client(
+    return WeiboClient(
         headers=mobile_headers(cookie), follow_redirects=True, timeout=30
     )
 

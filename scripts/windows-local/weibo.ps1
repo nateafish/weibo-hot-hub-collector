@@ -5,7 +5,9 @@ param(
         'OpenChrome', 'StartChromeAtLogon', 'Smoke', 'SmokePosts', 'Collect', 'ScheduledCollect', 'ScheduledUpload',
         'RetryUpload', 'RetryPages', 'Status', 'WindowsPrimary', 'CloudFirst', 'CloudAndWindows',
         'BenchmarkNextHour', 'SetPages', 'CheckLogin', 'ScheduledLoginCheck', 'ServeSite', 'RefreshSite', 'MirrorArchive', 'Watchdog',
-        'OpenAiChrome', 'StartAiChromeAtLogon', 'ScheduledEnrichment', 'SmokeEnrichment', 'CheckEnrichmentLogin', 'ScheduledAiLoginCheck', 'InstallPostResilience')]
+        'OpenAiChrome', 'StartAiChromeAtLogon', 'ScheduledEnrichment', 'SmokeEnrichment', 'CheckEnrichmentLogin', 'ScheduledAiLoginCheck', 'InstallPostResilience',
+        'InstallReferenceMaintenanceTask', 'MaintainReferences', 'ScheduledReferenceMaintenance',
+        'InstallConnectivityBackupTask', 'RunConnectivityBackup')]
     [string]$Command,
     [int]$MaxTopics = 4,
     [int]$PagesPerTopic = 8,
@@ -20,6 +22,8 @@ $chrome = Join-Path $env:ProgramFiles 'Google\Chrome\Application\chrome.exe'
 $collectorTask = 'Weibo Hot Hub - Windows Collection'
 $chromeTask = 'Weibo Hot Hub - Dedicated Chrome'
 $uploadTask = 'Weibo Hot Hub - Upload Queue'
+$referenceTask = 'Weibo Hot Hub - Reference Maintenance'
+$connectivityTask = 'Weibo Hot Hub - Connectivity Backup'
 $healthTask = 'Weibo Hot Hub - Daily Login Check'
 $siteTask = 'Weibo Hot Hub - Local Website'
 $siteRefreshTask = 'Weibo Hot Hub - Local Website Refresh'
@@ -40,7 +44,8 @@ function Get-SchedulerFolder {
 }
 
 if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'InstallSiteTasks', 'InstallMirrorTask',
-        'InstallWatchdogTask', 'InstallEnrichmentTasks', 'InstallPostResilience') {
+        'InstallWatchdogTask', 'InstallEnrichmentTasks', 'InstallPostResilience', 'InstallReferenceMaintenanceTask',
+        'InstallConnectivityBackupTask') {
     if (!(Test-Path -LiteralPath $python -PathType Leaf) -or !(Test-Path -LiteralPath $chrome -PathType Leaf)) {
         throw 'The installed Python environment or Google Chrome was not found.'
     }
@@ -104,6 +109,20 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         $items = @(@{ Name = $collectorTask; Mode = 'ScheduledCollect'; Trigger = 1; Limit = 'PT2H'; Start = $first;
                 Interval = 'PT1H'; Restart = 'PT5M'; Wake = $true; RecoverOnLogon = $true })
     }
+    if ($Command -in 'InstallTasks', 'InstallReferenceMaintenanceTask') {
+        $start = $first.AddMinutes(-30)
+        while ($start -le $beijing) { $start = $start.AddMinutes(10) }
+        $referenceItem = @{
+            Name = $referenceTask; Mode = 'ScheduledReferenceMaintenance'; Trigger = 1
+            Limit = 'PT35M'; Start = $start; Interval = 'PT10M'; Wake = $true
+        }
+        if ($Command -eq 'InstallReferenceMaintenanceTask') { $items = @($referenceItem) }
+        else { $items += $referenceItem }
+    }
+    if ($Command -eq 'InstallConnectivityBackupTask') {
+        $items = @(@{ Name = $connectivityTask; Mode = 'RunConnectivityBackup'; Trigger = 9;
+                Limit = 'PT0S'; Restart = 'PT2M' })
+    }
     foreach ($item in $items) {
         $definition = $service.NewTask(0)
         $definition.RegistrationInfo.Description = 'Weibo Hot Hub local collection using the signed-in Windows session.'
@@ -145,6 +164,9 @@ if ($Command -in 'InstallTasks', 'InstallUploadTask', 'InstallHealthTask', 'Inst
         $action.WorkingDirectory = $repo
         $task = $folder.RegisterTaskDefinition($item.Name, $definition, 6, $identity, $null, 3, $null)
         [pscustomobject]@{ Task = $task.Name; Enabled = $task.Enabled; NextRun = $task.NextRunTime }
+    }
+    if ($Command -in 'InstallTasks', 'InstallReferenceMaintenanceTask') {
+        Set-Content -LiteralPath (Join-Path $state 'reference-maintenance-task') -Value 'enabled' -NoNewline -Encoding utf8
     }
     exit 0
 }
@@ -237,6 +259,8 @@ switch ($Command) {
     'ScheduledUpload' { $arguments += 'retry-upload', '--trigger', 'scheduled' }
     'RetryUpload' { $arguments += 'retry-upload' }
     'RetryPages' { $arguments += 'retry-pages' }
+    'MaintainReferences' { $arguments += 'maintain-references' }
+    'ScheduledReferenceMaintenance' { $arguments += 'maintain-references', '--trigger', 'scheduled' }
     'Status' { $arguments += 'status' }
 }
 
@@ -245,6 +269,18 @@ $env:PYTHONUTF8 = '1'
 $gitBin = Join-Path $env:ProgramFiles 'Git\cmd'
 $ghBin = Join-Path $env:LOCALAPPDATA 'Programs\GitHub CLI'
 $env:PATH = "$gitBin;$ghBin;$env:PATH"
+if ($Command -eq 'RunConnectivityBackup') {
+    & $python -m weibo_hot_hub.windows_network --state $state
+    exit $LASTEXITCODE
+}
+$connectivityState = Join-Path $state 'clash-backup-proxy.json'
+if (Test-Path -LiteralPath $connectivityState -PathType Leaf) {
+    try {
+        $backup = Get-Content -LiteralPath $connectivityState -Raw | ConvertFrom-Json
+        $env:WEIBO_CONNECTIVITY_PROXY = $backup.url
+        $env:WEIBO_NETWORK_STATE = $state
+    } catch { }
+}
 if ($Command -in 'OpenAiChrome', 'StartAiChromeAtLogon') {
     $aiArguments = @('-m', 'weibo_hot_hub.windows_collector', 'open-chrome', '--state',
         (Join-Path $state 'enrichment-session'), '--chrome', $chrome, '--pc-only')
@@ -300,7 +336,7 @@ if ($Command -eq 'Watchdog') {
 $arguments += '--state', $state, '--repo', $repo, '--chrome', $chrome
 & $python @arguments
 $result = $LASTEXITCODE
-if ($Command -in 'ScheduledCollect', 'ScheduledUpload', 'RetryUpload') {
+if ($Command -in 'ScheduledCollect', 'ScheduledUpload', 'RetryUpload', 'MaintainReferences', 'ScheduledReferenceMaintenance') {
     & $python -m weibo_hot_hub.windows_report --state $state
 }
 exit $result

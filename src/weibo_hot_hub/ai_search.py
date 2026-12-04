@@ -12,6 +12,7 @@ from urllib.parse import parse_qs, urlparse
 import httpx
 from bs4 import BeautifulSoup
 
+from .network import WeiboClient
 from .weibo import (
     LoginRequired, ParseError, Post, _sleep_with_jitter, assert_authenticated,
     canonical_https, parse_search_page,
@@ -76,7 +77,7 @@ def ai_headers(cookie: str) -> dict[str, str]:
 
 
 def ai_client(cookie: str) -> httpx.Client:
-    return httpx.Client(headers=ai_headers(cookie), timeout=90, follow_redirects=True)
+    return WeiboClient(headers=ai_headers(cookie), timeout=90, follow_redirects=True)
 
 
 REFERENCE_STOP_STATUSES = frozenset({418, 429})

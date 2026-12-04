@@ -350,7 +350,9 @@ def capture(args: argparse.Namespace, invoked_at: str, *, smoke: bool = False) -
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Weibo Hot Hub on Windows")
-    parser.add_argument("command", choices=("smoke", "collect", "retry-upload", "retry-pages", "status", "open-chrome"))
+    parser.add_argument(
+        "command", choices=("smoke", "collect", "retry-upload", "retry-pages", "maintain-references", "status", "open-chrome"),
+    )
     parser.add_argument("--state", type=Path, required=True)
     parser.add_argument("--repo", type=Path, default=Path.cwd())
     parser.add_argument("--chrome", type=Path, default=Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"))
@@ -401,6 +403,10 @@ def main() -> int:
     capturing = args.command in {"smoke", "collect"}
     result = 0
     try:
+        if args.command == "maintain-references":
+            from .windows_reference import run_reference_maintenance
+
+            return run_reference_maintenance(state, args.repo)
         with process_lock(state) as locked:
             if not locked and capturing:
                 log(state, "busy", trigger=args.trigger, invoked_at=invoked_at)
