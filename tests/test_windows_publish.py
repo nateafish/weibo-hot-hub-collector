@@ -131,7 +131,8 @@ def test_original_reference_is_fetched_once_and_keeps_its_observation_time(tmp_p
         assert row["reference_observations"]["excerpt"]["source"] == "m.weibo.cn/detail"
 
 
-def test_half_hour_review_prepares_raw_files_once_even_before_upload(tmp_path, monkeypatch):
+@pytest.mark.parametrize("temporary_failure", [False, True])
+def test_half_hour_review_prepares_raw_files_once_even_before_upload(tmp_path, monkeypatch, temporary_failure):
     root = tmp_path / "archive"
     state = tmp_path / "state"
     ordinary = root / "batches/2026-12-03-10"
@@ -141,9 +142,17 @@ def test_half_hour_review_prepares_raw_files_once_even_before_upload(tmp_path, m
     atomic_json(enrichment / "data/runs" / (HOUR + ".json"), {"collector": {"batch_id": "original-ai"}})
     atomic_json(enrichment / reference, {"posts": [{"mid": "123"}]})
     calls = []
+    clock = "2026-12-03T10:24:00+08:00"
 
-    def lookup(archive, revision, paths, _run, raw_posts, hour, _state, *, direct_only):
+    def lookup(archive, revision, paths, _run, raw_posts, hour, _state, *, direct_only, previous_sources, review):
         assert direct_only and hour == HOUR and raw_posts == ordinary / "data"
+        if not calls:
+            assert previous_sources is None and review["checked_mids"] == []
+            review["retry_needed"] = temporary_failure
+            review["checked_mids"] = ["123"]
+        else:
+            assert previous_sources["sample"]["123"][0]["excerpt"] == "原帖摘录"
+            assert review["checked_mids"] == ["123"]
         assert paths == [reference]
         with archive.blobs(revision) as read:
             assert json.loads(read(reference))["posts"][0]["mid"] == "123"
@@ -151,15 +160,22 @@ def test_half_hour_review_prepares_raw_files_once_even_before_upload(tmp_path, m
         return {"sample": {"123": [{"excerpt": "原帖摘录"}]}}
 
     monkeypatch.setattr(windows_reference, "lookup_sources", lookup)
-    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:24:00+08:00"))
+    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat(clock))
+    monkeypatch.setattr(windows_reference, "stamp", lambda: clock)
     windows_reference.prepare_current_local_batch(state, (root,))
     assert not calls
-    monkeypatch.setattr(windows_reference, "now", lambda: datetime.fromisoformat("2026-12-03T10:31:00+08:00"))
+    clock = "2026-12-03T10:31:00+08:00"
     windows_reference.prepare_current_local_batch(state, (root,))
     windows_reference.prepare_current_local_batch(state, (root,))
     assert calls == [HOUR]
+    clock = "2026-12-03T10:41:00+08:00"
+    windows_reference.prepare_current_local_batch(state, (root,))
+    clock = "2026-12-03T10:51:00+08:00"
+    windows_reference.prepare_current_local_batch(state, (root,))
+    assert len(calls) == (2 if temporary_failure else 1)
     payload = json.loads((ordinary / "reference-supplement.json").read_bytes())
     assert payload["enrichment_batch_id"] == "original-ai"
+    assert not payload["retry_pending"]
 
 
 def test_older_batch_merges_history_and_preserves_newer_topic_state(tmp_path):

@@ -3,6 +3,7 @@ from __future__ import annotations
 import json
 from collections import defaultdict
 from contextlib import nullcontext
+from datetime import datetime
 from itertools import islice
 from pathlib import Path, PurePosixPath
 
@@ -24,6 +25,7 @@ from .windows_publish import ArchiveGit, RemoteError, json_bytes, save_batch
 
 CATEGORY_LOOKUP = "all_public_categories"
 DIRECT_DETAIL_LIMIT = 120
+RETRYABLE_DETAIL_STATUSES = {408, 500, 502, 503, 504}
 
 
 class LocalReferenceArchive:
@@ -100,7 +102,8 @@ def reference_needs_details(row: dict, samples: list[dict]) -> bool:
 
 def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data: Path,
                    hour: str, state: Path, *, category_only: bool = False,
-                   direct_only: bool = False, allow_network: bool = True) -> dict:
+                   direct_only: bool = False, allow_network: bool = True,
+                   previous_sources: dict | None = None, review: dict | None = None) -> dict:
     by_topic = defaultdict(list)
     with git.blobs(base) as read:
         for path in paths:
@@ -110,7 +113,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
     queries = {
         slug_id(item["topic_id"]): item["query"] for item in run["topics"] if item.get("topic_id")
     }
-    source = {}
+    source = previous_sources if previous_sources is not None else {}
     categories = {label: category for category, label in REFERENCE_CATEGORIES.items() if category != "media"}
     pc = None
     initial_responses = (run.get("reference_http") or {}).get("responses", {})
@@ -134,7 +137,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
             topic_data = data / "topics" / topic
             path = topic_data / "post-index" / (hour + ".json")
             index = read_json(path) if path.is_file() else {}
-            matching = {}
+            matching = source.setdefault(topic, {})
             wanted = {}
             for row in rows:
                 mid = row["mid"]
@@ -152,7 +155,9 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
                         "created_at_text": archived.get("created_at_text"),
                     })
                 if post["account"] or post["engagement"] or post.get("excerpt"):
-                    matching[mid] = [post]
+                    samples = matching.setdefault(mid, [])
+                    if post not in samples:
+                        samples.append(post)
                 if reference_needs_details(row, matching.get(mid, [])):
                     wanted[mid] = row
             if pc and wanted and topic in queries and now().strftime("%Y/%m/%d/%H") == hour:
@@ -178,7 +183,8 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
     restricted = any(responses.get(str(status)) for status in REFERENCE_STOP_STATUSES | {401, 403})
     if allow_network and not restricted and (http_stats or direct_only):
         try:
-            lookup_original_details(git, base, paths, hour, state, source, maintenance_window=direct_only)
+            lookup_original_details(git, base, paths, hour, state, source, maintenance_window=direct_only,
+                                    review=review)
         except Exception as exc:
             log(state, "reference_original_lookup_incomplete", hour=hour, reason=safe_error(exc))
     return source
@@ -186,7 +192,7 @@ def lookup_sources(git: ArchiveGit, base: str, paths: list[str], run: dict, data
 
 def lookup_original_details(
     git: ArchiveGit, base: str, paths: list[str], hour: str, state: Path, sources: dict,
-    *, maintenance_window: bool = False,
+    *, maintenance_window: bool = False, review: dict | None = None,
 ) -> None:
     def within_window() -> bool:
         current = now()
@@ -194,6 +200,7 @@ def lookup_original_details(
 
     if not within_window():
         return
+    completed = set(review.get("checked_mids", [])) if review is not None else set()
     targets = defaultdict(set)
     with git.blobs(base) as read:
         for path in paths:
@@ -209,6 +216,8 @@ def lookup_original_details(
             existing = sources.get(topic, {})
             for row in document["posts"]:
                 mid = row["mid"]
+                if mid in completed:
+                    continue
                 samples = existing.get(mid, [])
                 has_account = row.get("account") or any(sample.get("account") for sample in samples)
                 has_excerpt = mid in excerpts or any(sample.get("excerpt") for sample in samples)
@@ -221,11 +230,17 @@ def lookup_original_details(
     try:
         _, mobile = recover(state)
     except Exception as exc:
+        if review is not None:
+            review["retry_needed"] = isinstance(exc, httpx.RequestError) or (
+                isinstance(exc, httpx.HTTPStatusError) and exc.response.status_code in RETRYABLE_DETAIL_STATUSES
+            )
         log(state, "reference_original_session_unavailable", hour=hour, reason=safe_error(exc))
         return
     if not mobile:
         return
     resolved = 0
+    transient_failures = 0
+    restricted = False
     with mobile_client(mobile) as http:
         http.timeout = httpx.Timeout(10)
         stats = pace_reference_requests(http, WINDOWS_REFERENCE_INTERVAL_SECONDS, path_prefix="/detail/")
@@ -239,10 +254,24 @@ def lookup_original_details(
                 post = post_from_mblog(raw) if raw else None
             except httpx.HTTPStatusError as exc:
                 if exc.response.status_code in REFERENCE_STOP_STATUSES | {401, 403}:
+                    restricted = True
+                    break
+                if exc.response.status_code in RETRYABLE_DETAIL_STATUSES:
+                    transient_failures += 1
+                    if transient_failures >= 3:
+                        break
+                else:
+                    completed.add(mid)
+                continue
+            except httpx.RequestError:
+                transient_failures += 1
+                if transient_failures >= 3:
                     break
                 continue
-            except (httpx.RequestError, ValueError):
+            except ValueError:
+                completed.add(mid)
                 continue
+            completed.add(mid)
             if not post or post.mid != mid or not (post.body or post.account):
                 continue
             observation = {"source": "m.weibo.cn/detail", "window": {
@@ -252,6 +281,9 @@ def lookup_original_details(
                 add_reference_posts(sources.setdefault(topic, {}), {mid: post}, observation=observation)
             resolved += 1
     log(state, "reference_original_http", hour=hour, targets=len(targets), resolved=resolved, **stats)
+    if review is not None:
+        review["checked_mids"] = sorted(completed)
+        review["retry_needed"] = bool(transient_failures) and not restricted
 
 
 def add_reference_posts(matching: dict, found: dict, *, observation: dict | None = None) -> None:
@@ -343,13 +375,13 @@ def prepare_references(git: ArchiveGit, state: Path, manifest: Path, batch: dict
     changes, coverage = plan_reference_changes(git, base, paths, payload["sources"])
     if category_only and old_report and not changes:
         return {}, {"reference_status": "complete", "reference_coverage": coverage}
-    lookup = {"started_at": payload["started_at"], "finished_at": payload["finished_at"]}
+    new_lookups = payload.get("lookups") or [{"started_at": payload["started_at"], "finished_at": payload["finished_at"]}]
     lookups = (old_report.get("lookups") or [{
         "started_at": old_report["lookup_started_at"], "finished_at": old_report["lookup_finished_at"],
     }]) if old_report else []
     changes[report_path] = json_bytes({
         "captured_at": run["captured_at"], "batch_id": batch["id"], "coverage": coverage,
-        "cloud_coverage": run.get("references"), "category_lookup": CATEGORY_LOOKUP, "lookups": [*lookups, lookup],
+        "cloud_coverage": run.get("references"), "category_lookup": CATEGORY_LOOKUP, "lookups": [*lookups, *new_lookups],
         "original_capture": {
             "cloud": {"started_at": run.get("started_at"), "finished_at": run.get("finished_at")},
             "windows": {"started_at": batch.get("started_at"), "finished_at": batch.get("finished_at")},
@@ -421,20 +453,32 @@ def prepare_current_local_batch(state: Path, roots: tuple[Path, ...]) -> None:
         return
     batch = read_json(ordinary / "batch.json")
     cache = ordinary / "reference-supplement.json"
-    if batch["status"] not in {"pending", "uploaded"} or batch.get("reference_status") or cache.is_file():
+    if batch["status"] not in {"pending", "uploaded"} or batch.get("reference_status"):
         return
+    previous = read_json(cache) if cache.is_file() else {}
+    if previous:
+        if not previous.get("retry_pending"):
+            return
+        if (current - datetime.fromisoformat(previous["finished_at"])).total_seconds() < 300:
+            return
     run = read_json(enrichment / "data/runs" / (hour + ".json"))
     paths = [path.relative_to(enrichment).as_posix()
              for path in (enrichment / "data/topics").glob(f"*/reference-index/{hour}/*.json")]
     started = stamp()
+    review = {"checked_mids": previous.get("checked_mids", []), "retry_needed": False}
     sources = lookup_sources(
         LocalReferenceArchive(enrichment), "", paths, run, ordinary / "data", hour, state, direct_only=True,
+        previous_sources=previous.get("sources"), review=review,
     )
+    finished = stamp()
+    retry_pending = not previous and review["retry_needed"]
+    lookups = [*previous.get("lookups", []), {"started_at": started, "finished_at": finished}]
     atomic_json(cache, {
-        "started_at": started, "finished_at": stamp(), "sources": sources,
+        "started_at": previous.get("started_at", started), "finished_at": finished, "sources": sources,
         "enrichment_batch_id": run.get("collector", {}).get("batch_id"),
+        "lookups": lookups, "checked_mids": review["checked_mids"], "retry_pending": retry_pending,
     })
-    log(state, "reference_maintenance_cached", hour=hour, topic_indices=len(paths))
+    log(state, "reference_maintenance_cached", hour=hour, topic_indices=len(paths), retry_pending=retry_pending)
 
 
 def run_reference_maintenance(state: Path, repo: Path) -> int:
@@ -461,6 +505,10 @@ def run_reference_maintenance(state: Path, repo: Path) -> int:
                 continue
             if (batch["hour"] == current.strftime("%Y/%m/%d/%H") and current.minute < 30
                     and not (manifest.parent / "reference-supplement.json").is_file()):
+                continue
+            cache = manifest.parent / "reference-supplement.json"
+            if (batch["hour"] == current.strftime("%Y/%m/%d/%H") and current.minute < 58
+                    and cache.is_file() and read_json(cache).get("retry_pending")):
                 continue
             try:
                 base = git.fetch(timeout=15)
