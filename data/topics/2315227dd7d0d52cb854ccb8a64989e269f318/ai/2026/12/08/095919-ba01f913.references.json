@@ -1,0 +1,544 @@
+{
+  "answer_version": "2026-12-08 09:47:23.904000-1261",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 71.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 19.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 6.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-08T09:59:19+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:02:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 18:36:06 +0800 2026",
+      "excerpt": "猜测正确，虽然无奖。\n王安宇是真真的无缝进组，不是歇个2-3天，或是歇1-2个星期后的进组，是真真的无缝，是昨天还在横店拍摄 大半夜杀青，今天就飞机去东北的无缝。\n丸全辛苦了\n（小故事一则：据说丸宇所在飞机上，前面有人正在看现在就出发，不知道他下飞机会刷到 会是什么表现\n）",
+      "mid": "5373559008659029",
+      "uid": "8269860408",
+      "url": "https://m.weibo.cn/detail/5373559008659029",
+      "username": "LaurelLeeLi"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:02:32+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博电视团成员  微博娱评团 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:13:22 +0800 2026",
+      "excerpt": "王安宇无缝进组，一念江南刚杀青，就直接进驻新电影漠河舞厅剧组！王安宇还是太火了！虽然是连轴转，但路人镜头下的王安宇状态是真的很好！\n#王安宇无缝进组#",
+      "mid": "5373764678453457",
+      "uid": "1526202781",
+      "url": "https://m.weibo.cn/detail/5373764678453457",
+      "username": "鲜娱君"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373545355935885",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373545355935885",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373780283097858",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373780283097858",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373641493842500",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373641493842500",
+      "username": "tongyl"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373788218460131",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373788218460131",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373788193557070",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373788193557070",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373787992490667",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373787992490667",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363118607699137",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363118607699137",
+      "username": "潇潇snow"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:21:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话粉丝大咖（王安宇超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Nov 30 12:42:13 +0800 2026",
+      "excerpt": "#王鹤棣曾舜晞王安宇12月进组#\n王安宇今年无缝进的第三个组了，一现偶一古偶一电影，大帅哥一直忙碌工作",
+      "mid": "5370933235418247",
+      "uid": "7819334132",
+      "url": "https://m.weibo.cn/detail/5370933235418247",
+      "username": "MatchaBuss"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5333657640246340",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5333657640246340",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373535491197029",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373535491197029",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:02:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话创作官（王安宇超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 19:27:43 +0800 2026",
+      "excerpt": "#坐飞机偶遇王安宇#\n无缝进组喽！状态好好哇～期待漠河舞厅",
+      "mid": "5373571998419111",
+      "uid": "7428900702",
+      "url": "https://m.weibo.cn/detail/5373571998419111",
+      "username": "77_buss"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372907028744286",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372907028744286",
+      "username": "电影纠缠"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363125773403486",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363125773403486",
+      "username": "我的老天怼啊"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369655810329066",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369655810329066",
+      "username": "拔丝芋泥"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373574850284626",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373574850284626",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372728146135227",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372728146135227",
+      "username": "狗耳萌小丸"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5244435761988655",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5244435761988655",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373783351492817",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373783351492817",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363105479790042",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363105479790042",
+      "username": "娱王爷"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370892416979446",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370892416979446",
+      "username": "新剧不能停呀"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5315503639758591",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5315503639758591",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370955041079665",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370955041079665",
+      "username": "xiuBerry-buss"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370891955339474",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370891955339474",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370937299962634",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370937299962634",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363354145128785",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363354145128785",
+      "username": "suki樱吹雪_buss"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5319124247907796",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5319124247907796",
+      "username": "安宇有点萌"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5317650408277344",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5317650408277344",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5317256489995443",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5317256489995443",
+      "username": "半岛晨报"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5262340113040696",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5262340113040696",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5261518698712960",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5261518698712960",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5243343271628371",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5243343271628371",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5264836544168301",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5264836544168301",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370890254551274",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370890254551274",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370922652403618",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370922652403618",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370922892527880",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370922892527880",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369658812924039",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369658812924039",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370954479829217",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370954479829217",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370932664730753",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370932664730753",
+      "username": "小宇法棍"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372063540058075",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372063540058075",
+      "username": "娱乐扒皮"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372045019579565",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372045019579565",
+      "username": "现代金报"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363133473626573",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363133473626573",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370913153354859",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370913153354859",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363365905958247",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363365905958247",
+      "username": "我的老天怼啊"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5362226371235678",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5362226371235678",
+      "username": "娱侠"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5363661360333828",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5363661360333828",
+      "username": "Cecilia_宇"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5155496022246238",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5155496022246238",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373780718519414",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373780718519414",
+      "username": "吱有恋丸癖"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373160439415440",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373160439415440",
+      "username": "安宁的小菜菜"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:19:12+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Sat Dec 05 00:09:10 +0800 2026",
+      "excerpt": "别人双宣是“忙”，王安宇双宣是“根本停不下来”\n12月3日一早，王安宇一小时内甩出两个官宣：现偶新剧《想把你和时间藏起来》搭档章若楠，喜剧综艺《喜人奇妙夜3》常驻，12月11日开播。粉丝给他封了个头衔：“影视剧综艺宣发小能手”。\n但翻翻他今年的行程，这事一点都不意外。 《一念江南》杀青 ...\n全文",
+      "mid": "5372555661938726",
+      "uid": "5088750024",
+      "url": "https://m.weibo.cn/detail/5372555661938726",
+      "username": "快乐追星嗑糖机"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5274547867618913",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5274547867618913",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 52,
+  "source_url": "https://s.weibo.com/aisearch?q=%E7%8E%8B%E5%AE%89%E5%AE%87%E6%97%A0%E7%BC%9D%E8%BF%9B%E7%BB%84&Refer=weibo_aisearch&t=31"
+}

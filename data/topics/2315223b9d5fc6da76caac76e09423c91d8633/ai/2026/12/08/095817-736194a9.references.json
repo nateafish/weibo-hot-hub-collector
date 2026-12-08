@@ -1,0 +1,535 @@
+{
+  "answer_version": "2026-12-08 09:55:05.026999-4198",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 72.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 17.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 9.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 2.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-08T09:58:17+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "作家 模特",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 02:30:11 +0800 2026",
+      "excerpt": "#没有成本全是利润#\n没有成本全是利润，你是说花十块钱买了地上一片免费的树叶？\n蚝油感觉的微博视频",
+      "mid": "5373678315635757",
+      "uid": "1921551257",
+      "url": "https://m.weibo.cn/detail/5373678315635757",
+      "username": "小孩一头雾水"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373781761593706",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373781761593706",
+      "username": "懂车旅行"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:21+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "动漫博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:34:41 +0800 2026",
+      "excerpt": "这才是真正的没有成本全是利润，空手套白狼的最高境界\n#没有成本全是利润#\n#微博视频号续航计划#\nMK-久遇的微博视频",
+      "mid": "5373770042704822",
+      "uid": "7264493800",
+      "url": "https://m.weibo.cn/detail/5373770042704822",
+      "username": "MK-久遇"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373774092568774",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373774092568774",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:45:01 +0800 2026",
+      "excerpt": "#没有成本全是利润#\n0成本纯利润，怪不得24小时营业，摊是固定的，老板是随机的，真是开了眼了。年轻人脑子就是好使",
+      "mid": "5373772643176655",
+      "uid": "5875995116",
+      "url": "https://m.weibo.cn/detail/5373772643176655",
+      "username": "圈圈正能量光"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:05:14+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电视剧博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:47:47 +0800 2026",
+      "excerpt": "#没有成本全是利润#\n咸鱼我还是没有真正掌握你的使用方法，各种陪伴倾听服务都能出售，没有成本，有的甚至销量还很好\n予橙诺-的微博视频",
+      "mid": "5373773340476717",
+      "uid": "5690420368",
+      "url": "https://m.weibo.cn/detail/5373773340476717",
+      "username": "予橙诺-"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373790263705682",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373790263705682",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "2024微博年度新知博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:49:16 +0800 2026",
+      "excerpt": "你是穷人吗？\n#没有成本全是利润#",
+      "mid": "5373773714819028",
+      "uid": "1403915120",
+      "url": "https://m.weibo.cn/detail/5373773714819028",
+      "username": "科罗廖夫"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373790042194213",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373790042194213",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373789808362393",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373789808362393",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373789533635608",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373789533635608",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:00:21+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博社区志愿者 搞笑幽默博主 超话小主持人（微博社区委员会超话） 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:12:13 +0800 2026",
+      "excerpt": "没有成本全是利润，这生意做的还是太权威了，头脑不灵活的人根本想不到\n#没有成本全是利润#",
+      "mid": "5373764389049366",
+      "uid": "3387074344",
+      "url": "https://m.weibo.cn/detail/5373764389049366",
+      "username": "娮可"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "美妆博主 时尚美妆视频自媒体",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 15:28:37 +0800 2026",
+      "excerpt": "没有成本，全是利润\n人类对闲鱼的开发根本没有瓶颈期哈哈哈哈哈哈哈",
+      "mid": "5373511826934972",
+      "uid": "1647256370",
+      "url": "https://m.weibo.cn/detail/5373511826934972",
+      "username": "少女囤货日记"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5276752097837297",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5276752097837297",
+      "username": "种草纪"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373769118122981",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373769118122981",
+      "username": "可乐_不可乐"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:00:23+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "搞笑幽默博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:22:20 +0800 2026",
+      "excerpt": "0成本，纯利润。这才是真正的白手起家教程\n#没有成本全是利润#\n暖被窝的暖by的微博视频",
+      "mid": "5373766934729951",
+      "uid": "2423515737",
+      "url": "https://m.weibo.cn/detail/5373766934729951",
+      "username": "暖被窝的暖by"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:00:23+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "动漫博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:55:44 +0800 2026",
+      "excerpt": "#没有成本全是利润#\n并非真正的零成本，“没有成本全是利润”实则是近期对利用信息差与资源错配实现高回报生意模式的网络调侃，其真相远比口号复杂。\n只有你想不到的需求，没有闲鱼上找不到的服务。\n续缘唯金罗-的微博视频",
+      "mid": "5373775342208163",
+      "uid": "7930755914",
+      "url": "https://m.weibo.cn/detail/5373775342208163",
+      "username": "续缘唯金罗-"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5314079620595877",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5314079620595877",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5319777715224911",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5319777715224911",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373783208887458",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373783208887458",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5311245457818548",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5311245457818548",
+      "username": "影后别叫我"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5242232136795951",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5242232136795951",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5111157814199068",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5111157814199068",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373785830326627",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373785830326627",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373775359248125",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373775359248125",
+      "username": "岚论"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373789256810682",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373789256810682",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373772993659732",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373772993659732",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373767913049196",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373767913049196",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5332468504727465",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5332468504727465",
+      "username": "只只是个小朋友"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5332659068994438",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5332659068994438",
+      "username": "老广周星追剧"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5154968823665584",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5154968823665584",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5141343513346419",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5141343513346419",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5141244319368095",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5141244319368095",
+      "username": "阿辉体育"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5190143942328569",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5190143942328569",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5233572911776176",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5233572911776176",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4873119812821895",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4873119812821895",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373782868888103",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373782868888103",
+      "username": "绝不端水"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371589075930687",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371589075930687",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5368154324207660",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5368154324207660",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5359663971303934",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5359663971303934",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5342385971399987",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5342385971399987",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5353368807801220",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5353368807801220",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5138048175834606",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5138048175834606",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5191297587740805",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5191297587740805",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5280059394098618",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5280059394098618",
+      "username": "古月sir"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4763212530588178",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4763212530588178",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5172470098170701",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5172470098170701",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 47,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E6%B2%A1%E6%9C%89%E6%88%90%E6%9C%AC%E5%85%A8%E6%98%AF%E5%88%A9%E6%B6%A6%23&Refer=weibo_aisearch&t=31"
+}

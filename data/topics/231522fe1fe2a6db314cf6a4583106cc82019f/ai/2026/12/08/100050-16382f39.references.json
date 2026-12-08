@@ -1,0 +1,463 @@
+{
+  "answer_version": "2026-12-08 09:46:04.401999-4317",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 48.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 14.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 34.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-08T10:00:50+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:03:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "海外新鲜事博主 成华区巨大涡流家政服务部 顾问 科技博主 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 21:00:43 +0800 2026",
+      "excerpt": "🔻许昕 vs 甲亢哥。\n🔻玩呢。\n🔻via IShowSpeed\n#甲亢哥中国行直播#\n#微博视频精选大赏#\n#甲亢哥 上海#\n#热点聚焦#\n包容万物恒河水的微博视频",
+      "mid": "5373595400277571",
+      "uid": "1671109627",
+      "url": "https://m.weibo.cn/detail/5373595400277571",
+      "username": "包容万物恒河水"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373492578227580",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373492578227580",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373535532614576",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373535532614576",
+      "username": "包容万物恒河水"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373496483121599",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373496483121599",
+      "username": "软柿子扒星"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373498209863160",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373498209863160",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373780945535281",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373780945535281",
+      "username": "围观体坛"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373778277435597",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373778277435597",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373777664803842",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373777664803842",
+      "username": "圆心开心不打烊"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373772312873974",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373772312873974",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373595121352772",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373595121352772",
+      "username": "SwagFxxk_"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:03:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "海外新鲜事博主 科技博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 01:34:58 +0800 2026",
+      "excerpt": "这是美国网红甲亢哥与前国手许昕互动的直播画面，甲亢哥直接化身迷弟，多次用中英文混合表达激动之情\n#甲亢哥接不住许昕发球#\n#海外新鲜事#\n#微博视频精选大赏#\n#热点聚焦#\n南归孤夷的微博视频",
+      "mid": "5373664418596039",
+      "uid": "7782884695",
+      "url": "https://m.weibo.cn/detail/5373664418596039",
+      "username": "南归孤夷"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373771542168838",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373771542168838",
+      "username": "体界风云"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373525704842166",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373525704842166",
+      "username": "北京时间"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373516666898613",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373516666898613",
+      "username": "北京时间"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-08T09:03:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "北京广播电视台“北京时间”官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 07 15:06:44 +0800 2026",
+      "excerpt": "【\n#甲亢哥学完抖空竹说了句谢谢叔叔#\n】\n#上海大爷手把手教甲亢哥抖空竹#\n12月7日，“甲亢哥”在上海街头偶遇大爷抖空竹，兴奋上前询问这是什么，上海大爷耐心手把手教学 。体验结束，“甲亢哥”礼貌说出“谢谢叔叔”。\n#甲亢哥接不住许昕发球#\n#甲亢哥中国手机掉海里又收到一个#\n北京时间的微博视频",
+      "mid": "5373506318501413",
+      "uid": "2992050891",
+      "url": "https://m.weibo.cn/detail/5373506318501413",
+      "username": "北京时间"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373499204961488",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373499204961488",
+      "username": "北京时间"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373499361460483",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373499361460483",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373509418094390",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373509418094390",
+      "username": "北京时间"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373489439837117",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373489439837117",
+      "username": "北京时间"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373499516391160",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373499516391160",
+      "username": "北京时间"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373598690969045",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373598690969045",
+      "username": "poIIionacchi"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373721133187229",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373721133187229",
+      "username": "微数码李Sir"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373758158144820",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373758158144820",
+      "username": "车事勇评"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373769304512422",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373769304512422",
+      "username": "芝士三重奏"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373763197604029",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373763197604029",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373553700505451",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373553700505451",
+      "username": "精神病院派来的猴子"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:03:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博新知博主 数码博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:29:46 +0800 2026",
+      "excerpt": "#甲亢哥接不住许昕发球#\n甲亢哥真是又菜又爱玩，跟老艺术家打球肯定赢不了！\n#甲亢哥中国行#\nGeeK老王的微博视频",
+      "mid": "5373768805646786",
+      "uid": "2772978773",
+      "url": "https://m.weibo.cn/detail/5373768805646786",
+      "username": "GeeK老王"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373631099571334",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373631099571334",
+      "username": "Calm-Investor"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373775327790980",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373775327790980",
+      "username": "Keiko小姐_吃瓜中_乆浾"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373623898735268",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373623898735268",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373750548628074",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373750548628074",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373667598664540",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373667598664540",
+      "username": "小怂呆啊"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373741946636605",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373741946636605",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373762909504647",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373762909504647",
+      "username": "圆心开心不打烊"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373722405896608",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373722405896608",
+      "username": "貔貅视点"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373765808554387",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373765808554387",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373598648763384",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373598648763384",
+      "username": "四川观察"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373778146362142",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373778146362142",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373616755573736",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373616755573736",
+      "username": "南方都市报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373547255956753",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373547255956753",
+      "username": "北京时间"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373546440164057",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373546440164057",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373589743733029",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373589743733029",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373540553721760",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373540553721760",
+      "username": "Yuxic_"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373581370328693",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373581370328693",
+      "username": "封面新闻"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 44,
+  "source_url": "https://s.weibo.com/aisearch?q=%E7%94%B2%E4%BA%A2%E5%93%A5%E6%8E%A5%E4%B8%8D%E4%BD%8F%E8%AE%B8%E6%98%95%E5%8F%91%E7%90%83&Refer=weibo_aisearch&t=31"
+}

@@ -1,0 +1,862 @@
+{
+  "answer_version": "2026-12-08 09:53:14.147000-1114",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 46.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 18.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 36.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-08T10:01:20+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-08T09:04:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话小主持人（破灭暗使超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Tue Dec 08 00:48:51 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n刘宇宁在微博直播六年了。第一次删回放。刘宇宁是真的刚。真爷们。ss真的可恶，刘宇宁wwzz\n邓一谦的微博视频",
+      "mid": "5373652814005921",
+      "uid": "7989320106",
+      "url": "https://m.weibo.cn/detail/5373652814005921",
+      "username": "邓一谦"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373605405265679",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373605405265679",
+      "username": "怜漠缄amour"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373506233567442",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373506233567442",
+      "username": "七巷拾香"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373512720056355",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373512720056355",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373173317240632",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373173317240632",
+      "username": "nana-蜜语"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373459123405280",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373459123405280",
+      "username": "娱乐圈新鲜事"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:04:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话粉丝大咖（摩登兄弟超话） 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 08:05:19 +0800 2026",
+      "excerpt": "虽然因为素人入镜删了直播回放，虽然不要苦难娱乐化，但全平台还是上了好多个热搜热点！出了一堆高赞高转！说明什么？刘宇宁生来大明星的体质啊～干啥都火～羡慕不来的哦\n#刘宇宁#\n｜\n#刘宇宁直播删回放引热议#",
+      "mid": "5373762652605658",
+      "uid": "1773592487",
+      "url": "https://m.weibo.cn/detail/5373762652605658",
+      "username": "蝶L澈Y璐N"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373786448725254",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373786448725254",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:04:18+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主 超话主持人（情语美美超话） 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 01:29:31 +0800 2026",
+      "excerpt": "刘宇宁直播删回放引热议\n这件事看得人五味杂陈，刘宇宁好好健身，却被私生蹲守偷拍，被制止后还被偷偷录下喘息声，忍无可忍开启直播发声，之后删掉回放。\n他和对方沟通的语气很特别，只要求不要外传，甚至调侃不如直接直播给大家看，说着说着自己笑场。\n粉丝心疼他频频被打扰，路人一边觉得好笑，一边也反感私生无底线窥探隐 私，追星始终要守住边界。\n#微博视频号续航计划#\n治愈念的微博视频",
+      "mid": "5373663048369650",
+      "uid": "7868800996",
+      "url": "https://m.weibo.cn/detail/5373663048369650",
+      "username": "治愈念"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373786387907102",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373786387907102",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:04:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "设计美学博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 00:42:29 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n好久没听刘宇宁说粉丝的事了，不过删回放是因为不小心拍到了健身房的素人，这么有责任心的人被偷拍也只会说一句“你拍了你自己偷摸听”。\n林笺清的微博视频",
+      "mid": "5373651212043747",
+      "uid": "7924355224",
+      "url": "https://m.weibo.cn/detail/5373651212043747",
+      "username": "林笺清"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373507640494623",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373507640494623",
+      "username": "显微镜追剧少女"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373396686734155",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373396686734155",
+      "username": "蝶L澈Y璐N"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372894400217432",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372894400217432",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372957225648332",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372957225648332",
+      "username": "YN_菲菲菲"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372898144947587",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372898144947587",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372920290347004",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372920290347004",
+      "username": "城墙边看宇小宁"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373473006552352",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373473006552352",
+      "username": "话唠少女"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5285565484238439",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5285565484238439",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:09:54+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主 超话小主持人（游戏超话） 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 06:11:56 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n#微博视频精选大赏#\n#热点聚焦#\n真的很能理解刘宇宁这次的爆发😮💨\n在酒店健身房好好健身，私生录刘宇宁喘息声，这种被人死死盯着、窥探隐私的感觉想想都窒息。\n他当场开直播硬刚，之后主动删掉这场直播回放，一方面是不想连累画面里无辜的素人住客和工作人员，另一方面也 ...\n全文",
+      "mid": "5373734120587810",
+      "uid": "1401669165",
+      "url": "https://m.weibo.cn/detail/5373734120587810",
+      "username": "貔貅视点"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:04:14+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博娱评团成员 微博电视团成员",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 01:30:36 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n一场无预告的突击直播，讨论两天了，完全抢走隔壁平台盛典的风头，我算是明白为什么内娱众多艺人开始学着直播了。刘宇宁直播观看的热度让人眼馋，唯粉、散粉、路好、路人、同行，包括黑粉都要来看的。顶刘在内娱真的是属于能引起某些变革的存在。",
+      "mid": "5373663318902967",
+      "uid": "2063775764",
+      "url": "https://m.weibo.cn/detail/5373663318902967",
+      "username": "音秀爷"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372899738263063",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372899738263063",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:06:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 00:52:50 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n刘宇宁直播谈健身房被拍|完全理解他的心情\n法海来捉你了的微博视频",
+      "mid": "5373653814609520",
+      "uid": "6669086933",
+      "url": "https://m.weibo.cn/detail/5373653814609520",
+      "username": "法海来捉你了"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372980811006191",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372980811006191",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372928667421954",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372928667421954",
+      "username": "小星追娱记"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372896191189551",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372896191189551",
+      "username": "April紫漾"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373723949400205",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373723949400205",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T09:15:09+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 08 00:50:45 +0800 2026",
+      "excerpt": "这三天是人家的尖叫之夜，怎么感觉我宁哥热度比他们加起来都要大。不搜不知道，一搜吓一跳，这三天加起来20个热搜了，还都是高位的！我宁不就开个直播吗？顺便怼怼ss，给我们看完就删了！咋就这么多人惦记着呢？还真是人红是非多啊！还好我宁哥聪明！\n#刘宇宁#\n#刘宇宁怒斥变态 出圈#\n#私生录刘宇宁喘息声 ...\n全文",
+      "mid": "5373653290322347",
+      "uid": "5153880385",
+      "url": "https://m.weibo.cn/detail/5373653290322347",
+      "username": "lyn-晗雨730"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373608277052486",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373608277052486",
+      "username": "MD_宁的米妮多多"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373787459815005",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373787459815005",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373502408361386",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373502408361386",
+      "username": "妳少惹我吧"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373236456989831",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373236456989831",
+      "username": "LYN_笑萱萱"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372907837983506",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372907837983506",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372909730399802",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372909730399802",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373080265558144",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373080265558144",
+      "username": "砂糖橘多吃一點"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372898916436160",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372898916436160",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4956143467365209",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4956143467365209",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4941664293753846",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4941664293753846",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4881881928306477",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4881881928306477",
+      "username": "宇宁无忧"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4746623357554325",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4746623357554325",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T09:06:13+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 08 08:41:37 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n删直播是因为不小心拍到了素人和工作人员，该说不说，顶刘素颜是真帅啊，这完美下颌线\n#刘宇宁#",
+      "mid": "5373771789632385",
+      "uid": "7912412988",
+      "url": "https://m.weibo.cn/detail/5373771789632385",
+      "username": "米饭要加香菜"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373781205581994",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373781205581994",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373765697406175",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373765697406175",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373782162147393",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373782162147393",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373768642858730",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373768642858730",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373782867050736",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373782867050736",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373785130930196",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373785130930196",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373782857613515",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373782857613515",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373787882652765",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373787882652765",
+      "username": "宁萌皂荚熬鹰中"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373771362078340",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373771362078340",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373768830554056",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373768830554056",
+      "username": "小辫子梳起来"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373771288414176",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373771288414176",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373771545317701",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373771545317701",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373773621494211",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373773621494211",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373781411365084",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373781411365084",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:07:26+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话粉丝大咖（摩登兄弟超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 02:22:48 +0800 2026",
+      "excerpt": "私生不是饭是犯❗❗❗\n私生不是饭是犯❗❗❗\n私生不是饭是犯❗❗❗\n代入刘宇宁的视角，也是被逼的没招了\n我是刘宇宁我也气\n我是刘宇宁粉丝我不仅气得牙痒痒还心疼哥哥\n#刘宇宁直播删回放引热议#\n/\n#刘宇宁被逼成什么样了#",
+      "mid": "5373676457296496",
+      "uid": "5601719863",
+      "url": "https://m.weibo.cn/detail/5373676457296496",
+      "username": "可念不可说eeee"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:15:09+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 22:39:18 +0800 2026",
+      "excerpt": "新浪娱乐\n#刘宇宁直播删回放引热议#\n刘宇宁在微博直播六年了。第一次删回放。刘宇宁是真的刚。真爷们。ss真的可恶，刘宇宁wwzz\n#微博跨域计划#\ns形邓媚的微博视频",
+      "mid": "5373620211420259",
+      "uid": "5731374962",
+      "url": "https://m.weibo.cn/detail/5373620211420259",
+      "username": "s形邓媚"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:13:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "时尚博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 01:22:15 +0800 2026",
+      "excerpt": "刘宇宁直播删回放引热议？ 说实话，刘宇宁这波操作，我是真服气。\n在酒店健身房被私生蹲守，对方不依不饶还偷录喘息声，他直接开直播硬刚。最绝的是，直播结束后他把回放删了。这可是他六年直播生涯里的头一回。\n很多人第一反应是怕直播里有啥争议内容，其实恰恰相反。他删回放是因为画面里拍到了其 ...\n全文",
+      "mid": "5373661219127766",
+      "uid": "1354772407",
+      "url": "https://m.weibo.cn/detail/5373661219127766",
+      "username": "小怂呆啊"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373758598022977",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373758598022977",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:14:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主 超话创作官（展丞超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 01:12:12 +0800 2026",
+      "excerpt": "刘宇宁直播删回放引热议\n刘宇宁看似在直播 实则被ss逼得没招了\n刘宇宁健身房被私生蹲守偷拍、连健身喘息声都被录下来，气得当场开直播控诉，还唯一一次删了回放\n#微博视频号续航计划#\n只爱榴莲耶耶的微博视频",
+      "mid": "5373658689438280",
+      "uid": "6660793623",
+      "url": "https://m.weibo.cn/detail/5373658689438280",
+      "username": "只爱榴莲耶耶"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-08T09:15:09+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 08 00:54:44 +0800 2026",
+      "excerpt": "就是一个直播片段挂两天了，还都是高位热搜，到现在都没掉下去，不会有什么阴谋吧？有些怕怕的！\n#刘宇宁直播删回放引热议#\n#刘宇宁怒斥变态 出圈#\n#私生录刘宇宁喘息声#\n摩登兄弟",
+      "mid": "5373654294595229",
+      "uid": "5153880385",
+      "url": "https://m.weibo.cn/detail/5373654294595229",
+      "username": "lyn-晗雨730"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373649110435135",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373649110435135",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372911902002102",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372911902002102",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-08T09:13:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 02:42:59 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n最近在好多圈子都看到了私生，怎么赶都赶不走。而且他们年纪又很小，基本都是未成年，你拿他们还没有办法。\n而且你越怼他们他们好像越兴奋，越来劲。真是无解。",
+      "mid": "5373681534764327",
+      "uid": "6029108003",
+      "url": "https://m.weibo.cn/detail/5373681534764327",
+      "username": "颜控就是好"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371207131334403",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371207131334403",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5342451365055746",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5342451365055746",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5342411711580145",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5342411711580145",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373755224491036",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373755224491036",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373763039270468",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373763039270468",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372913700048146",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372913700048146",
+      "username": "不玩手机干啥"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373004089393210",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373004089393210",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:04:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话粉丝大咖（摩登兄弟超话） 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 07 19:15:00 +0800 2026",
+      "excerpt": "#刘宇宁直播删回放引热议#\n｜\n#刘宇宁怒斥变态 出圈#\n私生从不是饭圈化而是社会化问题，私生是辫太、是根综狂、是炜发！\n‼️刘宇宁直播直接挑明被私生打扰并且健身房录音行为，用这种方式防止被私生皂摇，这是刘宇宁聪明应变力强有极强的解决问题和避险能力。\n‼️之所以出圈，更是因为路人网友都共情到刘宇宁的心酸和无奈，都能看得到刘宇宁应对方式很聪明很佩服。\n不能因为刘宇宁的表达能力很强，但这从不是什么娱乐化事件，这种辫太根综行为发生在你担身上，或者你我身上，都是细思极恐的事。\n#刘宇",
+      "mid": "5373568795809072",
+      "uid": "3719697040",
+      "url": "https://m.weibo.cn/detail/5373568795809072",
+      "username": "YN_菲菲菲"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-08T09:13:11+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "科技博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 08 03:11:12 +0800 2026",
+      "excerpt": "刘宇宁在健身房被私生饭偷录喘息声，这事儿听着就让人血压飙升。\n更让人意外的是，他直播硬刚完转头就把回放给删了。要知道，这可是他开微博直播六年来头一回删回放。原因很简单也很硬核：怕误伤了路人。酒店健身房毕竟是公共空间，直播画面里难免扫到其他住客或工作人员，为了不让这些素人因为他的 ...\n全文",
+      "mid": "5373688637292592",
+      "uid": "1246151574",
+      "url": "https://m.weibo.cn/detail/5373688637292592",
+      "username": "康斯坦丁"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372902889229921",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372902889229921",
+      "username": "sunny若只初見"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373649630267494",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373649630267494",
+      "username": "麻六六"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373766349357808",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373766349357808",
+      "username": "玫玫999mm"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 76,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E5%88%98%E5%AE%87%E5%AE%81%E7%9B%B4%E6%92%AD%E5%88%A0%E5%9B%9E%E6%94%BE%E5%BC%95%E7%83%AD%E8%AE%AE%23&Refer=weibo_aisearch&t=31"
+}
