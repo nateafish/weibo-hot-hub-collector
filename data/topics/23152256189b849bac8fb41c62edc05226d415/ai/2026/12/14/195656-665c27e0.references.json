@@ -1,0 +1,769 @@
+{
+  "answer_version": "2026-12-14 19:42:24.017999-6030",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 83.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 8.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 6.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 3.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-14T19:56:56+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T19:02:03+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博剪辑视频博主 娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 13:48:04 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n好温馨的一家人啊\n娱乐青年孙奋斗的微博视频",
+      "mid": "5376023236710034",
+      "uid": "2241592845",
+      "url": "https://m.weibo.cn/detail/5376023236710034",
+      "username": "娱乐青年孙奋斗"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T19:02:05+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "唯尚视觉摄影工作室 摄影师 超话主持人（无影的王者之路超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:10:11 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n这才是有传承的家族，孩子养的好不好并不是金钱来定义。\n霍启刚三个孩子刚好应对了祖孙三代 霍启刚和郭晶晶一家五口，长子霍中曦，还有霍中妍、霍中怡两个女儿。往上是霍震霆、朱玲玲，再到霍英东这一辈。网友就调侃，三个孩子的长相神态，好像分别对应上祖孙三代，当然也就是图一乐。\n我更在意的不是像谁，是这家人的日常。明明条件很好，却不把孩子供成“小少爷小公主”，自己背包、体验生活，穿着打扮也简简单单。\n豪门是外界贴的标签，日子怎么过，是他们自己选的。朴",
+      "mid": "5376059006517438",
+      "uid": "3107970753",
+      "url": "https://m.weibo.cn/detail/5376059006517438",
+      "username": "孙清颖s"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T19:02:16+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 15:52:58 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n都说豪门千金该是满身名牌，郭晶晶霍启刚家两个小姑娘，却一直朴素出圈。日常就是简单T恤休闲裤，书包反复在用，出门逛街和普通小朋友一样。婚礼上也只是简约的姐妹小黑裙。比起给孩子堆砌奢侈品，他们更看重陪伴、阅读和教养。最好的富养，从来不是满身贵价，而是内心踏实有底气。\n#霍启刚三个孩子刚好应对了祖孙三代#\n｜\n#热点价值共建计划#\n圈内漂流瓶的微博视频",
+      "mid": "5376054669607682",
+      "uid": "3146463564",
+      "url": "https://m.weibo.cn/detail/5376054669607682",
+      "username": "圈内漂流瓶"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058602029553",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058602029553",
+      "username": "元宝团子好杮朵朵"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375788598690575",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375788598690575",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375790474859403",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375790474859403",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376111372667462",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376111372667462",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376106609771444",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376106609771444",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376105927672113",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376105927672113",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376104470941160",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376104470941160",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376093620276446",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376093620276446",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T19:02:12+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 超话创作官（乒颜一超话） 微博剪辑视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:35:04 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n郭晶晶真是豪门中的一股清流，出门低调很少带保镖，给孩子选衣服看重舒服耐穿，不追大牌。比起物质富养，霍启刚和郭晶晶更看重教养，三个孩子待人有礼貌，沉稳又懂事！精神富足，远比名牌加身更珍贵。\n#微博视频号迎新计划#\n#微博视频精选大赏#\n体圈小仙女的微博视频",
+      "mid": "5376065264684717",
+      "uid": "5998237434",
+      "url": "https://m.weibo.cn/detail/5376065264684717",
+      "username": "体圈小仙女"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376052067308124",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376052067308124",
+      "username": "体育课代表wik"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-14T19:02:16+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "重庆三峡融媒体中心官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 16:04:36 +0800 2026",
+      "excerpt": "考研英语\n女儿的英文是？\n#郭晶晶霍启刚把两个女儿养得好朴素#\n网页链接",
+      "mid": "5376057597235238",
+      "uid": "2346437860",
+      "url": "https://m.weibo.cn/detail/5376057597235238",
+      "username": "三峡融媒"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:02:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:22:28 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n查了一下\n郭晶晶和霍启刚的三个孩子\n才发现，原来三个孩子的性格，爱好各有不同。\n郭晶晶有一子两女，大儿子霍中曦13岁，大女儿霍中妍9岁，小女儿霍中怡7 岁。\n郭晶晶说大儿子有韧性能吃苦，大女儿比较内敛沉稳，小女儿比较淘气性格飒爽。\n大儿子喜欢军事，只要有军营开放日、军舰访港，霍启刚都会带他去，还主动参加夏令营。大女儿喜欢读书，公益下乡经常跟着父母一起；小女儿喜欢艺术，喜欢画画，听音乐会大多是妈妈带着逛。\n郭晶晶和霍启刚的教育方式，就是给你",
+      "mid": "5376062093526374",
+      "uid": "7603798328",
+      "url": "https://m.weibo.cn/detail/5376062093526374",
+      "username": "云朵轻敲梦境"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375762400020455",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375762400020455",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056603182384",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056603182384",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375781375055271",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375781375055271",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:02:14+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:49:13 +0800 2026",
+      "excerpt": "比起名牌堆砌，富足的内核是教养与格局，低调踏实的家风，才是真正的富养。\n#郭晶晶霍启刚把两个女儿养得好朴素#\n#微博视频精选大赏#\n徐老看球赛之足球预测推荐的微博视频",
+      "mid": "5376068823286517",
+      "uid": "5038462078",
+      "url": "https://m.weibo.cn/detail/5376068823286517",
+      "username": "徐老看球赛之足球预测推荐"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:02:12+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "网络作家 代表作 《足坛神锋》 体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 15:53:03 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n郭晶晶霍启刚夫妇并没有因为是豪门而娇惯孩子，把两个女儿压力的好朴素，带5毛钱的发圈，和正常家庭一样\n#微博视频号迎新计划#\n星说体育-的微博视频",
+      "mid": "5376054689531806",
+      "uid": "1749671585",
+      "url": "https://m.weibo.cn/detail/5376054689531806",
+      "username": "星说体育-"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065134659831",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065134659831",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376088169779023",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376088169779023",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058154025282",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058154025282",
+      "username": "SKT体育"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:14:52+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "搞笑幽默博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 15:59:04 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n俩小姑娘完全没有娇滴滴的豪门做派，日常穿得简简单单清清爽爽的，看着就舒服。郭晶晶霍启刚的教育真的挺踏实的，不是靠物质堆出来的所谓“贵气”，是从小养出来的舒展得体，一家子氛围也暖乎乎的，这种教养可比啥大牌行头都动人。",
+      "mid": "5376056204201307",
+      "uid": "6211153381",
+      "url": "https://m.weibo.cn/detail/5376056204201307",
+      "username": "大脖煮"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376059954695057",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376059954695057",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065448184179",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065448184179",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:09:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:48:38 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n郭晶晶和霍启刚对两个女儿的教育被外界称为豪门清流，姐妹俩日常穿着简单运动装、扎几毛钱发圈、背旧书包出行，丝毫看不出是含着金汤匙出生的豪门千金。",
+      "mid": "5376068676752368",
+      "uid": "8378665756",
+      "url": "https://m.weibo.cn/detail/5376068676752368",
+      "username": "等风起等花落等你"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-14T19:09:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话主持人（与梨相恋超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 16:43:40 +0800 2026",
+      "excerpt": "原来身在豪门，买东西也要记账\n#郭晶晶霍启刚把两个女儿养得好朴素#\n不知何时亲近我的猫的微博视频",
+      "mid": "5376067428942306",
+      "uid": "7798910633",
+      "url": "https://m.weibo.cn/detail/5376067428942306",
+      "username": "不知何时亲近我的猫"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:12:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "搞笑幽默博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:36:53 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n俩小姑娘穿的都是简简单单的日常款，没什么花里胡哨的大牌堆砌，看着清清爽爽特别灵动。之前还以为条件这么好的家庭养娃会讲究排场，现在才觉出好的家庭教育真不是靠钱堆的，一家子踏踏实实的温馨劲儿，比啥都让人舒服。",
+      "mid": "5376065721601570",
+      "uid": "7026802421",
+      "url": "https://m.weibo.cn/detail/5376065721601570",
+      "username": "快乐男孩王多多"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-14T19:14:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 16:18:44 +0800 2026",
+      "excerpt": "郭晶晶霍启刚把两个女儿养得好朴素\n#郭晶晶霍启刚把两个女儿养得好朴素#\n网友偶遇郭晶晶、霍启刚一家在香港街头出行，没有保镖随行，一家人打扮简单接地气。两个女儿衣着都是普通休闲款，没有大牌加持，书包反复使用，大女儿还边走边看书，沉静自律。\n夫妻俩一直坚持“穷养物质，富养精神”的教育 ...\n全文",
+      "mid": "5376061154264087",
+      "uid": "6522514748",
+      "url": "https://m.weibo.cn/detail/5376061154264087",
+      "username": "绿茵晚风"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:14:52+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:04:28 +0800 2026",
+      "excerpt": "郭晶晶和霍启刚带娃，最让人舒服的不是他们多有钱，而是那份不给孩子贴标签的清醒。\n两个女儿出镜，永远是简单的T恤运动装，书包背到旧也不换新款，出门坐地铁高铁，没有保镖前呼后拥。这种“穷养”看着寒酸，实则是在帮孩子剥离掉那些虚浮的光环。\n他们让孩子下田插秧、做家务换零花钱，不是为了让 ...\n全文",
+      "mid": "5376057561843130",
+      "uid": "5502665022",
+      "url": "https://m.weibo.cn/detail/5376057561843130",
+      "username": "领带吻"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:12:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:37:48 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n原来郭晶晶这样养儿子的，平时每一笔开支都是记账上的，就连孩子买两块钱的冰棍都要嫌贵，一块钱也写账上\n真的太会过日子了，真的很佩服这样会持家的人，向他学习\n#微博视频号续航计划#\n奶酪毛绒绒的微博视频",
+      "mid": "5376065952285872",
+      "uid": "4048803423",
+      "url": "https://m.weibo.cn/detail/5376065952285872",
+      "username": "奶酪毛绒绒"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376055518954586",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376055518954586",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:10:59+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "母婴育儿博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:32:12 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n郭晶晶真的很朴素啊\n自己带的发圈就很便宜\n搬家的袋子跟我们普通人同款\n在孩子教育上理念非常超前\n把孩子培养的很好呀\n霍家真的娶到宝了啊\n小饭霸米糕的微博视频",
+      "mid": "5376064540904510",
+      "uid": "1978400474",
+      "url": "https://m.weibo.cn/detail/5376064540904510",
+      "username": "小饭霸米糕"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056752343853",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056752343853",
+      "username": "唐婧黎l"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376073720140048",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376073720140048",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376072931344759",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376072931344759",
+      "username": "粟说星情"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371188520945004",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371188520945004",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:09:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "科技博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:48:17 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n俩小姑娘戴五毛钱发圈的细节真的好戳人，完全没什么豪门架子，跟普通人家的小姑娘没两样，不堆名牌不搞特殊，从小教孩子务实不虚荣。还有网友调侃家里仨孩子的长相神态分别对应祖孙三代，想想还挺有意思的，这种踏实接地气的家风，比给孩子堆多少物质都更养人。",
+      "mid": "5376068590764909",
+      "uid": "3317768554",
+      "url": "https://m.weibo.cn/detail/5376068590764909",
+      "username": "科技Al小奕"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375097999458736",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375097999458736",
+      "username": "橹穆顏女"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376039019611228",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376039019611228",
+      "username": "杳春凛"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:10:59+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:38:18 +0800 2026",
+      "excerpt": "郭晶晶霍启刚把两个女儿养得好朴素，一家户外出行画面太温馨，低调接地气才是最好的家教\n#郭晶晶霍启刚把两个女儿养得好朴素#\n热搜阅读量冲到 659.3 万，话题一路登上热搜榜。镜头里郭晶晶和霍启刚戴着帽子，一身简单舒服的户外打扮，沿着石阶慢慢走，没有夸张排场，也没有刻意包装，扑面而来的就是一 ...\n全文",
+      "mid": "5376066078378783",
+      "uid": "5456546112",
+      "url": "https://m.weibo.cn/detail/5376066078378783",
+      "username": "老马聊球分析"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376059155415683",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376059155415683",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T19:14:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "旅游博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:14:25 +0800 2026",
+      "excerpt": "#郭晶晶霍启刚把两个女儿养得好朴素#\n之前看过她俩一起参加的综艺《极速前进》，就感觉他们的相处模式还挺舒服的，感觉2个人的性格都挺好。\n话说，我感觉以前的综艺，比现在的好看多了，有活人感。",
+      "mid": "5376060066892932",
+      "uid": "5185619102",
+      "url": "https://m.weibo.cn/detail/5376060066892932",
+      "username": "是讲讲啊"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376037519360829",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376037519360829",
+      "username": "渝11y栩"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376070750832622",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376070750832622",
+      "username": "晨菲娱"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376046589281551",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376046589281551",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371307807212743",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371307807212743",
+      "username": "當我為落葉歎息"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376087292119293",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376087292119293",
+      "username": "倾听爱之回音"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376076186387451",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376076186387451",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376077688213965",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376077688213965",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375984182233827",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375984182233827",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376097304707107",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376097304707107",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371706795363721",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371706795363721",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058213011539",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058213011539",
+      "username": "娱事备忘录"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376066795339909",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376066795339909",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376049110322092",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376049110322092",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370930226529744",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370930226529744",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371258325697947",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371258325697947",
+      "username": "小雨的嘀嘀嗒嗒"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375569116006045",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375569116006045",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375800427417809",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375800427417809",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376048373435484",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376048373435484",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376048897459285",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376048897459285",
+      "username": "娱佳见"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 63,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E9%83%AD%E6%99%B6%E6%99%B6%E9%9C%8D%E5%90%AF%E5%88%9A%E6%8A%8A%E4%B8%A4%E4%B8%AA%E5%A5%B3%E5%84%BF%E5%85%BB%E5%BE%97%E5%A5%BD%E6%9C%B4%E7%B4%A0%23&Refer=weibo_aisearch&t=31"
+}
