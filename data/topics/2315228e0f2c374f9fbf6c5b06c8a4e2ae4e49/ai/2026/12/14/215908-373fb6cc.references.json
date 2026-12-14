@@ -1,0 +1,436 @@
+{
+  "answer_version": "2026-12-14 21:53:37.249000-7378",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 68.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 15.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 15.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 2.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-14T21:59:08+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-14T21:05:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "资讯短视频平台",
+        "verified_type": 3,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 18:32:52 +0800 2026",
+      "excerpt": "#苹果糖安卓糖#\n【\n#有摊主说安卓糖卖得不如苹果糖#\n】 近日，新晋网红甜品苹果糖走红后不久，社交媒体上，多位摊主又预告卖上了“安卓糖”。网传图片显示，同苹果糖红色糖衣不同，“安卓糖”为青色苹果小块搭配奶油，有的杯身还贴有安卓手机机器人图标。\n#摊主说奶茶店卖苹果糖为难店员#\n12月14日，有摊主坦言，现在很多奶茶店在卖红苹果糖。他是看到网上有人调侃“苹果糖有了为什么没有安卓糖”后，想着出点新品。另有已试水卖安卓糖的商家表示，他家安卓糖和苹果糖都卖9.9元/杯，区别在于把红",
+      "mid": "5376094909238129",
+      "uid": "6004281123",
+      "url": "https://m.weibo.cn/detail/5376094909238129",
+      "username": "梨视频"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376132805296608",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376132805296608",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T21:05:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:00:50 +0800 2026",
+      "excerpt": "#苹果糖安卓糖#\n这届网友造梗能力绝了，网红“苹果糖”刚火，就有人脑洞大开问“为啥没有安卓糖”。真有摊主整活了，把红苹果换成青苹果，配上奶油贴个安卓图标，还真卖起来了。\n耍帅小螃蟹的微博视频",
+      "mid": "5376132149936941",
+      "uid": "3213394787",
+      "url": "https://m.weibo.cn/detail/5376132149936941",
+      "username": "耍帅小螃蟹"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376137524153489",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376137524153489",
+      "username": "暖暖三秒的记忆"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376139809785735",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376139809785735",
+      "username": "琶鹭"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376122377995342",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376122377995342",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143016592231",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143016592231",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376144341993271",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376144341993271",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376140380476429",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376140380476429",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371037987636975",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371037987636975",
+      "username": "甜品是幸福的增稠剂-"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371303475021869",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371303475021869",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375664521743297",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375664521743297",
+      "username": "原图鸭"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T21:05:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "模特 数码博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:02:23 +0800 2026",
+      "excerpt": "#苹果糖安卓糖#\n有没有鸿蒙糖？\n要不这样吧，青苹果和红苹果各放一半，叫苹安糖",
+      "mid": "5376132534766053",
+      "uid": "3117570087",
+      "url": "https://m.weibo.cn/detail/5376132534766053",
+      "username": "猹猹末班车"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374648338613229",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374648338613229",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370609892591320",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370609892591320",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374279449578633",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374279449578633",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376134789201992",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376134789201992",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371091016226713",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371091016226713",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370711082538072",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370711082538072",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371082309112070",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371082309112070",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372738001703813",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372738001703813",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376120409032033",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376120409032033",
+      "username": "栀听煜"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376022776120278",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376022776120278",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376037234148479",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376037234148479",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376142397672555",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376142397672555",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376129252724975",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376129252724975",
+      "username": "爱西西西西"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376141969068726",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376141969068726",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376144351690910",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376144351690910",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376135043225170",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376135043225170",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376133025762753",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376133025762753",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376127142987433",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376127142987433",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376130817462028",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376130817462028",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376142922222096",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376142922222096",
+      "username": "不吃煎饼碎wer"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376127486922010",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376127486922010",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376139914904988",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376139914904988",
+      "username": "理可LIKO"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143308095511",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143308095511",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376125368796196",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376125368796196",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376112194487049",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376112194487049",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375341140905746",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375341140905746",
+      "username": "东京日记的下雨天"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376136869057294",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376136869057294",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T21:05:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电竞博主 超话粉丝钻咖（TOP_ESPORTS超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 20:50:32 +0800 2026",
+      "excerpt": "#苹果糖安卓糖#\n还真别说，那个安卓小人最经典的就是绿色的，选青苹果还真对上了，ok发明安卓糖的人是天才",
+      "mid": "5376129554975177",
+      "uid": "2142489144",
+      "url": "https://m.weibo.cn/detail/5376129554975177",
+      "username": "镜在祉尺"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 41,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E8%8B%B9%E6%9E%9C%E7%B3%96%E5%AE%89%E5%8D%93%E7%B3%96%23&Refer=weibo_aisearch&t=31"
+}

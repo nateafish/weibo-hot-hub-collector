@@ -1,0 +1,130 @@
+{
+  "answer_version": "2026-12-14 21:46:25.016999-9418",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 22.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 78.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-14T21:58:09+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-14T21:01:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "上海广播电视台看看新闻KNEWS官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 12:57:23 +0800 2026",
+      "excerpt": "【深夜抵美参加G20！\n#高市早苗下飞机转着圈鞠躬6连#\n】\n#高市早苗还在争取单独见特朗普#\n当地时间12月13日，高市早苗抵达美国迈阿密参加G20峰会。她一下飞机就转着圈鞠躬6次，随后坐车离开。\n日媒爆料称，G20期间特朗普没有安排和高市早苗单独会晤，但她没有放弃还在争取。\n看看新闻Knews的微博视频",
+      "mid": "5376010481569585",
+      "uid": "1845864154",
+      "url": "https://m.weibo.cn/detail/5376010481569585",
+      "username": "看看新闻Knews"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376131936555022",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376131936555022",
+      "username": "吉刻新闻"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-14T21:01:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "指尖新闻沈阳晚报官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 20:28:20 +0800 2026",
+      "excerpt": "【\n#高市早苗访美无红毯无高官接机#\n，日本网友直言：别再上演丢人的外交】\n#特朗普没时间与高市早苗正式会谈#\n12月13日晚，日本首相高市早苗抵达美国迈阿密，现场没有美方高官迎接，也没有红毯，不少日本网友直言，别再上演丢人的外交。\n这并非她首次因访美引发争议。此前白宫发布她访美照片，神态夸张、举止随意，令大量日本民众观感不适。更讽刺的是，12月7日《福布斯》将她评为全球最具影响力女性榜首，日本网友纷纷嘲讽：这哪里是影响力，分明是丢人。\n近年来，高市早苗一边在对华关系上涉台错",
+      "mid": "5376123966855670",
+      "uid": "1280846847",
+      "url": "https://m.weibo.cn/detail/5376123966855670",
+      "username": "指尖新闻-沈阳晚报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376119353639496",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376119353639496",
+      "username": "大皖新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5360541711469628",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5360541711469628",
+      "username": "CCTV国际时讯"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376110751911420",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376110751911420",
+      "username": "微天下"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376054262761466",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376054262761466",
+      "username": "新浪军事"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376052635635388",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376052635635388",
+      "username": "三湘都市报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5224183753083897",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5224183753083897",
+      "username": "新京报"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 9,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%B8%8B%E9%A3%9E%E6%9C%BA%E8%BD%AC%E7%9D%80%E5%9C%88%E9%9E%A0%E8%BA%AC6%E8%BF%9E%23&Refer=weibo_aisearch&t=31"
+}
