@@ -1,0 +1,477 @@
+{
+  "answer_version": "2026-12-15 02:43:44.010999-5618",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 24.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 22.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 48.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 6.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T02:56:11+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T02:04:48+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博知名博主 搞笑幽默博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 14:12:57 +0800 2026",
+      "excerpt": "当人类幼崽从一岁后开始训练记忆力，我终于知道我的记性为什么差了。因为小时候我一看什么，我妈就说别看了，快走\n#梗王请就位#\n#生活笑料撞满怀#\n我和基友的日常的微博视频",
+      "mid": "5376029497756481",
+      "uid": "1799473445",
+      "url": "https://m.weibo.cn/detail/5376029497756481",
+      "username": "我和基友的日常"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376215489708719",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376215489708719",
+      "username": "怎么才能睡个安稳觉"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T02:04:50+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 00:24:02 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n等孩子长大了再说 这方法行不行吧🤦♂️别自我贴金了",
+      "mid": "5376183285842052",
+      "uid": "7933022229",
+      "url": "https://m.weibo.cn/detail/5376183285842052",
+      "username": "用户7933022229"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T02:04:50+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 23:25:33 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n这么厉害的吗",
+      "mid": "5376168565150454",
+      "uid": "6323225271",
+      "url": "https://m.weibo.cn/detail/5376168565150454",
+      "username": "飞扬胡椒粉"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375634152882896",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375634152882896",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369287741015507",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369287741015507",
+      "username": "爹咪请做"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5368909521749778",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5368909521749778",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364115574884252",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364115574884252",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5361945272386012",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5361945272386012",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5361274105629487",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5361274105629487",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5360577272613893",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5360577272613893",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5359863142025892",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5359863142025892",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5358924136973322",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5358924136973322",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5357926237081191",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5357926237081191",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5357597562765636",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5357597562765636",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5357285922046546",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5357285922046546",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5356893166110239",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5356893166110239",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5356226939983878",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5356226939983878",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5355725473448814",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5355725473448814",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5355476244239652",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5355476244239652",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5153205927546172",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5153205927546172",
+      "username": "生命时报"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5147312863838877",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5147312863838877",
+      "username": "江氏小盗龙"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4748669314403195",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4748669314403195",
+      "username": "蓓蓓有点甜_"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745835000893515",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745835000893515",
+      "username": "Fuanns"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5228111597930161",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5228111597930161",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745508579184492",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745508579184492",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4903439404893518",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4903439404893518",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4744657542318578",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4744657542318578",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745467206567727",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745467206567727",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4746918728830749",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4746918728830749",
+      "username": "桃桃酱lll"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5088349813476733",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5088349813476733",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5188442846662795",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5188442846662795",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4767363163752896",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4767363163752896",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5053275678179418",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5053275678179418",
+      "username": "Nico的带娃日记"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4970071032072094",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4970071032072094",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4974079312661039",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4974079312661039",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T02:04:48+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "淄博市张店区融媒体中心官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 22:59:49 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n医生分享3个小动作，提高记忆力！背书总是忘记、记忆混淆，可以试试转手腕、敲手指\n#有爱张店#\n#张店小二#\n（第一帮帮团）\n今日张店的微博视频",
+      "mid": "5376162090191006",
+      "uid": "3703679100",
+      "url": "https://m.weibo.cn/detail/5376162090191006",
+      "username": "今日张店"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369968348627080",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369968348627080",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5350452277282981",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5350452277282981",
+      "username": "Triple_Six_"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5337634006107439",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5337634006107439",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5291584000361112",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5291584000361112",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5226668113265346",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5226668113265346",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5176486420284155",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5176486420284155",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4595162993144115",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4595162993144115",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373174011135591",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373174011135591",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5184990226419615",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5184990226419615",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 46,
+  "source_url": "https://s.weibo.com/aisearch?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&Refer=weibo_aisearch&t=31"
+}

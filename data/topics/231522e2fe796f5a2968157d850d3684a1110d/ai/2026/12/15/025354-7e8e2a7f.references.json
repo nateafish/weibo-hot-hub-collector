@@ -1,0 +1,184 @@
+{
+  "answer_version": "2026-12-15 01:16:26.799000-7488",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 33.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 67.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T02:53:54+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T02:00:35+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "《北京日报》官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 23:52:01 +0800 2026",
+      "excerpt": "#G20峰会现场2只中国媒体包同框#\n【\n#外媒带深圳APEC背包上G20峰会#\n】当地时间12月14日凌晨，在美国迈阿密的G20峰会现场，来自数十个国家的记者一起接受安检。在外国记者的背上，来自2022年北京冬奥会和2026年深圳APEC的两只媒体包同框了。（人民日报）\n#G20现场两只中国媒体包同框#\n#外媒聚焦G20中国方案#\n#特朗普计划送G20领导人高尔夫球杆#\n北京日报的微博视频",
+      "mid": "5376175225442042",
+      "uid": "1893892941",
+      "url": "https://m.weibo.cn/detail/5376175225442042",
+      "username": "北京日报"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T02:00:39+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中国新闻网法人微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 18:24:18 +0800 2026",
+      "excerpt": "【\n#外媒聚焦G20中国方案#\n】\n#外媒热议中国为全球发展贡献力量#\n当地时间12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密举行。峰会召开之际，多国媒体关注中国在全球经济治理中的作用，认为中国提出的一系列全球倡议，为应对国际挑战、促进共同发展提供了中国方案。菲律宾《马尼拉时报》强调，通过践行四大全球倡议，中国展现了作为世界和平建设者、全球发展贡献者、国际秩序维护者和全球公共产品提供者的坚定承诺。巴基斯坦媒体“UrduPoint”刊文指出，中国提",
+      "mid": "5376092754153348",
+      "uid": "1784473157",
+      "url": "https://m.weibo.cn/detail/5376092754153348",
+      "username": "中国新闻网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375677685303790",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375677685303790",
+      "username": "解放军报"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375957202373969",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375957202373969",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375768947591359",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375768947591359",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375373250658732",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375373250658732",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376129650134993",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376129650134993",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4836729524063142",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4836729524063142",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4836576679168116",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4836576679168116",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376128454756247",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376128454756247",
+      "username": "网信焦作"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374931530678879",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374931530678879",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375938166527216",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375938166527216",
+      "username": "津云"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375924682098400",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375924682098400",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375950999259150",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375950999259150",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5339450305681175",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5339450305681175",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 15,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E5%A4%96%E5%AA%92%E8%81%9A%E7%84%A6G20%E4%B8%AD%E5%9B%BD%E6%96%B9%E6%A1%88%23&Refer=weibo_aisearch&t=31"
+}
