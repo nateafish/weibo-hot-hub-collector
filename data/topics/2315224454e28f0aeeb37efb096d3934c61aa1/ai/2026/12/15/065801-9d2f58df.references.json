@@ -1,0 +1,598 @@
+{
+  "answer_version": "2026-12-15 06:46:04.479000-9311",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 76.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 7.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 8.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 9.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T06:58:01+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-15T06:04:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新浪新闻",
+        "verified_type": 3,
+        "verified_type_ext": 50
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 19:05:20 +0800 2026",
+      "excerpt": "#消费税调整影响解读#\n【2027年起消费税调整，跟你我有啥关系？】买车、买首饰、过年放烟花⋯⋯这些贴近大众生活的事，将迎来税收政策变化。\n2027年1月1日起，部分消费税将进行调整。这一变化，对普通民众的日常生活会带来哪些影响？\n作为消费者，消费环节要缴税吗？\n目前，我国消费税有15个税目，绝大部分都在生产或进口环节征收。这次针对其中5个品类进行调整——\n小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石，征收环节从生产（进口）端后移到零售端；烟花爆竹则调整为生产、批发两个环节征",
+      "mid": "5376103079742014",
+      "uid": "2028810631",
+      "url": "https://m.weibo.cn/detail/5376103079742014",
+      "username": "新浪新闻"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376089375380618",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376089375380618",
+      "username": "黑夜之睛滚雪球"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376097618495146",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376097618495146",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376105028780447",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376105028780447",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065763543122",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065763543122",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376072315310020",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376072315310020",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376275486344477",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376275486344477",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376273862887091",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376273862887091",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376271439889278",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376271439889278",
+      "username": "诀媛"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376270414382658",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376270414382658",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056659809147",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056659809147",
+      "username": "新华社"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T06:04:21+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "财经博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:57:34 +0800 2026",
+      "excerpt": "这个影响还是不小的，特别对于小汽车和珠宝首饰行业，正好这两个行业，是我曾经做过的。\n后移的意思，并不是增加，而是以前生产端收取，现在改到消费端收了。比如以前车是在合肥工厂产的，消费税在合肥收取，但车卖到了深圳的话，明年消费税改由深圳来收。\n对于消费力强的地方，是一个利好。另外，珠宝的消费税以前是10%，现在降低了到5%。",
+      "mid": "5376070926731144",
+      "uid": "6106031800",
+      "url": "https://m.weibo.cn/detail/5376070926731144",
+      "username": "刘掌柜深圳"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T06:04:21+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "投资内容创作者  财经观察官",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:32:42 +0800 2026",
+      "excerpt": "2027年消费税新政一图看懂",
+      "mid": "5376064668832436",
+      "uid": "7323703082",
+      "url": "https://m.weibo.cn/detail/5376064668832436",
+      "username": "爱记仇的小熊猫"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376067833694388",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376067833694388",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058583156310",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058583156310",
+      "username": "人民日报"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376135219383046",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376135219383046",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376057353699512",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376057353699512",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376063120874413",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376063120874413",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376080116450744",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376080116450744",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376096457458380",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376096457458380",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376100294200249",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376100294200249",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T06:04:21+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博2026年度最具影响大V 电竞博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:53:02 +0800 2026",
+      "excerpt": "看了下消费税新规。\n明年起汽车、摩托车、游艇、珠宝玉石等不再是工厂出厂时交税，改成卖给你的时候由门店交。\n以前大部分这类商品，出厂的时候就交税，会算进成本里，最后算在售价里卖给你，钱大多归中央。\n好处是工厂少好收，坏处是税收就落在工厂那，消费多的城市拿不到这笔钱。\n感觉还是刺激消费的举措。\n让各地政府更愿意去做消费市场。\n对个人而言，没什么影响。\n#买车买首饰消费税新规来了#",
+      "mid": "5376145283089026",
+      "uid": "5386924056",
+      "url": "https://m.weibo.cn/detail/5376145283089026",
+      "username": "王玮晨"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376133910759161",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376133910759161",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376094190700273",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376094190700273",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376173775523216",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376173775523216",
+      "username": "北漂民工的日常"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376064186483895",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376064186483895",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376107256747299",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376107256747299",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376057610077617",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376057610077617",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376071790233992",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376071790233992",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376100438117273",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376100438117273",
+      "username": "牛津-小裁缝"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376062667362126",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376062667362126",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143926496208",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143926496208",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376107648125224",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376107648125224",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376128309003654",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376128309003654",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376077954550092",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376077954550092",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376059973567799",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376059973567799",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376156675081408",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376156675081408",
+      "username": "投鱼问道"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376105461842715",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376105461842715",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376152761012974",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376152761012974",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376111980839629",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376111980839629",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376074083995532",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376074083995532",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376120822433940",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376120822433940",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376085433779485",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376085433779485",
+      "username": "霜叶"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376128220140795",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376128220140795",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376147434507977",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376147434507977",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376119995105911",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376119995105911",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058275662146",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058275662146",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376138061021559",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376138061021559",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376083966822271",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376083966822271",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376139268984051",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376139268984051",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376128701177655",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376128701177655",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376098511621476",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376098511621476",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376126026515771",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376126026515771",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376119969941678",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376119969941678",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376124769010589",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376124769010589",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376122080723926",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376122080723926",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376093286826007",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376093286826007",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376086550773785",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376086550773785",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376084671464067",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376084671464067",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 59,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E6%B6%88%E8%B4%B9%E7%A8%8E%E8%B0%83%E6%95%B4%E5%BD%B1%E5%93%8D%E8%A7%A3%E8%AF%BB%23&Refer=weibo_aisearch&t=31"
+}
