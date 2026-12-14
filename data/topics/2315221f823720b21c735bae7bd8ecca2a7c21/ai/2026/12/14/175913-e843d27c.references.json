@@ -1,0 +1,414 @@
+{
+  "answer_version": "2026-12-14 17:54:54.013999-7629",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 49.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 27.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 21.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 3.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-14T17:59:13+08:00",
+  "posts": [
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375999845337667",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375999845337667",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376058203313573",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376058203313573",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T17:04:36+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:45:42 +0800 2026",
+      "excerpt": "#邓亚萍盛赞孙颖莎#\n邓亚萍由衷感慨孙颖莎王艺迪打出教科书级的女单决赛，同时也为孙颖莎高兴，盛赞她第四次获得WTT总决赛女单冠军，创造新的纪录、新的历史。\n#孙颖莎给玩偶戴金牌#\n｜\n#微博视频号迎新计划#\n｜\n中国乒乓球队\n圈内漂流瓶的微博视频",
+      "mid": "5376067939337894",
+      "uid": "3146463564",
+      "url": "https://m.weibo.cn/detail/5376067939337894",
+      "username": "圈内漂流瓶"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T17:09:55+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Apr 06 20:11:28 +0800 2026",
+      "excerpt": "#孙颖莎给吉祥物戴上金牌#\n莎莎发文了，又一次感谢了所有人！我们永远下个赛场见！！！\n波仔喜提金牌认证🥇， 赛场大魔王，领奖台小温柔，把荣耀分给小可爱玩偶。\n波仔跟妈咪过得都是什么好日子啊！不仅坐在奖杯里还会被妈咪给戴上金牌🥇，这日子让我们极其羡慕……\n郑郑郑小七的微博视频",
+      "mid": "5284797980088498",
+      "uid": "5770753841",
+      "url": "https://m.weibo.cn/detail/5284797980088498",
+      "username": "郑郑郑小七"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-14T17:04:36+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 17:00:04 +0800 2026",
+      "excerpt": "#孙颖莎给玩偶戴金牌#\n恭喜莎莎总决赛女单夺冠并解锁新的庆祝动作 真的像小手办一样可爱！\n又给吉祥物戴上奖牌啦～ 下了赛场，依旧是那个活泼开朗又可爱的小姑娘。很开心看到你在历尽千帆后归来仍是少年",
+      "mid": "5376071553778891",
+      "uid": "5889406648",
+      "url": "https://m.weibo.cn/detail/5376071553778891",
+      "username": "SZJ福报小狗"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376061791535286",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376061791535286",
+      "username": "SKT体育"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376079911192295",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376079911192295",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T17:04:36+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 16:48:10 +0800 2026",
+      "excerpt": "#孙颖莎给玩偶戴金牌#\n混团和世界杯的玩偶都带上金牌了\n此女也是非常萌之萌之呀",
+      "mid": "5376068561144569",
+      "uid": "7895177822",
+      "url": "https://m.weibo.cn/detail/5376068561144569",
+      "username": "烤一块小馒头"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-14T17:07:24+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 16:03:40 +0800 2026",
+      "excerpt": "#孙颖莎给玩偶戴金牌#\n小莎好可爱的吧 一起回顾一下庆祝的小动作吧",
+      "mid": "5376057365496033",
+      "uid": "3027630613",
+      "url": "https://m.weibo.cn/detail/5376057365496033",
+      "username": "樱桃小丸犊子-被王濛念过ID版"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-14T17:07:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 16:13:05 +0800 2026",
+      "excerpt": "#孙颖莎给玩偶戴金牌#\n莎莎给玩偶戴金牌也太萌了吧！",
+      "mid": "5376059732396947",
+      "uid": "7682173801",
+      "url": "https://m.weibo.cn/detail/5376059732396947",
+      "username": "古德温速来"
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-14T17:07:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 16:08:27 +0800 2026",
+      "excerpt": "孙颖莎发博了，还晒出给玩偶娃娃戴金牌的画面，网友直呼是爱给娃娃戴金牌的可爱莎。她回顾今年带着三枚冠军收官，有收获也有挑战。",
+      "mid": "5376058564019499",
+      "uid": "3082733242",
+      "url": "https://m.weibo.cn/detail/5376058564019499",
+      "username": "经典进球者"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-14T17:07:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主 超话小主持人（网络公益超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 15:56:19 +0800 2026",
+      "excerpt": "#孙颖莎给玩偶戴金牌#\n莎莎太萌啦φ(￣∇￣o)\n#孙颖莎#\n网络公益\n#情感语录#\n#情感热点创作激励计划#\n#人生感悟﻿#\n晨雨曦情的微博视频",
+      "mid": "5376055516856338",
+      "uid": "6913515457",
+      "url": "https://m.weibo.cn/detail/5376055516856338",
+      "username": "晨雨曦情"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376068718431205",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376068718431205",
+      "username": "Briaroseven"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376082861885367",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376082861885367",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376002593394011",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376002593394011",
+      "username": "霸王在养生"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376001970538321",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376001970538321",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376032169268273",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376032169268273",
+      "username": "元何元"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-14T17:04:36+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 16:59:12 +0800 2026",
+      "excerpt": "今天直接掏一下主任\n中国足球\n足球",
+      "mid": "5376071337247203",
+      "uid": "7769215670",
+      "url": "https://m.weibo.cn/detail/5376071337247203",
+      "username": "大米糕之歌"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376073705718166",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376073705718166",
+      "username": "臣妾太难了"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376074403022667",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376074403022667",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376071585497656",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376071585497656",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376068877812638",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376068877812638",
+      "username": "困鱼day"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376050414487162",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376050414487162",
+      "username": "体育委员小峰"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373297233494373",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373297233494373",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373447670596691",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373447670596691",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376081742791571",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376081742791571",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376070306237116",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376070306237116",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376082159338584",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376082159338584",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-14T17:07:24+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "江西广播电视台今视频《长天新闻》栏目官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 15:54:23 +0800 2026",
+      "excerpt": "#孙颖莎晒国乒大合影#\n12月14日，孙颖莎在微博晒出国乒大合影，并发文总结2026赛季，称很开心可以带着三枚冠军收官。她在WTT香港总决赛拿下女单和混双双冠后，为这一年的国际赛场征程画上了句号。\n#孙颖莎给玩偶戴金牌#\n#孙颖莎夺冠后发文总结#\n今视频长天新闻的微博视频",
+      "mid": "5376055030317299",
+      "uid": "1288429914",
+      "url": "https://m.weibo.cn/detail/5376055030317299",
+      "username": "今视频长天新闻"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376047367325211",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376047367325211",
+      "username": "热血中央球场"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374381215975889",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374381215975889",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373278991942355",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373278991942355",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373540576527198",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373540576527198",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 33,
+  "source_url": "https://s.weibo.com/aisearch?q=%E5%AD%99%E9%A2%96%E8%8E%8E%E7%BB%99%E7%8E%A9%E5%81%B6%E6%88%B4%E9%87%91%E7%89%8C&Refer=weibo_aisearch&t=31"
+}
