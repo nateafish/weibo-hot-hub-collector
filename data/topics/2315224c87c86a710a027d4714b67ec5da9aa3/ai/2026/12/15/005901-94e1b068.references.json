@@ -1,0 +1,540 @@
+{
+  "answer_version": "2026-12-15 00:46:14.023999-5709",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 46.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 14.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 40.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T00:59:01+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:04:49+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:10:01 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n博导专门开了个追星号追肖战，小城良方给肖战吸了多少高质量粉丝",
+      "mid": "5376134456019981",
+      "uid": "6543419106",
+      "url": "https://m.weibo.cn/detail/5376134456019981",
+      "username": "吃瓜姐妹"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376164198881236",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376164198881236",
+      "username": "-Aurora狐狸-"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056758635176",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056758635176",
+      "username": "拉布拉蝶儿"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376062243996398",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376062243996398",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376049961764557",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376049961764557",
+      "username": "Bonnie猫猫雨"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:04:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电视剧博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:53:47 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n#微博视频号续航计划#\n看过小城良方的人没有不爱上肖战的，每天都在突突涨粉，平时的刘铮亮，完全毒舌傲娇的冷脸萌小猫，一上手术台完全高智商天才医生👨⚕️\n动了谁家的蛋糕的微博视频",
+      "mid": "5376145470260579",
+      "uid": "7924392209",
+      "url": "https://m.weibo.cn/detail/5376145470260579",
+      "username": "动了谁家的蛋糕"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376186834224803",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376186834224803",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376185715393362",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376185715393362",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376184356441419",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376184356441419",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376179983090742",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376179983090742",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376179453564969",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376179453564969",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:04:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "头条文章作者",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 20:46:12 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n看到这个热搜之后，我有一些疑惑，希望热搜制造者能够在百忙当中回答一下。\n早前，也是这位名为“廉井财”的民营医院的工作人员，被一个热搜称之为博导动员好多博士帮着自己抢肖战的票而没有抢到。我发微博\n@同济大学\n，问为什么在同济大学的官网上查不到这位博导的教师资格。可能同济大学注意到了这个追问。“廉井财”在自己的介绍当中重新标注了一下他与同济大学的兼职教授身份已经到期，未续约。\n那么，我就产生另一个疑问了：“廉井财”还有别的大学的兼职教授身份吗？若是有，希望",
+      "mid": "5376128464196758",
+      "uid": "2492353974",
+      "url": "https://m.weibo.cn/detail/5376128464196758",
+      "username": "马庆云聊影视"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:04:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 微博原创视频博主 头条文章作者",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:45:14 +0800 2026",
+      "excerpt": "辽宁卫视实地探访肖战<小城良方>拍摄基地❗️\n实话实说，肖战小城良方是破圈的现象级大爆剧，完全称得上是2026年剧王\n#博导开追星号追肖战#\n#2026剧王#\n#微博之夜#\n一顶流V的微博视频",
+      "mid": "5376143318319714",
+      "uid": "1289506847",
+      "url": "https://m.weibo.cn/detail/5376143318319714",
+      "username": "一顶流V"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5335850724626031",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5335850724626031",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T00:06:13+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 21:42:46 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n博导们严谨，还专门开一个号\n不过小城良方真的是良心好剧，肖战也是很优秀的演员",
+      "mid": "5376142698874697",
+      "uid": "9161151436",
+      "url": "https://m.weibo.cn/detail/5376142698874697",
+      "username": "阿li阿mei"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376150610384980",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376150610384980",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376163204564254",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376163204564254",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375761741514130",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375761741514130",
+      "username": "一颗小虎头"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376156275579250",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376156275579250",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376137879359861",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376137879359861",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376158133918486",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376158133918486",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376140345611581",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376140345611581",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T00:06:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话粉丝钻咖（张桂源超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:44:55 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n眼科专家廉井财因抢肖战演唱会门票失败，转而开设专门追星账号并安利其新剧，其曾受聘的同济大学兼职教授身份已到期未续约，目前在一家民营眼科医院工作。",
+      "mid": "5376143238894679",
+      "uid": "7776379238",
+      "url": "https://m.weibo.cn/detail/5376143238894679",
+      "username": "爱吃桂圆_Y"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376177310270312",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376177310270312",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376177244211568",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376177244211568",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376137544077981",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376137544077981",
+      "username": "羡羡已经三岁啦-1005"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T00:08:43+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 21:29:53 +0800 2026",
+      "excerpt": "#博导开追星号追肖战#\n这个博士的视频我抖音上刷到过好几回，能和这么优秀的人做同担，与有荣焉！",
+      "mid": "5376139457200765",
+      "uid": "7530974099",
+      "url": "https://m.weibo.cn/detail/5376139457200765",
+      "username": "浅忆怜漪"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376151008837865",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376151008837865",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376139669537489",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376139669537489",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376174903790460",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376174903790460",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376149825524847",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376149825524847",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374419597787476",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374419597787476",
+      "username": "普罗旺斯那年的薰衣"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374306323537318",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374306323537318",
+      "username": "Bonnie猫猫雨"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374474159654968",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374474159654968",
+      "username": "素禾知甘"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376133530134566",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376133530134566",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376138564338330",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376138564338330",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376170935192529",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376170935192529",
+      "username": "胖潘哒Panda"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376175980678123",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376175980678123",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376149553155412",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376149553155412",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376134800741143",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376134800741143",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374514592222808",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374514592222808",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5362683658372518",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5362683658372518",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376153730159907",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376153730159907",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155898089701",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155898089701",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376182031745501",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376182031745501",
+      "username": "乐乐依偎卡戎"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5360458382967420",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5360458382967420",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376145953657877",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376145953657877",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376135676563461",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376135676563461",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374751245862932",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374751245862932",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374473211479049",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374473211479049",
+      "username": "瓜瓜不迟到"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 50,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E5%8D%9A%E5%AF%BC%E5%BC%80%E8%BF%BD%E6%98%9F%E5%8F%B7%E8%BF%BD%E8%82%96%E6%88%98%23&Refer=weibo_aisearch&t=31"
+}

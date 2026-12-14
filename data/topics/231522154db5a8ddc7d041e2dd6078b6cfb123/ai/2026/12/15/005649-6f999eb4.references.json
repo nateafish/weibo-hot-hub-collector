@@ -1,0 +1,544 @@
+{
+  "answer_version": "2026-12-15 00:46:14.023000-2528",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 47.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 18.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 35.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T00:56:49+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:02:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "投资内容创作者  财经观察官 超话主持人（杰哥的投资笔记超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 11:14:50 +0800 2026",
+      "excerpt": "让 GPT-6.3 Astra 想办法毁掉一个年轻人\n唯一的要求是，让他始终觉得自己在变优秀……",
+      "mid": "5375984673233036",
+      "uid": "5816026856",
+      "url": "https://m.weibo.cn/detail/5375984673233036",
+      "username": "杰哥的投资笔记"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376055604677494",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376055604677494",
+      "username": "强强从1到1000记录"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375660131358612",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375660131358612",
+      "username": "毒科技"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375752473938619",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375752473938619",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T00:02:17+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "数码博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:54:06 +0800 2026",
+      "excerpt": "#问GPT6.3如何毁掉年轻人#\n哈哈哈哈刚刚在热搜上刷到，其实我觉得GPT6.3就是在反讽精致表演性人格\n成长博主那套也确实是这个路子：一个人天天拍自己几点起床、表格排满、读完几本书、复盘到深夜，看起来特别上进。让你觉得自己不够自律、不够精致、人生失控，再卖你一支笔、一本手账、一套课、一种生活想象。好像买齐了，你就离成功更近。但很多时候，买的不是解药，只是“我正在努力”的安慰。",
+      "mid": "5376160655736934",
+      "uid": "6846160177",
+      "url": "https://m.weibo.cn/detail/5376160655736934",
+      "username": "数码小樱"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376186056181524",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376186056181524",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-15T00:02:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 23:57:07 +0800 2026",
+      "excerpt": "#问GPT6.3如何毁掉年轻人#\n“问GPT6.3如何毁掉年轻人”的思想实验给出了一套隐蔽方案：让他染上“对成为更好自己的瘾”，用战术上的勤奋掩盖战略上的懒惰，使其在看似极度上进中一事无成。",
+      "mid": "5376176509163511",
+      "uid": "7836081165",
+      "url": "https://m.weibo.cn/detail/5376176509163511",
+      "username": "做狗也在作息"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376180753536612",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376180753536612",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T00:05:29+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话创作官（张极超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:30:28 +0800 2026",
+      "excerpt": "#问GPT6.3如何毁掉年轻人#\n网友向 GPT 发起一个思想实验提问——如何在五年内让一个年轻人一事无成，并且不让他察觉，不能靠游戏、摆烂、赌博这类明显的堕落方式，方案还要看起来上进、被社会认可，回答流出后在小红书、微博快速发酵刷屏，核心金句：用战术勤奋掩盖战略懒惰。\n问GPT6.3如何毁掉年轻人",
+      "mid": "5376154704021939",
+      "uid": "7479970570",
+      "url": "https://m.weibo.cn/detail/5376154704021939",
+      "username": "豆莓礼好"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376111778728227",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376111778728227",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376187029520385",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376187029520385",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376186947732388",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376186947732388",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T00:02:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "科技博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 23:51:32 +0800 2026",
+      "excerpt": "字都挡住了，GPT6.3astra还能猜对\n#微博视频号续航计划#\n#问GPT6.3如何毁掉年轻人#\nIT九熙的微博视频",
+      "mid": "5376175104853044",
+      "uid": "5457077346",
+      "url": "https://m.weibo.cn/detail/5376175104853044",
+      "username": "IT九熙"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376181719533347",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376181719533347",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376180204341975",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376180204341975",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375652570073710",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375652570073710",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375728036351183",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375728036351183",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375209580004122",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375209580004122",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375657341356752",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375657341356752",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376186487669838",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376186487669838",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376048869149076",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376048869149076",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376178635413392",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376178635413392",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376184273602638",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376184273602638",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375576588421011",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375576588421011",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376184575591073",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376184575591073",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376163610626880",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376163610626880",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376028289797157",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376028289797157",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375287182230615",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375287182230615",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375975492948410",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375975492948410",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376177006971603",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376177006971603",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376031642878993",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376031642878993",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376184550687630",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376184550687630",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375718138579611",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375718138579611",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376168031423635",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376168031423635",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-15T00:02:14+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话粉丝钻咖（鞠婧祎超话）",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 23:46:18 +0800 2026",
+      "excerpt": "#问GPT6.3如何毁掉年轻人#\nGPT给出的核心思路\n让年轻人染上「对成为更好自己的瘾」，用战术上的勤奋掩盖战略上的懒惰，最后一事无成却浑然不觉，一共8条：\n1. 拥有远超自身能力的认知，想法远超落地能力\n2. 同时树立好几个看似正确、却难以兼顾的人生目标\n3. 沉迷制定计划，享受规划带来的满足感，迟迟不执行\n4. 凡事都要提前充分准备，永远在准备，永远不开始\n5. 盲目崇尚长期主义，回避当下要做的事\n6. 对自己要求极高，陷入内耗\n7. 每隔一段时间就出现新的“时代风口”",
+      "mid": "5376173787844023",
+      "uid": "7269028840",
+      "url": "https://m.weibo.cn/detail/5376173787844023",
+      "username": "诗愿星祎"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375433621113224",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375433621113224",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376124072231260",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376124072231260",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375660731140383",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375660731140383",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375721933638512",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375721933638512",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375254516991317",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375254516991317",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376101773741022",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376101773741022",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375614450402518",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375614450402518",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375937371963619",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375937371963619",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376137627959796",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376137627959796",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375676991408238",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375676991408238",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375948943786044",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375948943786044",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065532857243",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065532857243",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375815014418718",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375815014418718",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375659457120128",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375659457120128",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376103264817432",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376103264817432",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375675357990680",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375675357990680",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 51,
+  "source_url": "https://s.weibo.com/aisearch?q=%E9%97%AEGPT6.3%E5%A6%82%E4%BD%95%E6%AF%81%E6%8E%89%E5%B9%B4%E8%BD%BB%E4%BA%BA&Refer=weibo_aisearch&t=31"
+}
