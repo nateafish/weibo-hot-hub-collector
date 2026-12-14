@@ -1,0 +1,517 @@
+{
+  "answer_version": "2026-12-15 01:43:25.016999-4879",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 61.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 16.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 19.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T01:56:15+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T01:03:36+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话创作官（栩你渝生超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:18:02 +0800 2026",
+      "excerpt": "#吴彤拿病危通知单后暂停工作#\n听完这段还挺揪心的。吴彤坦言自己年初拿到病危通知单后，就暂停了手头工作，专心治疗休养。\n之前长期高强度连轴转，饮食不规律，血压一度飙升到 200，还因此减掉四十斤。是身体实实在在亮了红灯，才意识到不能再硬撑。\n工作再重要，也建立在健康之上。希望他好好恢复，不要再透支自己了。\nLP_happiness气泡-的微博视频",
+      "mid": "5376181772749914",
+      "uid": "5954821499",
+      "url": "https://m.weibo.cn/detail/5376181772749914",
+      "username": "LP_happiness气泡-"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-15T01:03:36+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "《明星特别任务》官方微博",
+        "verified_type": 7,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 14:09:30 +0800 2026",
+      "excerpt": "#吴彤拿病危通知单后暂停工作#\n吴彤拿到病危通知单后，选择暂停工作，先专心处理身体问题。对他来说，这不是普通的休假，而是健康已经被放到最前面，必须先停下来认真面对～\n明星特别任务的微博视频",
+      "mid": "5376028629276989",
+      "uid": "1719014980",
+      "url": "https://m.weibo.cn/detail/5376028629276989",
+      "username": "明星特别任务"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376194713223326",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376194713223326",
+      "username": "棋棋妙妙屋"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376044750343553",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376044750343553",
+      "username": "空谷幽兰的行囊"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T01:03:38+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电视剧博主 超话主持人（伟铮女儿世黄一超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:30:31 +0800 2026",
+      "excerpt": "#吴彤拿病危通知单后暂停工作#\n做为很多大爆综艺的导演，吴彤说自己在成都机场血压飙到200，被120从登机口直接接走\n回上海复查又进ICU，凌晨6点被病友拍醒说“你血压又到二百了” 吴彤拿到病危通知单后，直接拍照发给找上门的节目组，对方连电话都不敢打了。\n这条朋友圈他写的是：“没想到经历了一次病危。”配图是病情危重告知书，诊断写着高血压病3级（极高危），40岁。  ￼\n后来医生让他减40斤，他说这不是为了好看，是“活下去的需要。现在每天吃降压药、测血压血糖，每月复查。\n你不要",
+      "mid": "5376184915594956",
+      "uid": "7487829662",
+      "url": "https://m.weibo.cn/detail/5376184915594956",
+      "username": "你不要酱籽丸啦"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376203172349374",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376203172349374",
+      "username": "Jz小猫岛"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376202489463159",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376202489463159",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376199947717021",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376199947717021",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376201638282204",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376201638282204",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376199893451397",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376199893451397",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376196722296902",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376196722296902",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376195459809500",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376195459809500",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376195304621038",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376195304621038",
+      "username": "-月亮狗--"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376028852883316",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376028852883316",
+      "username": "浪里Fun娱"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:39+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话粉丝钻咖（曾舜晞超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:19:24 +0800 2026",
+      "excerpt": "#吴彤拿病危通知单后暂停工作#\n吴彤这工作狂也有被迫按下暂停键的一天……拿到病危通知书，第一反应是拍下来发给节目组，直接告诉大家别找我工作了。结果也就停了两三天，出院又继续忙着做节目。更有意思的是，他说自己躺在病床上最害怕的事，竟然是以后再也做不了综艺。只能说，工作是真爱，身体也是真的不能再硬扛了。",
+      "mid": "5376182116680753",
+      "uid": "7959104018",
+      "url": "https://m.weibo.cn/detail/5376182116680753",
+      "username": "烟火晞月"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376194557248240",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376194557248240",
+      "username": "Vksmxas睡咯"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376182285763010",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376182285763010",
+      "username": "属于星星的小王妃"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376150813809496",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376150813809496",
+      "username": "夕若然嫣"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376200925251022",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376200925251022",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376181213858034",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376181213858034",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376201759653905",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376201759653905",
+      "username": "杳曦曲冬泪"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376201738683794",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376201738683794",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375364026339048",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375364026339048",
+      "username": "娱舒服"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376200101071107",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376200101071107",
+      "username": "兔个彩虹糖n"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376126371498253",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376126371498253",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375510013018783",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375510013018783",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376189910746384",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376189910746384",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375508789330615",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375508789330615",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376201738420605",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376201738420605",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375508424164635",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375508424164635",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T01:06:04+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:45:59 +0800 2026",
+      "excerpt": "#吴彤拿病危通知单后暂停工作#\n综艺导演吴彤因突发高血压，被下达病危通知书，吴彤朋友圈：\"没想到经历了一次病危\"，曾担任《王牌对王牌》等节目导演  吴彤 导演\n甜甜圈好梦甜甜的微博视频",
+      "mid": "5376188805546996",
+      "uid": "4011864381",
+      "url": "https://m.weibo.cn/detail/5376188805546996",
+      "username": "甜甜圈好梦甜甜"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375509208499477",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375509208499477",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375531541594644",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375531541594644",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5366193057956379",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5366193057956379",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376032203083815",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376032203083815",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5360589989741036",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5360589989741036",
+      "username": "谢娜"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376197208573736",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376197208573736",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375995787875372",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375995787875372",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375265320470768",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375265320470768",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376019372707349",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376019372707349",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376093680568165",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376093680568165",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376042480961011",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376042480961011",
+      "username": "美式刚刚好"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375801403906202",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375801403906202",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376191284381840",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376191284381840",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375513385763830",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375513385763830",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376156608234008",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376156608234008",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375338324690752",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375338324690752",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375345683337964",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375345683337964",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375390914710602",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375390914710602",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 49,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E5%90%B4%E5%BD%A4%E6%8B%BF%E7%97%85%E5%8D%B1%E9%80%9A%E7%9F%A5%E5%8D%95%E5%90%8E%E6%9A%82%E5%81%9C%E5%B7%A5%E4%BD%9C%23&Refer=weibo_aisearch&t=31"
+}

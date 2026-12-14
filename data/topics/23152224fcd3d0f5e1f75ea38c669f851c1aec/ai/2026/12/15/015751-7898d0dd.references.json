@@ -1,0 +1,765 @@
+{
+  "answer_version": "2026-12-15 01:41:04.673000-8886",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 70.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 19.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 10.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 1.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T01:57:51+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:42+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:19:00 +0800 2026",
+      "excerpt": "霍震霆谈论儿媳郭晶晶时嘴角忍不住上扬，满是认可与尊重，霍震霆一句话就提高了郭晶晶的家庭地位\n崽崽没吃饭吗的微博视频",
+      "mid": "5376151818339959",
+      "uid": "5177755217",
+      "url": "https://m.weibo.cn/detail/5376151818339959",
+      "username": "崽崽没吃饭吗"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:42+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "动漫博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 23:09:28 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n2012年霍启刚与郭晶晶的婚宴上，霍震霆当众致辞称“感谢晶晶下嫁霍家”，并称她为“霍家之福”。这场婚礼在香港会展中心席开约150桌，近1800位宾客到场，规格在霍家近年婚礼中最高。\n棋棋妙妙屋的微博视频",
+      "mid": "5376164517647271",
+      "uid": "7775227074",
+      "url": "https://m.weibo.cn/detail/5376164517647271",
+      "username": "棋棋妙妙屋"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:44+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "美食博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:51:34 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n霍震霆被问及儿媳担任火炬手的感受，笑着回应“她也没有告诉我来”，这句看似抱怨的话反而透出郭晶晶在霍家无需事事报备的独立分量。\n橙子橘__的微博视频",
+      "mid": "5376160011918190",
+      "uid": "7802614770",
+      "url": "https://m.weibo.cn/detail/5376160011918190",
+      "username": "橙子橘__"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376097304707107",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376097304707107",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T01:03:42+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 23:14:53 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n这就是豪门编制媳妇的含金量呀！霍震霆一提到郭晶晶就满脸笑意，还说孙子喜欢游泳可能是郭晶晶的基因",
+      "mid": "5376165879483211",
+      "uid": "7640760393",
+      "url": "https://m.weibo.cn/detail/5376165879483211",
+      "username": "modern_柰子"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376177938368528",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376177938368528",
+      "username": "豆米不是米豆"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376199029424764",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376199029424764",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376190049158416",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376190049158416",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376177822236784",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376177822236784",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T01:07:22+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 22:51:14 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n看这张合照的顺序：长辈在最讲究、离C位最近的位置，霍启刚与霍启仁相对靠后。晚辈往后站，并非被冷落，这是这类场合的默认节奏——公开露面时，谁先谁后，本身就摆着一种秩序。这个秩序以后怎么变，本次素材给不出答案，也不该硬推。能读出来的只有一句：这一 ...\n全文",
+      "mid": "5376159929860810",
+      "uid": "7013000158",
+      "url": "https://m.weibo.cn/detail/5376159929860810",
+      "username": "Epistolarium_Zadkiel"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375639823058662",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375639823058662",
+      "username": "-_-二师兄"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375441142548277",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375441142548277",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364800056199359",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364800056199359",
+      "username": "妳的淚掉落我心間"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375694306803787",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375694306803787",
+      "username": "小动物吃瓜社"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375758908527839",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375758908527839",
+      "username": "娱小音儿"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372071334907399",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372071334907399",
+      "username": "圈内漂流瓶"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375679681269720",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375679681269720",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364811749658727",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364811749658727",
+      "username": "金蝶缀梦"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143685586921",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143685586921",
+      "username": "慧的匈奴"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364734247568676",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364734247568676",
+      "username": "九亿顶流"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375656951024418",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375656951024418",
+      "username": "中网传播"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372034248086243",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372034248086243",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375684749034106",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375684749034106",
+      "username": "HHbgubb6"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5288058205244862",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5288058205244862",
+      "username": "宋文婷1985"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5248442500645434",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5248442500645434",
+      "username": "枝下眠_"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5249910064546495",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5249910064546495",
+      "username": "娱依依"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375640465577067",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375640465577067",
+      "username": "最篮球世界"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:44+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主 数码测评师  游戏测评团成员  资深摄影师 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:06:42 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n霍启刚郭晶晶大婚，霍震霆当众致辞，坦言郭晶晶下嫁霍家是家族福气，打破豪门儿媳高攀的说法，公开给予尊重。",
+      "mid": "5376178926125314",
+      "uid": "2868370350",
+      "url": "https://m.weibo.cn/detail/5376178926125314",
+      "username": "麻六六"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375598339817646",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375598339817646",
+      "username": "千野兔纪"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155902282904",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155902282904",
+      "username": "芒果星刊"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376140028151424",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376140028151424",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375596100061198",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375596100061198",
+      "username": "必殺镜"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159919644147",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159919644147",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-15T01:06:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 22:51:17 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n这套穿法走的是减法：黑色亮片拼接丝绒无袖长裙打底，外面搭一件新中式苏绣披肩。出席别人的主场，把亮点放在细节而不是音量上，反而更耐看。你参加婚礼时会选哪种思路？",
+      "mid": "5376159942446463",
+      "uid": "3083675840",
+      "url": "https://m.weibo.cn/detail/5376159942446463",
+      "username": "爆发力绝活"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376171723984756",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376171723984756",
+      "username": "是喜欢夏天的夏天呀"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376162171721334",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376162171721334",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:44+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:04:35 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n“跳水名将郭晶晶和她的先生”\n#微博视频号续航计划#\n问了问你比我小很多的微博视频",
+      "mid": "5376178388994385",
+      "uid": "6504530594",
+      "url": "https://m.weibo.cn/detail/5376178388994385",
+      "username": "问了问你比我小很多"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159622630028",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159622630028",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375576006726206",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375576006726206",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375097999458736",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375097999458736",
+      "username": "橹穆顏女"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376038471467121",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376038471467121",
+      "username": "高碧瑶"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374961657055209",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374961657055209",
+      "username": "-璐璐不是鹿鹿"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372025389713627",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372025389713627",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371762587207805",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371762587207805",
+      "username": "软糯葡萄干"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371952372125327",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371952372125327",
+      "username": "天空征服者"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374140878162471",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374140878162471",
+      "username": "月眠初記_"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372404950107258",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372404950107258",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372661012104046",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372661012104046",
+      "username": "Myuniverse-X"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373078798336797",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373078798336797",
+      "username": "拾旻纪"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370501749015686",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370501749015686",
+      "username": "优佳80"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364735836948794",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364735836948794",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5364822099099721",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5364822099099721",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376060896051713",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376060896051713",
+      "username": "爱吃蛋糕不会胖"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065313705103",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065313705103",
+      "username": "波胖波帅啵啵啵球"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375768945232801",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375768945232801",
+      "username": "一份篮球"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370554972636445",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370554972636445",
+      "username": "钴噜球"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376194428010856",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376194428010856",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-15T01:07:22+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 22:51:15 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n大家爱看“家庭地位”这类叙事，多半不是因为关心婚礼本身，而是因为它像一套可以代入的秩序故事：谁站中间，谁往后退，谁替谁接酒杯。这场婚礼被确认的细节就那么几个——霍震霆离C位最近，霍启刚与霍启仁相对靠后，郭晶晶侧身为新人留位、在霍启刚讲话时站在 ...\n全文",
+      "mid": "5376159933794462",
+      "uid": "6357580507",
+      "url": "https://m.weibo.cn/detail/5376159933794462",
+      "username": "看球使我快乐"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-15T01:07:22+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体坛杂货铺官方微博",
+        "verified_type": 7,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Mon Dec 14 22:51:08 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n参与这场讨论时可以先分清两类内容：一类是物料库新闻里的描述，比如合照位置、着装、接酒杯的动作；另一类是评论，比如各种关于“家庭地位”的判断。话题页两条讨论正文完全相同，都缺少原始出处，暂时只能算评论。相关视频的配文为：沉稳大气，气场自洽，是 ...\n全文",
+      "mid": "5376159902859850",
+      "uid": "6068931090",
+      "url": "https://m.weibo.cn/detail/5376159902859850",
+      "username": "体坛杂货铺"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T01:03:42+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "体育博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 23:09:27 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n郭晶晶真的是豪门清流！出门低调，很少带保镖。给孩子买衣服只求舒服好穿，不追名牌。夫妻俩更看重教养，精神富养才最重要。\n#微博视频号续航计划#\n#微博视频精选大赏#\n快乐de小兔兔的微博视频",
+      "mid": "5376164514500704",
+      "uid": "6260740664",
+      "url": "https://m.weibo.cn/detail/5376164514500704",
+      "username": "快乐de小兔兔"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T01:07:22+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Mon Dec 14 22:51:10 +0800 2026",
+      "excerpt": "#霍震霆一句话就提高了郭晶晶的家庭地位#\n很多人把她的位置归功于一句流传很广的话，可这句话在这次讨论里连时间、场合、出处都没有，两条讨论的正文还一字不差。换个方向看更站得住：她做运动员那几年自己攒下的东西，是谁也拿不走的部分；公开场合那份稳，也是那时候练出来的。与其说她靠一句话抬了 ...\n全文",
+      "mid": "5376159912300116",
+      "uid": "6357580447",
+      "url": "https://m.weibo.cn/detail/5376159912300116",
+      "username": "体育圈bot"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376180998111737",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376180998111737",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143477965941",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143477965941",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T01:03:44+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "母婴育儿博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 23:51:01 +0800 2026",
+      "excerpt": "霍家第三代主母郭晶晶不仅是手握世界冠军的跳水女王，更在退役后考取裁判证为国争光，一路助力霍启刚事业腾飞。公公霍震霆提及时满眼都是骄傲与认可，小叔子霍启山也视其为榜样。真正的豪门贵妇靠的是格局与硬核实力！\n#霍震霆一句话就提高了郭晶晶的家庭地位#\n本本数数的微博视频",
+      "mid": "5376174975091932",
+      "uid": "2057642764",
+      "url": "https://m.weibo.cn/detail/5376174975091932",
+      "username": "本本数数"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376169685287081",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376169685287081",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376174073053250",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376174073053250",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376180559544604",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376180559544604",
+      "username": "妹塑制"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159984391323",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159984391323",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376111533887766",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376111533887766",
+      "username": "小舟学妹"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 69,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E9%9C%8D%E9%9C%87%E9%9C%86%E4%B8%80%E5%8F%A5%E8%AF%9D%E5%B0%B1%E6%8F%90%E9%AB%98%E4%BA%86%E9%83%AD%E6%99%B6%E6%99%B6%E7%9A%84%E5%AE%B6%E5%BA%AD%E5%9C%B0%E4%BD%8D%23&Refer=weibo_aisearch&t=31"
+}
