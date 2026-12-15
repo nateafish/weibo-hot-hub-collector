@@ -1,0 +1,184 @@
+{
+  "answer_version": "2026-12-15 08:51:33.658999-5492",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 13.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 87.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T09:00:22+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T08:04:26+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "《北京日报》官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 05:43:26 +0800 2026",
+      "excerpt": "#高市早苗对国民冷脸对美国热脸#\n【\n#高市早苗上演经典变脸#\n】\n#日本主流媒体沉默了#\n当地时间13日晚，日本首相高市早苗抵达美国迈阿密。日本首相官邸发布的视频显示，现场没有红毯，也没有美国政府高级官员迎接。不过，高市仍摆出标志性的笑容，独自走下舷梯，连续“6鞠躬”后乘车离开。就在高市启程赴美之际，日本国内多个城市举行反战抗议活动。耐人寻味的是，无论是对冷清的迈阿密机场，还是对国内人潮涌动的抗议，日本主流媒体竟然都保持了总体的沉默。\n日本青年反战组织“我们要自己的未来”1",
+      "mid": "5376263663386721",
+      "uid": "1893892941",
+      "url": "https://m.weibo.cn/detail/5376263663386721",
+      "username": "北京日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375998544841625",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375998544841625",
+      "username": "齐鲁晚报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376309790510257",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376309790510257",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376306061770767",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376306061770767",
+      "username": "大众新闻-大众日报"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376086645145653",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376086645145653",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T08:04:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "长安街知事官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 06:22:11 +0800 2026",
+      "excerpt": "【\n#高市早苗上演经典变脸#\n】\n#高市早苗对国民冷脸对美国热脸#\n#日本主流媒体沉默了#\n当地时间13日晚，日本首相高市早苗抵达美国迈阿密。虽然现场冷清，既无红毯也没美方高官迎接，高市仍摆出标志性的笑容，下飞机以连续“6鞠躬”问候。高市从日本出发时，东京等地正爆发大规模反战抗议示威。在高市政府大幅提升防卫预算、在北海道部署远程导弹并加快修订“安保三文件”等一系列动作下，日本民众担忧和不满日增。微妙的是，无论是冷清的迈阿密机场，还是日本国内人潮涌动的抗议，日本主流媒体都不约而",
+      "mid": "5376273414881975",
+      "uid": "1697601814",
+      "url": "https://m.weibo.cn/detail/5376273414881975",
+      "username": "长安街知事"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376306823038620",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376306823038620",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5254021873141660",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5254021873141660",
+      "username": "北京日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5234070865056715",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5234070865056715",
+      "username": "央视网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5367359130307070",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5367359130307070",
+      "username": "央视军事"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5362277227430305",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5362277227430305",
+      "username": "中国新闻网"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5367365183476785",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5367365183476785",
+      "username": "财联社CC新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5346059321606596",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5346059321606596",
+      "username": "直新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5282174070163972",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5282174070163972",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372853081342228",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372853081342228",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 15,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%AF%B9%E5%9B%BD%E6%B0%91%E5%86%B7%E8%84%B8%E5%AF%B9%E7%BE%8E%E5%9B%BD%E7%83%AD%E8%84%B8%23&Refer=weibo_aisearch&t=31"
+}

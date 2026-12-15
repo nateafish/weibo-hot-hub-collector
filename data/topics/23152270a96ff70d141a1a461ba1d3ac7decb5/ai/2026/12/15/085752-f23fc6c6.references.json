@@ -1,0 +1,740 @@
+{
+  "answer_version": "2026-12-15 08:48:04.147000-6358",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 80.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 4.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 6.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 10.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T08:57:52+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T08:00:33+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "中央广播电视总台",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 18:30:01 +0800 2026",
+      "excerpt": "【\n#买车买首饰消费税新规来了#\n#消费税从工厂挪到商场#\n】买车、买首饰、过年放烟花这些跟咱们生活挨得挺近的事，要迎来一项税收政策变化！\n2027年1月1日起，部分消费税将进行调整。小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石，征税环节从生产、进口环节后移至零售环节。\n这跟咱们日常生活有啥关系？拿关注度最高的小汽车给大家算笔账。\n首先，一般的纯电车本来就不缴纳消费税，不受此次调整影响；政策调整的主要是燃油及插电式混合动力乘用车。需要缴纳的税额以前是出厂价乘以税率，现在变成了",
+      "mid": "5376094190700273",
+      "uid": "2258727970",
+      "url": "https://m.weibo.cn/detail/5376094190700273",
+      "username": "央视财经"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376124769010589",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376124769010589",
+      "username": "游叔"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:11:00+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:46:27 +0800 2026",
+      "excerpt": "2027年才落地的消费税新规，这几天突然刷屏。大家最关心的其实是两件事：买首饰是不是真便宜了，买车会不会变相涨价。\n这次改革的核心逻辑是“征收环节后移”。以前珠宝玉石在生产端交10%的税，现在改到零售端交5%，税率直接腰斩。这对想买翡翠、玉石的朋友是个实打实的利好，终端价格有了下调空间。 ...\n全文",
+      "mid": "5376143630795174",
+      "uid": "2242895384",
+      "url": "https://m.weibo.cn/detail/5376143630795174",
+      "username": "茶I团团"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:00:33+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "数码博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:34:01 +0800 2026",
+      "excerpt": "我来简单总结一下吧：大家买厂商报价低于101.7万的新能源车的，可以完全不用看，因为对你一点影响也没有\n#买车买首饰消费税新规来了#\n#科技新一分析汽车消费税#",
+      "mid": "5376140497916229",
+      "uid": "2827386331",
+      "url": "https://m.weibo.cn/detail/5376140497916229",
+      "username": "科技新一"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376089375380618",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376089375380618",
+      "username": "黑夜之睛滚雪球"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376097618495146",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376097618495146",
+      "username": "花叔"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376309870200562",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376309870200562",
+      "username": "西藏网络辟谣"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376299122295029",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376299122295029",
+      "username": "孙大诚"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376309729693300",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376309729693300",
+      "username": "小柒吖L"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376308973668603",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376308973668603",
+      "username": "顺美qq579"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376308965280906",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376308965280906",
+      "username": "菏泽定陶区法院"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056659809147",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056659809147",
+      "username": "新华社"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376070926731144",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376070926731144",
+      "username": "刘掌柜深圳"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376067833694388",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376067833694388",
+      "username": "孙少军09"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376085433779485",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376085433779485",
+      "username": "霜叶"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376138061021559",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376138061021559",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376152555490165",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376152555490165",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376057353699512",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376057353699512",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376135219383046",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376135219383046",
+      "username": "萌虎鲸"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376064186483895",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376064186483895",
+      "username": "慕有枝613"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376057610077617",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376057610077617",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376071790233992",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376071790233992",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065763543122",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065763543122",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376128309003654",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376128309003654",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376077954550092",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376077954550092",
+      "username": "交易者简放"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376073522745464",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376073522745464",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376147434507977",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376147434507977",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:00:33+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "MissCar创始人 汽车博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:23:49 +0800 2026",
+      "excerpt": "#买车买首饰消费税新规来了#\n不懂就问 啥意思",
+      "mid": "5376153030495949",
+      "uid": "5788900304",
+      "url": "https://m.weibo.cn/detail/5376153030495949",
+      "username": "刘道静ssr"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376092909081165",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376092909081165",
+      "username": "孙婧玮_Amber"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376080282129302",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376080282129302",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376086550773785",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376086550773785",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376122080723926",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376122080723926",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376090319358771",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376090319358771",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376152713826594",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376152713826594",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376123452000575",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376123452000575",
+      "username": "或许兔是天使"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376060103592914",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376060103592914",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376077225529408",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376077225529408",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376085913241603",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376085913241603",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376141361940160",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376141361940160",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T08:06:47+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "数码博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 07:44:15 +0800 2026",
+      "excerpt": "#买车买首饰消费税新规来了#\n说白了，买车的消费税是针对100万以上的豪车。如果买的车是50万或60万，没有消费税。\n同样，买首饰也是这样，主要是对买大额首饰，至少也是百万级别的人才会收消费税。如果买条几万块钱的项链，或者是戒指，也没有消费税，大家不用担心。",
+      "mid": "5376294067897621",
+      "uid": "1157539917",
+      "url": "https://m.weibo.cn/detail/5376294067897621",
+      "username": "贾敬华"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376302476953559",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376302476953559",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376092006777037",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376092006777037",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376104718403512",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376104718403512",
+      "username": "基金致富之路"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T08:13:39+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 01:22:56 +0800 2026",
+      "excerpt": "#买车买首饰消费税新规来了#\n消费问题病根子出在税制结构问题，这儿税收\n以生产税为主，导致的结果是税收主要由企业\n承担，不利于调节分配和促进经济增长。\n国民收入循环分为生产、再分配、使用和积累\n四个环节，税制结构也相应分为生产税、所得\n税、消费税和财产税四大类。\n越接近国民收入循环的下 ...\n全文",
+      "mid": "5376198106416495",
+      "uid": "7875973558",
+      "url": "https://m.weibo.cn/detail/5376198106416495",
+      "username": "花影恨月光_"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376062151460817",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376062151460817",
+      "username": "21世纪经济报道"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:17:58+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "投资内容创作者 财经观察官 超话主持人（蚂蚁财富超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:12:05 +0800 2026",
+      "excerpt": "#调整消费税#\n#买车买首饰消费税新规来了#\n12月14日消费税新规官宣！明年起，5大品目征收环节后移，虽然税率没涨，但计税基数变了。\n很多老板一看“消费税”就慌，是不是买东西要涨价了？是不是我要多交钱了？\n别急，看完这条视频你就全明白了\n。\n老许的投资笔记的微博视频",
+      "mid": "5376134982402292",
+      "uid": "8395465727",
+      "url": "https://m.weibo.cn/detail/5376134982402292",
+      "username": "老许的投资笔记"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:05:34+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博2026年度最具影响大V 电竞博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 21:53:02 +0800 2026",
+      "excerpt": "看了下消费税新规。\n明年起汽车、摩托车、游艇、珠宝玉石等不再是工厂出厂时交税，改成卖给你的时候由门店交。\n以前大部分这类商品，出厂的时候就交税，会算进成本里，最后算在售价里卖给你，钱大多归中央。\n好处是工厂少好收，坏处是税收就落在工厂那，消费多的城市拿不到这笔钱。\n感觉还是刺激消费的举措。\n让各地政府更愿意去做消费市场。\n对个人而言，没什么影响。\n#买车买首饰消费税新规来了#",
+      "mid": "5376145283089026",
+      "uid": "5386924056",
+      "url": "https://m.weibo.cn/detail/5376145283089026",
+      "username": "王玮晨"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376115629883703",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376115629883703",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376125626751497",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376125626751497",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376068882008350",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376068882008350",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T08:10:13+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "萌宠博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 06:59:40 +0800 2026",
+      "excerpt": "网友养宠物的天花板又被抬高了\n#萌宠#\n#买车买首饰消费税新规来了#\nCSF凯2024的微博视频",
+      "mid": "5376282846299407",
+      "uid": "6064509025",
+      "url": "https://m.weibo.cn/detail/5376282846299407",
+      "username": "CSF凯2024"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376299384440703",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376299384440703",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376299361373027",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376299361373027",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376141070174262",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376141070174262",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155188469000",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155188469000",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376148450054214",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376148450054214",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376139268984051",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376139268984051",
+      "username": "说车的小辣"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376100835531936",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376100835531936",
+      "username": "赵璞"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155357020332",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155357020332",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376142900462442",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376142900462442",
+      "username": "小白爱基金"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376120822433940",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376120822433940",
+      "username": "陈震同学"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376120725966350",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376120725966350",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376123764474705",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376123764474705",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376141193123281",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376141193123281",
+      "username": "车百万Chovy"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T08:11:44+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "美食博主 微博原创视频博主 微博VLOG博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 06:28:02 +0800 2026",
+      "excerpt": "#买车买首饰消费税新规来了#\n#秒懂热点就用智搜#\n明年起，买车、买首饰的消费税改到零售端，销售方缴税，咱们消费者不用自己申报，买的时候还是含税价。\n补充一点，这不只是换个收税位置，也是财税改革的一步，让税源跟着消费走，地方更重视消费环境，后续配套还会稳步推进。\n珠宝统一 5%，原来 10%  ...\n全文",
+      "mid": "5376274885509364",
+      "uid": "1853811981",
+      "url": "https://m.weibo.cn/detail/5376274885509364",
+      "username": "思坊菜AND思坊瑜伽"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376069146511059",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376069146511059",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376096457458380",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376096457458380",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376148693322830",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376148693322830",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376057998051880",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376057998051880",
+      "username": "骑牛看周期"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 69,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E4%B9%B0%E8%BD%A6%E4%B9%B0%E9%A6%96%E9%A5%B0%E6%B6%88%E8%B4%B9%E7%A8%8E%E6%96%B0%E8%A7%84%E6%9D%A5%E4%BA%86%23&Refer=weibo_aisearch&t=31"
+}
