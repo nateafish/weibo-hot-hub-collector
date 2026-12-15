@@ -1,0 +1,430 @@
+{
+  "answer_version": "2026-12-15 07:43:53.611000-1495",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 46.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 19.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 32.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 3.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T07:59:40+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T07:02:57+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博知名博主 搞笑幽默博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 14:12:57 +0800 2026",
+      "excerpt": "当人类幼崽从一岁后开始训练记忆力，我终于知道我的记性为什么差了。因为小时候我一看什么，我妈就说别看了，快走\n#梗王请就位#\n#生活笑料撞满怀#\n我和基友的日常的微博视频",
+      "mid": "5376029497756481",
+      "uid": "1799473445",
+      "url": "https://m.weibo.cn/detail/5376029497756481",
+      "username": "我和基友的日常"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376291669016715",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376291669016715",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376287990613647",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376287990613647",
+      "username": "清恣271199"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T07:02:59+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 06:43:25 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n万事皆有利弊，甭说记忆力并非三岁前训练结果，就是能够训练也未必全是好事，所以大家要避免盲目模仿。过度强调记住、答对和比较，很多时候会挤占自由玩耍、探索、情绪体验及安全依恋形成的空间，也容易让孩子把“表现好”与“被认可”绑在一起。\n我们真正值得保护的，不是把孩子练得记得更多，而是稳定回应、自由探索、语言互动、规律作息和允许犯错。记忆可以在生活中自然发展，不应成为三岁前必须完成的任务。\n家庭教育\n#生活手记#",
+      "mid": "5376278757902320",
+      "uid": "7831126657",
+      "url": "https://m.weibo.cn/detail/5376278757902320",
+      "username": "心启点心理"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T07:03:09+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 04:01:29 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n看到这个话题，家长可能会好奇：宝宝的记忆力，需要从小专门训练吗？🧸\n“过目不忘”不是每个孩子都要达到的成长目标，也不能保证通过某种训练实现。比起反复考孩子记住了多少，更重要的是在日常互动中，陪他探索、表达和玩耍。\n📖 一起看绘本。让孩子挑喜欢的书，指着图片聊聊：“小狗在做什么？”孩子可以用语言、动作或指一指来回应，不必要求背下整个故事。\n🎵 唱歌、玩游戏。唱熟悉的儿歌，停下来等孩子接一句；也可以一起找找书里或家中相同的物品。根据年龄和兴趣",
+      "mid": "5376238006829617",
+      "uid": "3446267380",
+      "url": "https://m.weibo.cn/detail/5376238006829617",
+      "username": "提子蘸辣椒"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T07:03:09+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 02:52:49 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n我咋不信呢，先来一千个孩子测试过再说吧",
+      "mid": "5376220724461843",
+      "uid": "8285490577",
+      "url": "https://m.weibo.cn/detail/5376220724461843",
+      "username": "脸桃绞肉机"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376183285842052",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376183285842052",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375634152882896",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375634152882896",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369287741015507",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369287741015507",
+      "username": "爹咪请做"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5368909521749778",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5368909521749778",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5153205927546172",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5153205927546172",
+      "username": "生命时报"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5147312863838877",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5147312863838877",
+      "username": "江氏小盗龙"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4748669314403195",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4748669314403195",
+      "username": "蓓蓓有点甜_"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745835000893515",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745835000893515",
+      "username": "Fuanns"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5228111597930161",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5228111597930161",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745508579184492",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745508579184492",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4903439404893518",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4903439404893518",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4744657542318578",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4744657542318578",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4745467206567727",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4745467206567727",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4746918728830749",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4746918728830749",
+      "username": "桃桃酱lll"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5088349813476733",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5088349813476733",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5188442846662795",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5188442846662795",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4767363163752896",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4767363163752896",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:03:05+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "超话小主持人（出国留学超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 06:31:25 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n热搜里的“过目不忘”说法先别急着当成普遍规律。对正在备考的我们来说，比追求一遍记住更实用的，是给自己多几次提取记忆的机会。📚\n试试这样复习：\n📝 学完一小节，合上书写出几个关键词，再对照笔记找遗漏。\n🗓️ 过一段时间再自测，没想起来的内容重新梳理，不必从头反复抄。\n🧩 把知识点放进题目或实际场景，用自己的话解释它怎么用。\n记不住不等于不适合学习，找到卡点、调整方法，比跟别人的记忆速度较劲更重要。你复习时最容易卡在哪一步？💬\n#大学生喜爱内",
+      "mid": "5376275738527331",
+      "uid": "7998904238",
+      "url": "https://m.weibo.cn/detail/5376275738527331",
+      "username": "好学小虫儿"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:03:01+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 03:31:43 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n看到这样的说法，家长难免心动，也可能担心：是不是没早点练就落后了？先别急着把“过目不忘”当成成长目标。🌱\n孩子的成长各有节奏，游戏不必变成一场记忆力考试。联合国儿童基金会介绍过适合一岁左右孩子的互动：把安全的玩具藏在毯子下，陪孩子一起找；也可以回应孩子指着的东西，和他们聊聊那是什么。\n这些小游戏的意义，不是承诺几年后达到某种能力，而是在安全、轻松的相处中，陪孩子探索世界。孩子没兴趣或累了，就停下来；对发育有担忧，也可以咨询专业医生。\n比起",
+      "mid": "5376230515278286",
+      "uid": "5096393191",
+      "url": "https://m.weibo.cn/detail/5376230515278286",
+      "username": "浅漾财芽"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:03:07+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "科技博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 06:11:39 +0800 2026",
+      "excerpt": "#人类幼崽一岁练记忆力三岁过目不忘#\n宝宝能记住一件玩具，是不是意味着练一练就能“过目不忘”？🧠\n先别急着给孩子设目标。婴幼儿确实能形成记忆，但一次表现出色，不等于任何内容看一遍都能永久记住。\n💡记忆有点像整理照片：看到、留下印象和很久以后还能找出来，是不同环节。能认出熟悉的图片，不代表多年后还能讲出当时发生的事。\n① 婴儿也会记东西吗？《科学》期刊一项研究观察了26名约4个月至2岁的婴幼儿：看新图片时的海马体活动，与之后基于记忆的注视行为有关；一岁以上儿童的相关信号更明显。",
+      "mid": "5376270764344488",
+      "uid": "7959796782",
+      "url": "https://m.weibo.cn/detail/5376270764344488",
+      "username": "沧海一虫虫"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375694427129639",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375694427129639",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372767423694819",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372767423694819",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5361992913129608",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5361992913129608",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5369968348627080",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5369968348627080",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5365439788221373",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5365439788221373",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5365120110953223",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5365120110953223",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "黄V",
+        "observed_at": "2026-12-15T07:03:03+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "运动博主",
+        "verified_type": 0,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Tue Dec 15 02:32:01 +0800 2026",
+      "excerpt": "看到别人的孩子记得快，家长很容易着急：是不是自己陪练得不够？\n#人类幼崽一岁练记忆力三岁过目不忘#\n热搜里的“过目不忘”让人好奇，但个体表现不能当成每个孩子的成长指标，也不能证明某种训练有同样效果。\n我的观点：别把陪伴变成随时抽查。孩子记不住，不代表家长就该加码；会背多少，也不是衡量一次玩耍值不值的标准。\n国家卫健委《婴幼儿早期发展服务指南》提到，回应孩子的表情、动作和声音，一起交流、阅读、玩耍，都是日常养育中的互动。\n不妨跟着孩子的兴趣玩一会儿，累了就停，别急着考出一个结果",
+      "mid": "5376215489708719",
+      "uid": "7399562156",
+      "url": "https://m.weibo.cn/detail/5376215489708719",
+      "username": "怎么才能睡个安稳觉"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5350452277282981",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5350452277282981",
+      "username": "Triple_Six_"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375273937404655",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375273937404655",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373174011135591",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373174011135591",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5337634006107439",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5337634006107439",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 37,
+  "source_url": "https://s.weibo.com/aisearch?q=%E4%BA%BA%E7%B1%BB%E5%B9%BC%E5%B4%BD%E4%B8%80%E5%B2%81%E7%BB%83%E8%AE%B0%E5%BF%86%E5%8A%9B%E4%B8%89%E5%B2%81%E8%BF%87%E7%9B%AE%E4%B8%8D%E5%BF%98&Refer=weibo_aisearch&t=31"
+}

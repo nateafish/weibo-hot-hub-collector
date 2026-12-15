@@ -1,0 +1,481 @@
+{
+  "answer_version": "2026-12-15 07:54:13.601999-7337",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 57.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 9.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 32.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 2.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T08:00:00+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T07:03:58+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 22:23:24 +0800 2026",
+      "excerpt": "谁能懂胡先煦王安宇黄景瑜同框含金量\n身高差和体型差好养眼\n友谊久久\n#胡先煦王安宇黄景瑜身高差#\n#胡先煦王安宇黄景瑜体型差#",
+      "mid": "5376152925375425",
+      "uid": "5816541819",
+      "url": "https://m.weibo.cn/detail/5376152925375425",
+      "username": "铁酱酱酱酱"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T07:03:58+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "演员",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 14:47:37 +0800 2026",
+      "excerpt": "不管是胡先煦还是胡涂涂，高光也好低光也不赖😎愿我们永远拥有对世界的好奇和出发的勇气！\n朋友们，明年见👋\n#现在就出发#",
+      "mid": "5376038223742382",
+      "uid": "1603281101",
+      "url": "https://m.weibo.cn/detail/5376038223742382",
+      "username": "演员胡先煦"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376065700630147",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376065700630147",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T07:04:00+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "壹加壹签约演员",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Dec 14 14:56:45 +0800 2026",
+      "excerpt": "#现发4收官宴#\n我啊，在这儿从来不当是上班，就是跟着大伙儿，痛痛快快玩了一路。快乐分你们一半，好席不散，下一程，早点再见咯。✌\n#现在就出发#",
+      "mid": "5376040522223017",
+      "uid": "2761630725",
+      "url": "https://m.weibo.cn/detail/5376040522223017",
+      "username": "王安宇buss"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376288843896643",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376288843896643",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376284557576616",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376284557576616",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375772449574272",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375772449574272",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372889567596470",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372889567596470",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372869279227611",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372869279227611",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372803996188798",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372803996188798",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372074689561418",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372074689561418",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372057652822054",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372057652822054",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372026007324352",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372026007324352",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372025658147567",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372025658147567",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372025369790531",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372025369790531",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372024282678846",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372024282678846",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372023883698093",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372023883698093",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372022011988546",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372022011988546",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372015236352256",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372015236352256",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370636899979214",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370636899979214",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370568287456033",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370568287456033",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376178115577011",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376178115577011",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372023421275551",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372023421275551",
+      "username": "芙狄丝"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376150290307113",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376150290307113",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376279161078746",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376279161078746",
+      "username": "乡下读书人的尘境心影录"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376251930083612",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376251930083612",
+      "username": "陈哓"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376268514100724",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376268514100724",
+      "username": "不是这都没人说吗"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:04:02+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 02:31:28 +0800 2026",
+      "excerpt": "#胡先煦王安宇黄景瑜身高差#\n三人同框的身高差引发讨论，熟悉的综艺搭档又被大家想起来了📺\n据新浪娱乐介绍，胡先煦、王安宇和黄景瑜都是《现在就出发4》的常驻嘉宾。至于具体相差多少，网络说法不一，单凭镜头画面也很难准确判断。\n比起猜厘米数，你最喜欢他们在节目里的哪个互动瞬间？💬\n参考：\n网页链接\n配图为AI生成的综艺概念插画，非节目现场。",
+      "mid": "5376215353393955",
+      "uid": "7330245646",
+      "url": "https://m.weibo.cn/detail/5376215353393955",
+      "username": "猫猫酱吃鱼"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:04:03+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 00:51:47 +0800 2026",
+      "excerpt": "#胡先煦王安宇黄景瑜身高差#\n三个人187、183、178往那一站，是台阶；闹起来又是另一种三节棍——小胡时而聪明时而脑子下线，老王哥一本正经的胡说，黄sir一脸认真地搅局。身高差九公分，笑点是零差距。\n#微博视频号续航计划#\n风屿六月的微博视频",
+      "mid": "5376190265165711",
+      "uid": "9050281638",
+      "url": "https://m.weibo.cn/detail/5376190265165711",
+      "username": "风屿六月"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T07:04:00+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 04:05:52 +0800 2026",
+      "excerpt": "#胡先煦王安宇黄景瑜身高差#\n同框先看见身高差，追综艺却容易记住相处方式。三人在《现在就出发》里一起玩游戏、接梗，熟人之间的一来一回，比静态合照更有意思。你追综艺更爱看游戏还是聊天？（配图为观看场景示意）",
+      "mid": "5376239107834424",
+      "uid": "7982166699",
+      "url": "https://m.weibo.cn/detail/5376239107834424",
+      "username": "慕娱芯子"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376252189868228",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376252189868228",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376281550259331",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376281550259331",
+      "username": "雪莉赏花品茶"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376198966509808",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376198966509808",
+      "username": "訢諫CL"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376235855151425",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376235855151425",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374220156799154",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374220156799154",
+      "username": "OnlyLady女人志"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376182888959068",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376182888959068",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5348748068651426",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5348748068651426",
+      "username": "十八楼表情包"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375769690770443",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375769690770443",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372042440610125",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372042440610125",
+      "username": "香瓜西瓜大冬瓜"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371570170363937",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371570170363937",
+      "username": "晓安梓"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372509568370149",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372509568370149",
+      "username": "春笺叙"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5372088666030182",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5372088666030182",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5352543219877734",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5352543219877734",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5351091776523494",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5351091776523494",
+      "username": "呤洱"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 44,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E8%83%A1%E5%85%88%E7%85%A6%E7%8E%8B%E5%AE%89%E5%AE%87%E9%BB%84%E6%99%AF%E7%91%9C%E8%BA%AB%E9%AB%98%E5%B7%AE%23&Refer=weibo_aisearch&t=31"
+}
