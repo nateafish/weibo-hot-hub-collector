@@ -1,0 +1,292 @@
+{
+  "answer_version": "2026-12-15 09:30:28.220000-4276",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 100.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T09:53:31+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:00:41+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "央视国际网络有限公司",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Mon Dec 14 18:00:02 +0800 2026",
+      "excerpt": "【\n#专家解读G20迈阿密峰会#\n】\n#中国经验助力能源转型与新兴产业合作#\n14日至15日，二十国集团领导人第二十一次峰会在美国迈阿密举行。专家表示，当前世界经济复苏步履维艰，国际社会普遍期待G20各方为促进世界增长注入动力；同时，国际社会也期待中国能在能源安全、新兴产业、全球供应链稳定等方面继续发挥重要作用。专家表示，中国是G20成员中最大的发展中国家。国际社会普遍期待，中国能继续在促进全球经济增长和繁荣方面，发挥重要作用。\n央视网的微博视频",
+      "mid": "5376086647243902",
+      "uid": "3266943013",
+      "url": "https://m.weibo.cn/detail/5376086647243902",
+      "username": "央视网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376317400812047",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376317400812047",
+      "username": "热度新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376314192169615",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376314192169615",
+      "username": "中国蓝新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375569727849912",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375569727849912",
+      "username": "人民日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376032918211490",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376032918211490",
+      "username": "看看新闻Knews"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375996052373560",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375996052373560",
+      "username": "中国日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375754451814760",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375754451814760",
+      "username": "中国青年报"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:00:49+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "新安晚报大皖新闻官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 07:45:27 +0800 2026",
+      "excerpt": "【\n#外媒带深圳APEC背包上G20峰会#\n】当地时间12月14日凌晨，在美国迈阿密的G20峰会现场，来自数十个国家的记者一起接受安检。在外国记者的背上，来自2022年北京冬奥会和2026年深圳APEC的两只媒体包同框了。（人民日报）\n#G20迈阿密峰会开幕#\n#专家解读G20迈阿密峰会#\n北京日报的微博视频",
+      "mid": "5376294369624273",
+      "uid": "1751714412",
+      "url": "https://m.weibo.cn/detail/5376294369624273",
+      "username": "大皖新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376092754153348",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376092754153348",
+      "username": "中国新闻网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375696545514146",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375696545514146",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375694202997567",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375694202997567",
+      "username": "新华社"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375066724630993",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375066724630993",
+      "username": "中国新闻网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375066879560558",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375066879560558",
+      "username": "中国新闻网"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375225973702925",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375225973702925",
+      "username": "中国日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375044701129616",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375044701129616",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376278761047906",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376278761047906",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375802097008757",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375802097008757",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:00:41+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "台州晚报官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 08:13:44 +0800 2026",
+      "excerpt": "【\n#特朗普为各国领导人准备专属礼物#\n】特朗普送给每位G20领导人的“东道主礼物”曝光：千万别落下，不然可能被记者拿走。\n#G20迈阿密峰会合影#\n#专家解读G20迈阿密峰会#\n（中国新闻社）\n北京时间的微博视频",
+      "mid": "5376301485525006",
+      "uid": "1941424392",
+      "url": "https://m.weibo.cn/detail/5376301485525006",
+      "username": "台州晚报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375687259330145",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375687259330145",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376291282097035",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376291282097035",
+      "username": "新华社"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376242635505753",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376242635505753",
+      "username": "人民日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376188974891568",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376188974891568",
+      "username": "新华社"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376216651531033",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376216651531033",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375829781774658",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375829781774658",
+      "username": "人民日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375954392189106",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375954392189106",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376156553446811",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376156553446811",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 26,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E4%B8%93%E5%AE%B6%E8%A7%A3%E8%AF%BBG20%E8%BF%88%E9%98%BF%E5%AF%86%E5%B3%B0%E4%BC%9A%23&Refer=weibo_aisearch&t=31"
+}

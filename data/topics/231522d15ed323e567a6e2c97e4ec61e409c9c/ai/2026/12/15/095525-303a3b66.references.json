@@ -1,0 +1,596 @@
+{
+  "answer_version": "2026-12-15 09:44:06.407000-3436",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 78.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 14.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 5.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 3.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T09:55:25+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:04:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "安徽日报元新闻官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 07:53:15 +0800 2026",
+      "excerpt": "【\n#DeepSeek新模型发布价格不变#\n】12月14日，DeepSeek官网消息，DeepSeekV4.1Flash通过英伟达和昇腾950DT联合训练，现已迭代至最新版本DeepSeek-V4.1-Flash-1214，官方网页端、APP与API模型已同步变更为新模型。API调用方式与价格保持不变，仍使用deepseek-flash即可访问最新模型。（财联社）\n@元新闻",
+      "mid": "5376296337277038",
+      "uid": "7888149335",
+      "url": "https://m.weibo.cn/detail/5376296337277038",
+      "username": "元新闻"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376211586646989",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376211586646989",
+      "username": "宝玉xp"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T09:06:35+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "数码博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 08:12:03 +0800 2026",
+      "excerpt": "#DeepSeek正式发布新模型#\nV4.1-Flash-1214｜异构算力协同，CUA 自主代理进化，并行调度，让 AI 从对话走向自主执行。\n算力交融，Agent 自主，生产力再跃迁。\n咱就说这自主干活的AI，是不是越来越好用。\n#DeepSeek成本仅GPT零头#\n# DeepSeek新模型发布价格不变#",
+      "mid": "5376301062163209",
+      "uid": "6411646074",
+      "url": "https://m.weibo.cn/detail/5376301062163209",
+      "username": "科技杰克"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376171586094131",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376171586094131",
+      "username": "M_喵小彤"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376158634083219",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376158634083219",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376161534183668",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376161534183668",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373912042704210",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373912042704210",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5301673494841305",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5301673494841305",
+      "username": "文欧价值"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5331537004593821",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5331537004593821",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5302239295963981",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5302239295963981",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5341138177230768",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5341138177230768",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5355816686195971",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5355816686195971",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376120279012068",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376120279012068",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376123074250084",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376123074250084",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376146866705363",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376146866705363",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376176282671111",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376176282671111",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376149149455927",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376149149455927",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376144225603033",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376144225603033",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T09:04:31+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 08:36:20 +0800 2026",
+      "excerpt": "#DeepSeek新模型发布价格不变#\n新模型发布，价格不动，这才是今天最值得咂摸的一句。能力往上走、价格留在原地，等于把「更强」变成默认配置，而不是再开一个更贵的档位。对开发者是实打实的利好；对靠溢价讲故事的同行，这才是压力。模型竞赛的尽头，不是榜单，是让好用变成便宜。",
+      "mid": "5376307174313011",
+      "uid": "1060232163",
+      "url": "https://m.weibo.cn/detail/5376307174313011",
+      "username": "沙滩羊"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376299459936407",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376299459936407",
+      "username": "系小羊啊咩咩"
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376164920036118",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376164920036118",
+      "username": "静心不急躁"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376323855843537",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376323855843537",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5301774854652370",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5301774854652370",
+      "username": "每日经济新闻"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376113652008261",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376113652008261",
+      "username": "蚁工厂"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376122097242051",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376122097242051",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373977449202987",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373977449202987",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376138298786559",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376138298786559",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376119630990392",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376119630990392",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159170170132",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159170170132",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376131729723977",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376131729723977",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155567524778",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155567524778",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374956188991694",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374956188991694",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5367632876542153",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5367632876542153",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374840471028565",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374840471028565",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5360042581954605",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5360042581954605",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376036793222119",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376036793222119",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376320932677930",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376320932677930",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375968501042529",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375968501042529",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376122636207340",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376122636207340",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376143336414318",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376143336414318",
+      "username": "Ghost芝士面包_num1"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375424102140565",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375424102140565",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374645937374336",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374645937374336",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374857744482587",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374857744482587",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374825830025105",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374825830025105",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373075182062040",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373075182062040",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376170657061765",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376170657061765",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159417633507",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159417633507",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376153969759566",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376153969759566",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376170092921392",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376170092921392",
+      "username": "古德猫宁mor"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376137247330438",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376137247330438",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376157465970078",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376157465970078",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376152902571633",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376152902571633",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376168591360360",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376168591360360",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376274878431940",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376274878431940",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376211559907399",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376211559907399",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375604124815632",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375604124815632",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373404444102384",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373404444102384",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376297448505785",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376297448505785",
+      "username": "新浪热点"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376110085015379",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376110085015379",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376312879091210",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376312879091210",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 60,
+  "source_url": "https://s.weibo.com/aisearch?q=%23DeepSeek%E6%96%B0%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83%E4%BB%B7%E6%A0%BC%E4%B8%8D%E5%8F%98%23&Refer=weibo_aisearch&t=31"
+}

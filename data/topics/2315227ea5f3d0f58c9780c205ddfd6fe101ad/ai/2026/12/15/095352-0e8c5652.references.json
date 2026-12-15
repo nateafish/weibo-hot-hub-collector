@@ -1,0 +1,425 @@
+{
+  "answer_version": "2026-12-15 09:43:54.019999-1854",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 59.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 14.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 8.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 19.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T09:53:52+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-15T09:01:20+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "资讯短视频平台",
+        "verified_type": 3,
+        "verified_type_ext": 0
+      },
+      "category": "认证用户",
+      "created_at_text": "Tue Dec 15 05:58:32 +0800 2026",
+      "excerpt": "【\n#法拉第未来涨超20%#\n#法拉第未来猛涨#\n】美东时间12月14日，美股高开低走，三大指数集体收跌。道指跌1.01%，标普500指数跌1.15%，纳指跌1.18%。\n费城半导体指数跌超3%，大型科技股多数下跌，Meta跌超4%，英伟达跌逾3%，微软跌超2%，苹果跌超1%，谷歌小幅下跌；特斯拉涨超3%，SpaceX涨超1%，亚马逊小幅上涨。其中，英伟达创年内收盘新低。Anthropic涨超1%，盘中再创新高。\n法拉第未来涨超20%，公司计划整体出售整车业务和相关资产。存储",
+      "mid": "5376267463688753",
+      "uid": "6004281123",
+      "url": "https://m.weibo.cn/detail/5376267463688753",
+      "username": "梨视频"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375973652173483",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375973652173483",
+      "username": "财联社APP"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375967464004674",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375967464004674",
+      "username": "宇飞视界"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T09:08:19+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "2022微博年度十大电竞KOL 2023微博年度十大电竞KOL 游戏博主 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 08:07:11 +0800 2026",
+      "excerpt": "#法拉第未来涨超20%#\n啊？美股后劲这么大的么！贾跃亭前一天说放弃造车开始做AI行业就直接送上20cm，美股给贾跃亭的梦想永远都是支持的，这饼能不能吃得下，能不能画出来都得看贾跃亭的第三次创业了！另外明天还回国吗",
+      "mid": "5376299839259891",
+      "uid": "5615033747",
+      "url": "https://m.weibo.cn/detail/5376299839259891",
+      "username": "游戏欧皇陈本伟"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376159349214615",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376159349214615",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5375963737096883",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5375963737096883",
+      "username": "凤凰网科技"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376322614069027",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376322614069027",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-15T09:01:25+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Tue Dec 15 08:05:25 +0800 2026",
+      "excerpt": "贾跃亭还在折腾啊\n老股民应该都记得乐视吧\n贾布斯居然能一直在美国呆住，人才啊\n#法拉第未来涨超20%#\n“法拉第未来计划整体出售汽车制造业务及相关资产，退出整车制造领域，未来将重点发展物理AI和具身智能机器人业务。”",
+      "mid": "5376299394402346",
+      "uid": "1311562704",
+      "url": "https://m.weibo.cn/detail/5376299394402346",
+      "username": "东京小资"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376321619495687",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376321619495687",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376321011320759",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376321011320759",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373222621284247",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373222621284247",
+      "username": "朱玉龙-YL"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5374205727347288",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5374205727347288",
+      "username": "搞机博士"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371427542797393",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371427542797393",
+      "username": "本诺__"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376056171169772",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376056171169772",
+      "username": "陕视新闻"
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373164179950746",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373164179950746",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376158338385734",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376158338385734",
+      "username": "财联社APP"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376155269988710",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376155269988710",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373202937418078",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373202937418078",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373596193000802",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373596193000802",
+      "username": "李勇岐"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373214752768468",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373214752768468",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5370598131240189",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5370598131240189",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373507925181956",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373507925181956",
+      "username": "陆诞同学"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5373216488952149",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5373216488952149",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376318012393457",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376318012393457",
+      "username": "琳琳顺顺"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T09:07:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "汽车博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 08:26:41 +0800 2026",
+      "excerpt": "#法拉第未来涨超20%#\n法拉第未来吹了这么多年的牛\n今天一看市值136万\n这市值还不够买一辆尊界典藏大观的呢",
+      "mid": "5376304745551903",
+      "uid": "2710866283",
+      "url": "https://m.weibo.cn/detail/5376304745551903",
+      "username": "橘子-40S3"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-15T09:07:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "投资内容创作者",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 08:42:50 +0800 2026",
+      "excerpt": "#法拉第未来涨超20%#\n老贾号召力还是有的，\n一百多万市值，干出5000多万成交量。",
+      "mid": "5376308811137879",
+      "uid": "5946063701",
+      "url": "https://m.weibo.cn/detail/5376308811137879",
+      "username": "VanTalk"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376317156753925",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376317156753925",
+      "username": null
+    },
+    {
+      "category": "普通用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376308860422716",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376308860422716",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376305928340688",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376305928340688",
+      "username": "经济导报官方微博"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376306233478179",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376306233478179",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376302766362687",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376302766362687",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376310336554136",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376310336554136",
+      "username": null
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:07:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "环球时报在线(北京)文化传播有限公司环球网财经频道官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 08:30:23 +0800 2026",
+      "excerpt": "#法拉第未来涨超20%#\n当地时间12月14日，法拉第未来盘初涨幅一度扩大至42%，截至收盘涨幅收窄至20%，消息面上，该公司计划整体出售整车业务和相关资产。\n据财联社，摩根士丹利策略师Michael Wilson表示，随着投资人将美联储立场转趋温和与企业获利韧性纳入定价，美股有望在未来数月迎来复苏。Wilson与 ...\n全文",
+      "mid": "5376305676684268",
+      "uid": "6013508393",
+      "url": "https://m.weibo.cn/detail/5376305676684268",
+      "username": "环球总财"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-15T09:07:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "财经知识分享官  财经观察官 财经博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 15 08:23:38 +0800 2026",
+      "excerpt": "#法拉第未来涨超20%#\n股价现在就剩0.1美元了\n，想当年他何其风光啊。贾跃亭也是个牛人，忽悠来了40亿美元，12年只交出约20辆车，钱全部烧光后，现在又开始说要转做机器人。",
+      "mid": "5376303978252834",
+      "uid": "1849934377",
+      "url": "https://m.weibo.cn/detail/5376303978252834",
+      "username": "威哥_178"
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376319626149916",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376319626149916",
+      "username": null
+    },
+    {
+      "category": "认证用户",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "4885030479071704",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/4885030479071704",
+      "username": null
+    },
+    {
+      "category": "金橙V",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5371724011932360",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5371724011932360",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 37,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E6%B3%95%E6%8B%89%E7%AC%AC%E6%9C%AA%E6%9D%A5%E6%B6%A8%E8%B6%8520%25%23&Refer=weibo_aisearch&t=31"
+}

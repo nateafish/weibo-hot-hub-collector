@@ -1,0 +1,139 @@
+{
+  "answer_version": "2026-12-15 09:46:23.121999-7912",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 100.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-15T09:53:39+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:00:46+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "《人民日报》法人微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 01:29:22 +0800 2026",
+      "excerpt": "【拾光纪·“跟大家介绍我的好朋友”，\n#G20峰会上特朗普这样介绍习主席#\n】“我今年跟他见了好几次，创了纪录，每次见面都开心而有成效”。当地时间12月14日，G20峰会上，美国总统特朗普向与会政要这样介绍习近平主席。\n#特朗普说跟大家介绍我的好朋友#\n#拾光纪#\n人民日报的微博视频",
+      "mid": "5376199723583909",
+      "uid": "2803301701",
+      "url": "https://m.weibo.cn/detail/5376199723583909",
+      "username": "人民日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376202561029532",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376202561029532",
+      "username": "新华社"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376206495286540",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376206495286540",
+      "username": "人民日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376324459561326",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376324459561326",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376323883110662",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376323883110662",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376298110161228",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376298110161228",
+      "username": "大皖新闻"
+    },
+    {
+      "account": {
+        "badge": "红V",
+        "observed_at": "2026-12-15T09:00:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "《北京日报》官方微博",
+        "verified_type": 3,
+        "verified_type_ext": 53
+      },
+      "category": "媒体",
+      "created_at_text": "Tue Dec 15 06:43:26 +0800 2026",
+      "excerpt": "【\n#特朗普开玩笑要和莫迪竞选#\n】\n#特朗普说在印度很受欢迎#\n12月14日，在美国迈阿密，美国总统特朗普称要和印度总理莫迪竞选：“我在印度很受欢迎”  。莫迪：保持微笑中。（中国新闻社）戳更多新闻→\n#G20迈阿密峰会合影#\n#专家解读G20迈阿密峰会#\n#特朗普说跟大家介绍我的好朋友#\n北京日报的微博视频",
+      "mid": "5376278761047906",
+      "uid": "1893892941",
+      "url": "https://m.weibo.cn/detail/5376278761047906",
+      "username": "北京日报"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376277303263841",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376277303263841",
+      "username": "央视新闻"
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5376307635683807",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5376307635683807",
+      "username": null
+    },
+    {
+      "category": "媒体",
+      "created_at_text": null,
+      "excerpt": null,
+      "mid": "5331835128381702",
+      "uid": null,
+      "url": "https://m.weibo.cn/detail/5331835128381702",
+      "username": null
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 10,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E8%B7%9F%E5%A4%A7%E5%AE%B6%E4%BB%8B%E7%BB%8D%E6%88%91%E7%9A%84%E5%A5%BD%E6%9C%8B%E5%8F%8B%23&Refer=weibo_aisearch&t=31"
+}
