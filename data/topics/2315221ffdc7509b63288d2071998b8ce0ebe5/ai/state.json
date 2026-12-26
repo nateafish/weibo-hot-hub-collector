@@ -1,10 +1,10 @@
 {
-  "answer_sha256": "8b0c92e7192dd060227ad4152f84d8d626388ed71b30dfe234ccccf0cae12f5e",
-  "capture_hour": "2026-12-08T12:00:00+08:00",
-  "captured_at": "2026-12-08T12:07:48+08:00",
-  "content_sha256": "82961de749e8a624ed1c1c35cfff2464ac403179af3f36f86d76950e7e04b2d1",
-  "path": "ai/2026/12/08/120748-81af612a.md",
-  "revision_sha256": "81af612a362c9d0e2f42693fafc05083e0fbe69f29b5eac9288074f3af0c9f46",
+  "answer_sha256": "f7b074f57dbaac36284cec30f485d85a6d62068a4f30cbfeb40a0aa19fd98982",
+  "capture_hour": "2026-12-25T20:00:00+08:00",
+  "captured_at": "2026-12-25T20:06:53+08:00",
+  "content_sha256": "1ccb26aa0398806e8f9c218f08b22abe31e16ca778815d5114f5c4f950893336",
+  "path": "ai/2026/12/25/200653-449a0b8e.md",
+  "revision_sha256": "449a0b8e1f7d024eed3e44804eacd9db1a2771a6500c24a4faca52cfbd43ab68",
   "upstream_md5": "1ffdc7509b63288d2071998b8ce0ebe5",
-  "version": "2026-12-08 11:57:04.322000-5556"
+  "version": "2026-12-25 19:55:51.160000-5392"
 }

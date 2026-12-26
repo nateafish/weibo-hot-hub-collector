@@ -1,0 +1,915 @@
+{
+  "answer_version": "2026-12-25 18:56:54.023999-7921",
+  "breakdown": [
+    {
+      "label": "金橙V",
+      "percent": 85.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&res_type=ref_blog&u_type=gold_orange_v&page=1"
+    },
+    {
+      "label": "认证用户",
+      "percent": 3.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&res_type=ref_blog&u_type=verified&page=1"
+    },
+    {
+      "label": "普通用户",
+      "percent": 12.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&res_type=ref_blog&u_type=normal&page=1"
+    },
+    {
+      "label": "媒体",
+      "percent": 0.0,
+      "url": "https://s.weibo.com/aisearchmore?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&res_type=ref_blog&u_type=&page=1"
+    }
+  ],
+  "captured_at": "2026-12-25T19:07:14+08:00",
+  "posts": [
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天18:05",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n同框真的一眼就能看出来，李雪琴瘦了好多，整个人清爽又轻盈，状态看着特别好。刘浩存本身就很瘦，两个人同框画面很舒服，各自都很好看。\n#2026娱乐年终盘点#\nL\n星冷熬的微博视频\n​",
+      "mid": "5380074398287383",
+      "uid": "5857296503",
+      "url": "https://weibo.com/5857296503/RxB6fyLVt",
+      "username": "星冷熬"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "24分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n《美顺与长生》北京线下看片会，刘浩存、李雪琴作为主创到场同框，两人并排坐着的生图流出，视觉上身形相近，引发热议。\n这部剧改编自毛建军同名小说，定档12月28日播出，刘浩存饰演女主刘美顺，李雪琴是特邀领衔，饰演苏秀，剧中是和女主有复杂纠葛的发小。现场互动轻松，李雪琴聊角色时发言风趣，逗笑刘浩存，还分享拍摄幕后，导演叮嘱她不要用受过高等教育的思维去预设角色。\n李雪琴一直给大家松弛圆润的印象，这段时间持续调整体态，靠AI记录饮食、温和管理体重，身形变薄很多",
+      "mid": "5380083791694122",
+      "uid": "6067459601",
+      "url": "https://weibo.com/6067459601/RxBlp76Iy",
+      "username": "兔子警官ouo"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:30:51+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "微博2019十大影响力电影大V 电影博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Dec 25 15:19:21 +0800 2026",
+      "excerpt": "今天来《美顺与长生》看片会，看完片段才更懂刘浩存为什么会被刘美顺打动。她不是那种一上来就完美、就强大的女主。刚走进这段生活时，她有委屈，也有不甘，甚至想过离开。可当长生把真心明明白白地摆在她面前，她心里那道防线，也就慢慢松了\n刘浩存最打动人的地方，大概就是抓住了这份复杂。美顺看着柔软，骨子里却特别拧。长生受了欺负不敢吭声，她会冲上去护着他，哪怕自己也害怕。日子一次次给她难题，她就学着摊煎饼、干活，一点点撑起这个家。从一个懵懂的姑娘，到能和长生一起有尊严地生活，这个过程一定很有",
+      "mid": "5380032474121657",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:50+08:00",
+            "started_at": "2026-12-25T19:30:48+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:50+08:00",
+            "started_at": "2026-12-25T19:30:48+08:00"
+          }
+        }
+      },
+      "uid": "1669919397",
+      "url": "https://m.weibo.cn/detail/5380032474121657",
+      "username": "光影莫里斯"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天15:57",
+      "excerpt": "都不知道修图师要给存修什么，以及旁边居然是雪琴，开始都没认出来，瘦了好多好多 ​",
+      "mid": "5380042097952948",
+      "uid": "5047102394",
+      "url": "https://weibo.com/5047102394/RxAg9xmVm",
+      "username": "争气孔"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:30:53+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电影博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Dec 25 16:27:14 +0800 2026",
+      "excerpt": "刘浩存在看片会分享《美顺与长生》里红绳的寓意，感觉文艺工作者还得有文化才行。\n从发言也能感受到刘浩存很懂美顺这个角色，尤其是她始终没有消解美顺的女性自我性。\n#美顺与长生看片会#\n#美顺与长生#\n#刘浩存分享美顺的红绳寓意#\n要知道美顺这个角色在影视剧里，很容易被框定成一个妥协的、吃苦耐劳的女性角色，\n但是刘浩存没有，她也没有让美顺这样。\n红绳就是最好的证明，最开始红绳是长生妈妈让她系的，她因为忘记而一直放在衣服里，\n实际这种“意外”也构成了美顺对长生的情感变化。\n她开始是对",
+      "mid": "5380049557783799",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:52+08:00",
+            "started_at": "2026-12-25T19:30:51+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:52+08:00",
+            "started_at": "2026-12-25T19:30:51+08:00"
+          }
+        }
+      },
+      "uid": "2144032090",
+      "url": "https://m.weibo.cn/detail/5380049557783799",
+      "username": "猜火车Trains"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:30:55+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电视剧博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Dec 25 16:21:42 +0800 2026",
+      "excerpt": "#美顺与长生看片会#\n看了《美顺与长生》片段，真的会被刘浩存演的刘美顺打动。\n美顺从一开始就不是自带光环的强者，刚踏入这段陌生的婚姻，心里满是委屈和不甘，也动过离开的念头。是长生那份不加修饰、直白纯粹的真心，一点点融化她心里的防备。\n美顺外表看着温顺柔软，骨子里却带着一股不服输的韧劲。长生被人欺负不敢反抗的时候，哪怕自己也忐忑害怕，她也会站出来护着他。\n从一个茫然无措的小姑娘，到和长生并肩，稳稳当当地守住属于两个人的日子。\n没有跌宕激烈的冲突，讲的全是饭食、生计、别离与相伴。",
+      "mid": "5380048165014209",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:54+08:00",
+            "started_at": "2026-12-25T19:30:53+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:54+08:00",
+            "started_at": "2026-12-25T19:30:53+08:00"
+          }
+        }
+      },
+      "uid": "1687426162",
+      "url": "https://m.weibo.cn/detail/5380048165014209",
+      "username": "烟波里的棠"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "10分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n#美顺与长生#\n#刘浩存#\n#刘浩存刘美顺#\n好期待这部剧 ​",
+      "mid": "5380087115419273",
+      "uid": "7198771682",
+      "url": "https://weibo.com/7198771682/RxBqLmJND",
+      "username": "Y现金W"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "23分钟前",
+      "excerpt": "李雪琴今天也太惊艳了吧。。。😂\n今天是《美顺与长生》的看片会，李雪琴和刘浩存一起亮相，结果两个人站一起居然身形轮廓差不多？！要知道刘浩存本来就是出了名的纤细，李雪琴跟刘浩存一样瘦，这变化真的太大了\n看现场图李雪琴肩背明显变薄了，整个人的轮廓特别清晰，坐在那里仪态也很好，笔直笔直的。而且今天这个造型高知姐感太强了，清爽又利落，乍一看差点没认出来，还以为是赵今麦呢哈哈哈\n不过说实话，虽然身形看着差不多瘦，但刘浩存头脸比例真的绝，侧面看头部轮廓比李雪琴小一半，五官集中度更高。不过李",
+      "mid": "5380084014777021",
+      "uid": "5715798160",
+      "url": "https://weibo.com/5715798160/RxBlLk2IJ",
+      "username": "花晨月兴"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "13分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n哇塞！！！！\n怎么瘦的告诉我！！！！\n我将逐帧学习！！！\n不过我觉得如果一天只吃一桶面我应该能瘦的。 ​",
+      "mid": "5380086490726888",
+      "uid": "6356006554",
+      "url": "https://weibo.com/6356006554/RxBpL3360",
+      "username": "圈圈最爱吃榴莲_"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-25T19:06:28+08:00",
+        "source": "mobile_user",
+        "verified": false,
+        "verified_type": -1
+      },
+      "category": "普通用户",
+      "created_at_text": "Fri Dec 25 18:51:01 +0800 2026",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n真的瘦好多啊！！！",
+      "mid": "5380085742830798",
+      "uid": "3995973925",
+      "url": "https://m.weibo.cn/detail/5380085742830798",
+      "username": "大眼怪萌"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天16:58",
+      "excerpt": "穿搭对艺人来说有多重要，李雪琴已经瘦了那么多，和刘浩存对比起来还是显得脸肉肉的，但是她选对了眼镜，直接高知感拉满，一下就让人感觉很亮眼\nL\n快乐冠军仝仝的微博视频\n​",
+      "mid": "5380057508085951",
+      "uid": "8017319915",
+      "url": "https://weibo.com/8017319915/RxAF0xVwz",
+      "username": "快乐冠军仝仝"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "17分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n《美顺与长生》看片会李雪琴和刘浩存同框，视觉上确实很接近￼￼￼\n李雪琴这一年瘦了很多，肩背薄了、下颌线也明显，加上坐姿和穿搭，看起来很轻盈；刘浩存本来就是偏单薄、头小脸小的类型。不过只是镜头观感接近，不等于真实体重一样；网传的具体减重数字本人也没确认\nL\nLove_J_Forever的微博视频\n收起\nd",
+      "mid": "5380085336509364",
+      "uid": "1988834731",
+      "url": "https://weibo.com/1988834731/RxBnTrjnK",
+      "username": "Love_J_Forever"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "38分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n李雪琴确实瘦了好多啊，颜值越来越高了\n李雪琴近期在《美顺与长生》看片会上与刘浩存同框，因身形暴瘦至与刘浩存几乎身形轮廓接近，引发“一样瘦”的热议\nL\n没有能用的昵称-的微博视频\n​",
+      "mid": "5380080274245749",
+      "uid": "7685083125",
+      "url": "https://weibo.com/7685083125/RxBfJhOvP",
+      "username": "没有能用的昵称-"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "今天17:18",
+      "excerpt": "和刘浩存同框才发现李雪琴真的瘦了好多，这次还和刘浩存演了闺蜜，有对比才明白天资真的太重要了，这样看刘浩存的头感觉只有一点点大…\nL\n心绪涩愈的微博视频\n​",
+      "mid": "5380062548331217",
+      "uid": "7784140960",
+      "url": "https://weibo.com/7784140960/RxAN8yXkt",
+      "username": "心绪涩愈"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "32分钟前",
+      "excerpt": "\n刘浩存超话\n📣主榜46 文娱32📈\n🔍\n#李雪琴跟刘浩存一样瘦#\n星存们带⬆️话题，期待《美顺与长生》🙌🏻\n✅打卡：\n#刘浩存刘美顺#\n​",
+      "mid": "5380081692446789",
+      "uid": "5039163949",
+      "url": "https://weibo.com/5039163949/RxBi1agwl",
+      "username": "刘浩存的星事播音机"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:03:56+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主 超话创作官（黄星Eliot超话）",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Dec 25 18:53:56 +0800 2026",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n《美顺与长生》看片会上两人同框，生图里身形看着很接近。\n刘浩存一直是轻盈单薄的体态，李雪琴和以往大家印象里松弛圆润的样子差别很大，身形薄了不少。\n李雪琴说只是慢慢调整自身状态，并没有网传那样大幅度减重。",
+      "mid": "5380086477619699",
+      "uid": "6266646113",
+      "url": "https://m.weibo.cn/detail/5380086477619699",
+      "username": "布噜布噜1125号"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "26分钟前",
+      "excerpt": "李雪琴到底是瘦了多少啊？感觉第一眼都认不出来了，在今天美顺和长生的剧宣活动上，感觉李雪琴和刘浩存坐在一起，李雪琴都和刘浩存一样瘦了\n不过感觉李雪琴瘦了，之后只有瘦了这一个感觉，没有好看与不好看的感觉只是瘦了，并没有变成大美女的程度，不过我们雪琴靠的也是才华，你觉得李雪琴瘦了变得好看了吗？\n#李雪琴跟刘浩存一样瘦#\n收起\nd",
+      "mid": "5380083276841512",
+      "uid": "7532919795",
+      "url": "https://weibo.com/7532919795/RxBkzsHMY",
+      "username": "豆来苹苹鲤"
+    },
+    {
+      "account": {
+        "badge": "蓝V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "认证用户",
+      "created_at_text": "39分钟前",
+      "excerpt": "播报看热剧｜\n#李雪琴跟刘浩存一样瘦#\n比心会传染！黄轩带头比心，刘浩存 李雪琴赶紧跟上，好萌的一个剧组！\n#美顺与长生看片会#\n#美顺与长生#\n\n电视剧美顺与长生超话\nL\n每日文艺播报的微博视频\n​",
+      "mid": "5380079854292724",
+      "uid": "1283367840",
+      "url": "https://weibo.com/1283367840/RxBf3i0Ju",
+      "username": "每日文艺播报"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "26分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n李雪琴真的瘦了很多哦，\n而且居然能瘦到跟刘浩存一样，\n太厉害啦！\n毕竟刘浩存是练舞蹈的，\n一直都有控制体重体型的。\n而且李雪琴是作为一个曾经胖过的人，\n一点点减肥瘦下来的！\n对自己这么狠的人做啥都会成功的。 ​",
+      "mid": "5380083261116733",
+      "uid": "1864433201",
+      "url": "https://weibo.com/1864433201/RxBky4GvP",
+      "username": "窗外竹生风"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "31分钟前",
+      "excerpt": "刘浩存谈红绳对美顺的情感意义🥹\n12月25日，《美顺与长生》看片会上，李雪琴与刘浩存同框时身形已几乎一样纤瘦。\n一、同框的视觉效果\n整体观感：李雪琴瘦身效果显著，两人并肩而坐时胳膊粗细已无明显差异，侧面印证了她“瘦成纸片人”的说法。\n体态对比：虽然身形相近，但刘浩存头脸比例极小，侧面看头部轮廓只有李雪琴的一半大小，五官集中度更高。\n#李雪琴跟刘浩存一样瘦#\nL\n绘述的微博视频\n收起\nd",
+      "mid": "5380081929423495",
+      "uid": "6399274480",
+      "url": "https://weibo.com/6399274480/RxBioDxtR",
+      "username": "绘述"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:06:28+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "美食博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Dec 25 18:52:01 +0800 2026",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n《美顺与长生》看片会上，李雪琴跟刘浩存并排一坐，身形轮廓居然差不多薄了！靠AI算热量温和管理，她肩背变薄、下颌线清晰，整个人清爽利落了不少。虽然骨架比例摆在那，但状态确实肉眼可见地舒展自信。不盲目挨饿、健康减重，这松弛劲儿才是真好看！",
+      "mid": "5380085995802871",
+      "uid": "3311190852",
+      "url": "https://m.weibo.cn/detail/5380085995802871",
+      "username": "就是胃口好呀"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "30分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n身形变化判若两人！李雪琴靠Ai监督饮食，现场把医生都说愣了～女明星真不容易\nL\n好运连连连连连连连6666的微博视频\n​",
+      "mid": "5380082069408580",
+      "uid": "6569689635",
+      "url": "https://weibo.com/6569689635/RxBiCDtBi",
+      "username": "好运连连连连连连连6666"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:16+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "42分钟前",
+      "excerpt": "同框状态绝佳，但雪琴的发言才是全场重点！\n她透露自己演的是和美顺（刘浩存饰）有着爱恨情仇一辈子的发小，并分享了导演让她“别用上过大学的脑子思考”的幕后故事。\n这种对角色的深刻感悟，让人对苏秀这个自带烟火气的工厂女工充满好奇。\n#李雪琴坐刘浩存旁边一样瘦#\n#微博视频精选大赏#\nL\n风渡青芩的微博视频\n收起\nd",
+      "mid": "5380079262630430",
+      "uid": "5567437312",
+      "url": "https://weibo.com/5567437312/RxBe6b2ii",
+      "username": "风渡青芩"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "28分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n#刘浩存刘美顺#\n都是特别有意思有爱的女孩 12.28🥭📺一起看《美顺与长生》！新的一年美美又顺顺 ​",
+      "mid": "5380082596056365",
+      "uid": "5869256889",
+      "url": "https://weibo.com/5869256889/RxBjtppxj",
+      "username": "偷1点星星"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "13分钟前",
+      "excerpt": "谁点开这条热搜的时候手里的奶茶都差点洒了啊！\n#李雪琴跟刘浩存一样瘦#\n这哪是普通娱乐话题，分明是甩在所有喊着减肥的人脸上的鲜活警钟。\n之前大家对李雪琴的印象，还是那个拎着烤串唠段子、自带软乎乎东北松弛感的“快乐胖妞”，谁能想到和公认清瘦骨感的刘浩存同框站一起，俩人身形瘦削度居然几乎没差。\n人家悄咪咪闷声干大事就瘦出了新高度，把“随缘生活”的松弛感，悄悄过成了接地气的逆袭爽文。啥也别说了，今晚的夜宵先暂缓下单，喜剧人都悄悄卷出好状态了，咱还好意思瘫在沙发上炫三份炸串啊？\n#微",
+      "mid": "5380086551544975",
+      "uid": "2767824571",
+      "url": "https://weibo.com/2767824571/RxBpR6tUX",
+      "username": "Miss一Cy"
+    },
+    {
+      "account": {
+        "badge": "无徽标",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "普通用户",
+      "created_at_text": "54分钟前",
+      "excerpt": "李路导演的《美顺与长生》看片会，刘浩存好美，黄轩好帅，李雪琴瘦了好多。\nL\nIvan3867的微博视频\n​",
+      "mid": "5380076279433679",
+      "uid": "8470991727",
+      "url": "https://weibo.com/8470991727/RxB9hDA87",
+      "username": "Ivan3867"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:30:59+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Fri Jul 31 20:20:12 +0800 2026",
+      "excerpt": "刘浩存这‎﻿﻿身‎材真的﻿绝了",
+      "mid": "5326837169261983",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:56+08:00",
+            "started_at": "2026-12-25T19:30:55+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:56+08:00",
+            "started_at": "2026-12-25T19:30:55+08:00"
+          }
+        }
+      },
+      "uid": "2274425212",
+      "url": "https://m.weibo.cn/detail/5326837169261983",
+      "username": "淚痛你的眼眸"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:03+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Tue Dec 22 03:27:37 +0800 2026",
+      "excerpt": "天哪~李雪琴这减肥哪是瘦几斤，简直像给人生换了个滤镜！\n昨天国剧盛典，李雪琴一出场黑色丝绒鱼尾长裙，金色缎面大蝴蝶结，复古盘发、垂坠耳饰，像老电影里走出来的大女主。\n哪里还是印象里那个松松垮垮、一开口就唠嗑的李雪琴！\n不是单纯瘦了，是整个人精致、沉稳、有气场了。\n还真是减肥堪比整容啊！",
+      "mid": "5378766198800737",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:59+08:00",
+            "started_at": "2026-12-25T19:30:59+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:30:59+08:00",
+            "started_at": "2026-12-25T19:30:59+08:00"
+          }
+        }
+      },
+      "uid": "8356312927",
+      "url": "https://m.weibo.cn/detail/5378766198800737",
+      "username": "枙冉黎"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:04+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Thu Dec 17 00:19:00 +0800 2026",
+      "excerpt": "#李雪琴张月的身形#\n#文娱明星优质视频#\n李雪琴整个人薄了一大圈，气质也变了，不过脸倒还是圆润的。听说她靠饮食和运动减了三十来斤，能穿S码了，这毅力我服气，健康瘦下来挺好。\n#文娱明星优质视频#\n#热点聚焦#\n#李雪琴张月的身形#\n邓艾007的微博视频",
+      "mid": "5376906792534846",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:03+08:00",
+            "started_at": "2026-12-25T19:31:03+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:03+08:00",
+            "started_at": "2026-12-25T19:31:03+08:00"
+          }
+        }
+      },
+      "uid": "6678069674",
+      "url": "https://m.weibo.cn/detail/5376906792534846",
+      "username": "邓艾007"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:06+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "公益博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Wed Dec 16 23:27:40 +0800 2026",
+      "excerpt": "#李雪琴张月的身形#\n减重幅度：据网友分享，李雪琴体重从约160斤降至110斤左右，减掉近50斤，腰身纤细变化明显。\n状态评价：多个娱乐博主称其“瘦到不敢认”，新造型搭配瘦身后身形更显纤瘦，气质与以往反差强烈。\n自身态度：李雪琴在采访中表示，从脱口秀到演员的转变，是从释放自我到收住自我的过程，未直接回应身材话题。",
+      "mid": "5376893873560422",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:05+08:00",
+            "started_at": "2026-12-25T19:31:04+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:05+08:00",
+            "started_at": "2026-12-25T19:31:04+08:00"
+          }
+        }
+      },
+      "uid": "8020328399",
+      "url": "https://m.weibo.cn/detail/5376893873560422",
+      "username": "吻猫偶"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:08+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Wed Dec 16 21:23:48 +0800 2026",
+      "excerpt": "#李雪琴瘦到不敢认#\n从脱口秀出圈到舞台亮相，李雪琴一直在往前走。\n这次瘦身被反复慢放、对比。\n有人怀念从前喜感，有人夸现在状态绝了。\n审美本来就没有唯一答案。\n只要气色在线、精力够，就值得为她开心。\n反正是小怂货的微博视频",
+      "mid": "5376862701227241",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:07+08:00",
+            "started_at": "2026-12-25T19:31:06+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:07+08:00",
+            "started_at": "2026-12-25T19:31:06+08:00"
+          }
+        }
+      },
+      "uid": "3948029453",
+      "url": "https://m.weibo.cn/detail/5376862701227241",
+      "username": "反正是小怂货"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "12分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n李雪琴跟刘浩存站在一起真的把我看愣了。以前印象里的李雪琴，还是那种圆圆脸、说话慢悠悠的，结果现在瘦下来，整个人气质都变了。再一看她跟刘浩存同框，两个人身形都很纤细，难怪有人会说“居然一样瘦”。李雪琴这波减肥，真的算是默默开挂了。\nL\n已发呆很久的微博视频\n​",
+      "mid": "5380086666365586",
+      "uid": "7743010456",
+      "url": "https://weibo.com/7743010456/RxBq2qHYK",
+      "username": "已发呆很久"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:31:10+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "电视剧博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Thu Dec 17 00:13:41 +0800 2026",
+      "excerpt": "身材只是外在，不用拿体型去对比、热议。张月李雪琴双A同框，黑裙配西装自带气场。\n李雪琴张月的身形\n·夏夜狂欢·的微博视频",
+      "mid": "5376905459007811",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:09+08:00",
+            "started_at": "2026-12-25T19:31:08+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:09+08:00",
+            "started_at": "2026-12-25T19:31:08+08:00"
+          }
+        }
+      },
+      "uid": "6303433388",
+      "url": "https://m.weibo.cn/detail/5376905459007811",
+      "username": "·夏夜狂欢·"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:12+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Thu Dec 17 00:41:17 +0800 2026",
+      "excerpt": "#李雪琴张月的身形#\n张月是北舞出身，一袭红裙，肩颈线条和仪态一直在线；李雪琴这半年明显薄了一圈，下颌线出来了，整个人清爽了。说到底是自己愿意，别人眼中的好身材，不如自己待着舒服。自己喜欢就好，健康最要紧，其他都好。\n#微博视频号续航计划#\n李雪琴\n#李雪琴脸没什么变化只有身体瘦了#\n风屿六月的微博视频",
+      "mid": "5376912400581494",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:11+08:00",
+            "started_at": "2026-12-25T19:31:10+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:11+08:00",
+            "started_at": "2026-12-25T19:31:10+08:00"
+          }
+        }
+      },
+      "uid": "9050281638",
+      "url": "https://m.weibo.cn/detail/5376912400581494",
+      "username": "风屿六月"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:14+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "游戏博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Thu Dec 17 14:11:31 +0800 2026",
+      "excerpt": "脸大脖子短的姑娘别减太狠，\n看李雪琴就知道。\n国剧盛典红毯上，都快瘦成一条人了，脸基本上没什么变化，还显得头大，比例都不协调了。\n所以现在有人喊话，让她去练练肩。\n不禁想到，有的人五官平平，但组合在一起就是和谐，这就是比例的重要性。\n其实能理解她想变美的心，过去总因为体重被前任pua，但变美不能光盯着体重计上的数字。\n过于瘦了，人看着没那么舒展，肩颈那很局促，总觉得一直在缩着脖子。\n当然，还是要看她自己的选择，只要自己喜欢，舒服，怎样都可以\n剧评达人的微博视频",
+      "mid": "5377116301951188",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:13+08:00",
+            "started_at": "2026-12-25T19:31:12+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:13+08:00",
+            "started_at": "2026-12-25T19:31:12+08:00"
+          }
+        }
+      },
+      "uid": "7967873615",
+      "url": "https://m.weibo.cn/detail/5377116301951188",
+      "username": "剧评达人"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:31:16+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "综艺博主 超话粉丝钻咖（橹穆超话）",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Sat Dec 05 11:29:26 +0800 2026",
+      "excerpt": "李雪琴居然这么瘦了！和童瑶站在一起差点没认出来，太美了\n春序时曲的微博视频",
+      "mid": "5372726858484740",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:15+08:00",
+            "started_at": "2026-12-25T19:31:14+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:15+08:00",
+            "started_at": "2026-12-25T19:31:14+08:00"
+          }
+        }
+      },
+      "uid": "4079632430",
+      "url": "https://m.weibo.cn/detail/5372726858484740",
+      "username": "春序时曲"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:26+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "11月07日 12:48",
+      "excerpt": "北舞严选才是真正的天赋怪\n舞蹈｜刘浩存｜檀健次｜张艺凡｜李一桐\nL\n好困想睡觉QQ的微博视频\n​",
+      "mid": "5362599851985679",
+      "uid": "7772044656",
+      "url": "https://weibo.com/7772044656/Rqgvv8kz5",
+      "username": "好困想睡觉QQ"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:18+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "作家  游戏测评团成员 游戏博主 超话主持人（永劫无间手游超话） 微博原创视频博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Nov 23 20:04:52 +0800 2026",
+      "excerpt": "#李雪琴居然这么瘦了#\n这回是真瘦了。图一出来，好多人都说认不出，下颌线出来了；穿礼服那几张，肩背看着也薄了一圈。\n不过网上那些数字我是有点存疑的，30 斤、50 斤，体脂率降多少，全是网友和营销号在那传。她本人在节目里就轻飘飘说了一句“一点点瘦”，具体多少可没说过。\n我觉得没必要盯着斤数看，状态好，上镜撑得住，整个人精神，这不就挺好的吗？\n另外，听说她那套断食加跳绳、骑行的路子，有人在模仿。这个还是悠着点，别人的方法不一定适合自己，一窝蜂照搬容易伤身体。\n睡懒觉小妖精的微博",
+      "mid": "5368507915306180",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:17+08:00",
+            "started_at": "2026-12-25T19:31:16+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:17+08:00",
+            "started_at": "2026-12-25T19:31:16+08:00"
+          }
+        }
+      },
+      "uid": "6224556309",
+      "url": "https://m.weibo.cn/detail/5368507915306180",
+      "username": "睡懒觉小妖精"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:31:20+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "情感博主",
+        "verified_type": 0,
+        "verified_type_ext": 2
+      },
+      "category": "金橙V",
+      "created_at_text": "Wed Dec 16 21:19:37 +0800 2026",
+      "excerpt": "#李雪琴瘦到不敢认#\n雪琴真的瘦了好多啊，减肥好成功啊，真的不能小瞧任何一个搞笑女",
+      "mid": "5376861648717564",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:19+08:00",
+            "started_at": "2026-12-25T19:31:18+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:19+08:00",
+            "started_at": "2026-12-25T19:31:18+08:00"
+          }
+        }
+      },
+      "uid": "7322116677",
+      "url": "https://m.weibo.cn/detail/5376861648717564",
+      "username": "-星星烦-"
+    },
+    {
+      "account": {
+        "badge": "金V",
+        "observed_at": "2026-12-25T19:31:22+08:00",
+        "source": "mobile_user",
+        "verified": true,
+        "verified_reason": "娱乐博主",
+        "verified_type": 0,
+        "verified_type_ext": 1
+      },
+      "category": "金橙V",
+      "created_at_text": "Mon Nov 23 20:45:44 +0800 2026",
+      "excerpt": "李雪琴是真的瘦了，最近看节目她身材面部轮廓直接小了一圈。自打贾玲瘦身成功后，喜剧圈的姐姐们金靖、傅首尔、李雪琴全在偷偷掉秤。全女星大健身时代正式开启！建议这股风也吹向男明星，身材管理这块，男的也赶紧给我卷起来好吗？\n#李雪琴居然这么瘦了#\n#微博视频精选大赏#\n#二创有戏#\n沙井七组的微博视频",
+      "mid": "5368518199481882",
+      "reference_observations": {
+        "account": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:21+08:00",
+            "started_at": "2026-12-25T19:31:20+08:00"
+          }
+        },
+        "excerpt": {
+          "source": "m.weibo.cn/detail",
+          "window": {
+            "finished_at": "2026-12-25T19:31:21+08:00",
+            "started_at": "2026-12-25T19:31:20+08:00"
+          }
+        }
+      },
+      "uid": "5196651622",
+      "url": "https://m.weibo.cn/detail/5368518199481882",
+      "username": "沙井七组"
+    },
+    {
+      "account": {
+        "badge": "橙V",
+        "observed_at": "2026-12-25T19:07:18+08:00",
+        "source": "search_avatar"
+      },
+      "category": "金橙V",
+      "created_at_text": "10分钟前",
+      "excerpt": "#李雪琴跟刘浩存一样瘦#\n？我的天呐！李雪琴这是瘦了多少，好有毅力，现在好漂亮，真的很喜欢李雪琴，感觉她人看起来就特别好，她在的综艺都挺有意思的 ​",
+      "mid": "5380087211888523",
+      "uid": "7902920390",
+      "url": "https://weibo.com/7902920390/RxBqV7Vi3",
+      "username": "GrapeAngel-katt"
+    }
+  ],
+  "reference_url": "https://s.weibo.com/aisearchmore?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&res_type=ref_blog&u_type=&page=1",
+  "reported_count": 41,
+  "source_url": "https://s.weibo.com/aisearch?q=%23%E6%9D%8E%E9%9B%AA%E7%90%B4%E8%B7%9F%E5%88%98%E6%B5%A9%E5%AD%98%E4%B8%80%E6%A0%B7%E7%98%A6%23&Refer=weibo_aisearch&t=31"
+}
